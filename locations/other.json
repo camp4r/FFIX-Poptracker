@@ -696,6 +696,27 @@
                     "y": 644,
                     "size": 40,
                     "shape": "rect"
+                  },
+                  {
+                    "map": "657",
+                    "x": 785,
+                    "y": 644,
+                    "size": 40,
+                    "shape": "rect"
+                  },
+                  {
+                    "map": "658",
+                    "x": 785,
+                    "y": 644,
+                    "size": 40,
+                    "shape": "rect"
+                  },
+                  {
+                    "map": "659",
+                    "x": 785,
+                    "y": 644,
+                    "size": 40,
+                    "shape": "rect"
                   }
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
