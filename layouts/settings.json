@@ -1,0 +1,91 @@
+{
+  "settings_popup": {
+    "type": "array",
+    "orientation": "horizontal",
+    "h_alignment": "left",
+    "background": "#FF000000",
+    "content": {
+      "type": "group",
+      "header": "Pack Settings",
+      "margin": "5,5",
+      "content": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0, 0",
+        "content": [
+            {
+                "type": "group",
+                "header": "Goal",
+                "dock": "bottom",
+                "content": {
+                    "type": "itemgrid",
+                    "item_margin": "4, 4",
+                    "h_alignment": "left",
+                    "item_h_alignment": "center",
+                    "item_v_alignment": "center",
+                    "item_height": 40,
+                    "item_width": 40,
+                    "rows": [
+                        ["goal", "starting_zone", "awaken_chocobo"]
+                    ]
+                }
+            },
+            {
+                "type": "group",
+                "header": "Checks",
+                "dock": "bottom",
+                "content": {
+                    "type": "itemgrid",
+                    "item_margin": "4, 4",
+                    "h_alignment": "left",
+                    "item_h_alignment": "center",
+                    "item_v_alignment": "center",
+                    "item_height": 40,
+                    "item_width": 40,
+                    "rows": [
+                        ["randomize_chests", "randomize_hidden_chests", "randomize_items", "randomize_gil_rewards"],
+                        ["randomize_cards"]
+                    ]
+                }
+            },
+            {
+                "type": "group",
+                "header": "Sanities",
+                "dock": "bottom",
+                "content": {
+                    "type": "itemgrid",
+                    "item_margin": "4, 4",
+                    "h_alignment": "left",
+                    "item_h_alignment": "center",
+                    "item_v_alignment": "center",
+                    "item_height": 40,
+                    "item_width": 40,
+                    "rows": [
+                        ["shop_sanity", "boss_sanity", "superboss_checks"]
+                    ]
+                }
+            },
+            {
+                "type": "group",
+                "header": "Side Quests",
+                "dock": "bottom",
+                "content": {
+                    "type": "itemgrid",
+                    "item_margin": "4, 4",
+                    "h_alignment": "left",
+                    "item_h_alignment": "center",
+                    "item_v_alignment": "center",
+                    "item_height": 40,
+                    "item_width": 40,
+                    "rows": [
+                        ["stiltzkin_side_quest", "mognet_side_quest", "stellazzio_side_quest", "rank_s_side_quest"],
+                        ["excalibur_side_quest",  "card_tournament_side_quest", "chocobo_side_quest", "frog_catching_side_quest"],
+                        ["excalibur_ii_side_quest", "protect_ring_side_quest", "jump_rope_side_quest", "hippaul_racing_side_quest"]
+                    ]
+                }
+            }
+        ]
+      }
+    }
+  }
+}

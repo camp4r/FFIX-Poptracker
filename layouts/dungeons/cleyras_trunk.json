@@ -1,0 +1,160 @@
+{
+  "cleyras_trunk": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "1000",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1000"
+          ]
+        }
+      },
+      {
+        "title": "1001",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1001"
+          ]
+        }
+      },
+      {
+        "title": "1002",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1002"
+          ]
+        }
+      },
+      {
+        "title": "1003",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1003"
+          ]
+        }
+      },
+      {
+        "title": "1004",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1004"
+          ]
+        }
+      },
+      {
+        "title": "1005",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1005"
+          ]
+        }
+      },
+      {
+        "title": "1006",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1006"
+          ]
+        }
+      },
+      {
+        "title": "1007",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1007"
+          ]
+        }
+      },
+      {
+        "title": "1008",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1008"
+          ]
+        }
+      },
+      {
+        "title": "1009",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1009"
+          ]
+        }
+      },
+      {
+        "title": "1010",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1010"
+          ]
+        }
+      },
+      {
+        "title": "1011",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1011"
+          ]
+        }
+      },
+      {
+        "title": "1012",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1012"
+          ]
+        }
+      },
+      {
+        "title": "1013",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1013"
+          ]
+        }
+      },
+      {
+        "title": "1014",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1014"
+          ]
+        }
+      },
+      {
+        "title": "1015",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1015"
+          ]
+        }
+      },
+      {
+        "title": "1017",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1017"
+          ]
+        }
+      }
+    ]
+  }
+}

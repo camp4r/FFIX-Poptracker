@@ -1,0 +1,406 @@
+[
+    {
+        "name": "shimmering_pearl",
+        "type": "toggle",
+        "img": "images/items/permits/shimmering_pearl.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "shimmering_pearl"
+    },
+    {
+        "name": "superslick",
+        "type": "toggle",
+        "img": "images/items/superslick.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "superslick"
+    },
+    {
+        "name": "unlock_amarant",
+        "type": "toggle",
+        "img": "images/items/party_members/unlock_amarant.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "unlock_amarant"
+    },
+    {
+        "name": "daguerreo_token",
+        "type": "toggle",
+        "img": "images/items/permits/daguerreo_token.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "daguerreo_token"
+    },
+    {
+        "name": "protection_bell",
+        "type": "toggle",
+        "img": "images/items/permits/protection_bell.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "protection_bell"
+    },
+    {
+        "name": "desert_palace_key",
+        "type": "toggle",
+        "img": "images/items/permits/desert_palace_key.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "desert_palace_key"
+    },
+    {
+        "name": "progressive_airship",
+        "type": "consumable",
+        "img": "images/items/key_items/progressive_airship.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressive_airship"
+    },
+    {
+        "name": "fire_mirror",
+        "type": "toggle",
+        "img": "images/items/key_items/fire_mirror.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "fire_mirror"
+    },
+    {
+        "name": "wind_mirror",
+        "type": "toggle",
+        "img": "images/items/key_items/wind_mirror.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "wind_mirror"
+    },
+    {
+        "name": "mayors_key",
+        "type": "toggle",
+        "img": "images/items/mayors_key.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "mayors_key"
+    },
+    {
+        "name": "progressive_black_mage_pass",
+        "type": "consumable",
+        "img": "images/items/permits/progressive_black_mage_pass.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressive_black_mage_pass"
+    },
+    {
+        "name": "ice_cavern_pass",
+        "type": "toggle",
+        "img": "images/items/permits/ice_cavern_pass.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ice_cavern_pass"
+    },
+    {
+        "name": "progressive_chocobo",
+        "type": "consumable",
+        "img": "images/items/key_items/progressive_chocobo.png",
+        "min_quantity": 0,
+        "max_quantity": 5,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressive_chocobo"
+    },
+    {
+        "name": "unlock_beatrix",
+        "type": "toggle",
+        "img": "images/items/party_members/unlock_beatrix.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "unlock_beatrix"
+    },
+    {
+        "name": "gulug_crest",
+        "type": "toggle",
+        "img": "images/items/permits/gulug_crest.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "gulug_crest"
+    },
+    {
+        "name": "unlock_eiko",
+        "type": "toggle",
+        "img": "images/items/party_members/unlock_eiko.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "unlock_eiko"
+    },
+    {
+        "name": "conde_petie_pass",
+        "type": "toggle",
+        "img": "images/items/permits/conde_petie_pass.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "conde_petie_pass"
+    },
+    {
+        "name": "unlock_zidane",
+        "type": "toggle",
+        "img": "images/items/party_members/unlock_zidane.png",
+        "initial_active_state": true,
+        "overlay_align": "right",
+        "codes": "unlock_zidane"
+    },
+    {
+        "name": "unlock_garnet",
+        "type": "toggle",
+        "img": "images/items/party_members/unlock_garnet.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "unlock_garnet"
+    },
+    {
+        "name": "kuponut",
+        "type": "consumable",
+        "img": "images/items/kuponut.png",
+        "min_quantity": 0,
+        "max_quantity": 99,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "kuponut"
+    },
+    {
+        "name": "progressive_lindblum_pass",
+        "type": "consumable",
+        "img": "images/items/permits/progressive_lindblum_pass.png",
+        "min_quantity": 0,
+        "max_quantity": 3,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressive_lindblum_pass"
+    },
+    {
+        "name": "unlock_quina",
+        "type": "toggle",
+        "img": "images/items/party_members/unlock_quina.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "unlock_quina"
+    },
+    {
+        "name": "cleyra_pass",
+        "type": "toggle",
+        "img": "images/items/permits/cleyra_pass.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cleyra_pass"
+    },
+    {
+        "name": "iifa_tree_spores",
+        "type": "toggle",
+        "img": "images/items/permits/iifa_tree_spores.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "iifa_tree_spores"
+    },
+    {
+        "name": "progressive_treno_crest",
+        "type": "consumable",
+        "img": "images/items/permits/progressive_treno_crest.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressive_treno_crest"
+    },
+    {
+        "name": "ipsen_mirror",
+        "type": "toggle",
+        "img": "images/items/permits/ipsen_mirror.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ipsen_mirror"
+    },
+    {
+        "name": "gulug_stone",
+        "type": "toggle",
+        "img": "images/items/permits/gulug_stone.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "gulug_stone"
+    },
+    {
+        "name": "earth_mirror",
+        "type": "toggle",
+        "img": "images/items/key_items/earth_mirror.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "earth_mirror"
+    },
+    {
+        "name": "progressive_alexandria_pass",
+        "type": "consumable",
+        "img": "images/items/permits/progressive_alexandria_pass.png",
+        "min_quantity": 0,
+        "max_quantity": 4,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressive_alexandria_pass"
+    },
+    {
+        "name": "unlock_cinna",
+        "type": "toggle",
+        "img": "images/items/party_members/unlock_cinna.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "unlock_cinna"
+    },
+    {
+        "name": "blue_narciss",
+        "type": "toggle",
+        "img": "images/items/key_items/blue_narciss.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "blue_narciss"
+    },
+    {
+        "name": "unlock_marcus",
+        "type": "toggle",
+        "img": "images/items/party_members/unlock_marcus.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "unlock_marcus"
+    },
+    {
+        "name": "unlock_vivi",
+        "type": "toggle",
+        "img": "images/items/party_members/unlock_vivi.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "unlock_vivi"
+    },
+    {
+        "name": "progressive_dali_pass",
+        "type": "consumable",
+        "img": "images/items/permits/progressive_dali_pass.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressive_dali_pass"
+    },
+    {
+        "name": "esto_gaza_pass",
+        "type": "toggle",
+        "img": "images/items/permits/esto_gaza_pass.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "esto_gaza_pass"
+    },
+    {
+        "name": "memoria_shard",
+        "type": "toggle",
+        "img": "images/items/permits/memoria_shard.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "memoria_shard"
+    },
+    {
+        "name": "gizamaluke_bell",
+        "type": "toggle",
+        "img": "images/items/permits/gizamaluke_bell.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "gizamaluke_bell"
+    },
+    {
+        "name": "stellazzio",
+        "type": "consumable",
+        "img": "images/items/key_items/stellazzio.png",
+        "min_quantity": 0,
+        "max_quantity": 13,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "stellazzio"
+    },
+    {
+        "name": "unlock_blank",
+        "type": "toggle",
+        "img": "images/items/party_members/unlock_blank.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "unlock_blank"
+    },
+    {
+        "name": "madain_sari_pass",
+        "type": "toggle",
+        "img": "images/items/permits/madain_sari_pass.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "madain_sari_pass"
+    },
+    {
+        "name": "continental_gate_key",
+        "type": "toggle",
+        "img": "images/items/permits/continental_gate_key.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "continental_gate_key"
+    },
+    {
+        "name": "unlock_steiner",
+        "type": "toggle",
+        "img": "images/items/party_members/unlock_steiner.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "unlock_steiner"
+    },
+    {
+        "name": "unlock_freya",
+        "type": "toggle",
+        "img": "images/items/party_members/unlock_freya.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "unlock_freya"
+    },
+    {
+        "name": "water_mirror",
+        "type": "toggle",
+        "img": "images/items/key_items/water_mirror.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "water_mirror"
+    },
+    {
+        "name": "evil_forest_pass",
+        "type": "toggle",
+        "img": "images/items/permits/evil_forest_pass.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "evil_forest_pass"
+    },
+    {
+        "name": "update",
+        "type": "toggle",
+        "img": "images/items/update.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "update"
+    }
+]

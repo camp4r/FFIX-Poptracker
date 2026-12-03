@@ -1,0 +1,88 @@
+{
+  "madain_sari": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "1600",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1600"
+          ]
+        }
+      },
+      {
+        "title": "1601",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1601"
+          ]
+        }
+      },
+      {
+        "title": "1602",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1602"
+          ]
+        }
+      },
+      {
+        "title": "1603",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1603"
+          ]
+        }
+      },
+      {
+        "title": "1604",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1604"
+          ]
+        }
+      },
+      {
+        "title": "1605",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1605"
+          ]
+        }
+      },
+      {
+        "title": "1606",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1606"
+          ]
+        }
+      },
+      {
+        "title": "1607",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1607"
+          ]
+        }
+      },
+      {
+        "title": "1608",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1608"
+          ]
+        }
+      }
+    ]
+  }
+}

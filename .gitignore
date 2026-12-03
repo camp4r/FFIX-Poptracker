@@ -1,0 +1,24 @@
+# Python helper & build artifacts
+__pycache__/
+*.py[cod]
+*.tmp
+*.py
+.venv/
+venv/
+
+# PopTracker / Packbuilder temporary & cache files
+locations/.pin_cache.json
+*_new.json
+*.zip
+*.bat
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.luarc.json
+
+#local files
+settings.txt

@@ -1,0 +1,76 @@
+{
+    "key_items": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0, 0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0, 0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "1, 1",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 40,
+                        "item_width": 40,
+                        "rows": [
+                            [
+                                "progressive_chocobo",
+                                "blue_narciss",
+                                "progressive_airship",
+                                "stellazzio"
+                            ],
+                            [
+                                "earth_mirror",
+                                "fire_mirror",
+                                "water_mirror",
+                                "wind_mirror"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "broadcast_key_items": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0, 0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0, 0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "1, 1",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 54,
+                        "item_width": 54,
+                        "rows": [
+                            [
+                                "progressive_chocobo",
+                                "blue_narciss",
+                                "progressive_airship",
+                                "stellazzio"
+                            ],
+                            [
+                                "earth_mirror",
+                                "fire_mirror",
+                                "water_mirror",
+                                "wind_mirror"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,70 @@
+{
+  "gizamalukes_grotto": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "701",
+        "content": {
+          "type": "map",
+          "maps": [
+            "701"
+          ]
+        }
+      },
+      {
+        "title": "702",
+        "content": {
+          "type": "map",
+          "maps": [
+            "702"
+          ]
+        }
+      },
+      {
+        "title": "703",
+        "content": {
+          "type": "map",
+          "maps": [
+            "703"
+          ]
+        }
+      },
+      {
+        "title": "704",
+        "content": {
+          "type": "map",
+          "maps": [
+            "704"
+          ]
+        }
+      },
+      {
+        "title": "705",
+        "content": {
+          "type": "map",
+          "maps": [
+            "705"
+          ]
+        }
+      },
+      {
+        "title": "706",
+        "content": {
+          "type": "map",
+          "maps": [
+            "706"
+          ]
+        }
+      },
+      {
+        "title": "707",
+        "content": {
+          "type": "map",
+          "maps": [
+            "707"
+          ]
+        }
+      }
+    ]
+  }
+}

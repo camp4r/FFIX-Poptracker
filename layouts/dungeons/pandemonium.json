@@ -1,0 +1,196 @@
+{
+  "pandemonium": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "2700",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2700"
+          ]
+        }
+      },
+      {
+        "title": "2701",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2701"
+          ]
+        }
+      },
+      {
+        "title": "2702",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2702"
+          ]
+        }
+      },
+      {
+        "title": "2703",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2703"
+          ]
+        }
+      },
+      {
+        "title": "2704",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2704"
+          ]
+        }
+      },
+      {
+        "title": "2705",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2705"
+          ]
+        }
+      },
+      {
+        "title": "2706",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2706"
+          ]
+        }
+      },
+      {
+        "title": "2707",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2707"
+          ]
+        }
+      },
+      {
+        "title": "2708",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2708"
+          ]
+        }
+      },
+      {
+        "title": "2709",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2709"
+          ]
+        }
+      },
+      {
+        "title": "2710",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2710"
+          ]
+        }
+      },
+      {
+        "title": "2711",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2711"
+          ]
+        }
+      },
+      {
+        "title": "2712",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2712"
+          ]
+        }
+      },
+      {
+        "title": "2713",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2713"
+          ]
+        }
+      },
+      {
+        "title": "2714",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2714"
+          ]
+        }
+      },
+      {
+        "title": "2715",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2715"
+          ]
+        }
+      },
+      {
+        "title": "2716",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2716"
+          ]
+        }
+      },
+      {
+        "title": "2717",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2717"
+          ]
+        }
+      },
+      {
+        "title": "2718",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2718"
+          ]
+        }
+      },
+      {
+        "title": "2719",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2719"
+          ]
+        }
+      },
+      {
+        "title": "2720",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2720"
+          ]
+        }
+      }
+    ]
+  }
+}

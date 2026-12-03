@@ -1,0 +1,142 @@
+{
+  "iifa_tree": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "1650",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1650"
+          ]
+        }
+      },
+      {
+        "title": "1651",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1651"
+          ]
+        }
+      },
+      {
+        "title": "1652",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1652"
+          ]
+        }
+      },
+      {
+        "title": "1653",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1653"
+          ]
+        }
+      },
+      {
+        "title": "1654",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1654"
+          ]
+        }
+      },
+      {
+        "title": "1655",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1655"
+          ]
+        }
+      },
+      {
+        "title": "1656",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1656"
+          ]
+        }
+      },
+      {
+        "title": "1657",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1657"
+          ]
+        }
+      },
+      {
+        "title": "1663",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1663"
+          ]
+        }
+      },
+      {
+        "title": "1750",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1750"
+          ]
+        }
+      },
+      {
+        "title": "1751",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1751"
+          ]
+        }
+      },
+      {
+        "title": "1752",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1752"
+          ]
+        }
+      },
+      {
+        "title": "1753",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1753"
+          ]
+        }
+      },
+      {
+        "title": "1755",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1755"
+          ]
+        }
+      },
+      {
+        "title": "1756",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1756"
+          ]
+        }
+      }
+    ]
+  }
+}

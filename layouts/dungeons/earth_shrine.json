@@ -1,0 +1,25 @@
+{
+  "earth_shrine": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "2552",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2552"
+          ]
+        }
+      },
+      {
+        "title": "2554",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2554"
+          ]
+        }
+      }
+    ]
+  }
+}

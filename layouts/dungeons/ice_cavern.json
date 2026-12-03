@@ -1,0 +1,124 @@
+{
+  "ice_cavern": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "300",
+        "content": {
+          "type": "map",
+          "maps": [
+            "300"
+          ]
+        }
+      },
+      {
+        "title": "301",
+        "content": {
+          "type": "map",
+          "maps": [
+            "301"
+          ]
+        }
+      },
+      {
+        "title": "302",
+        "content": {
+          "type": "map",
+          "maps": [
+            "302"
+          ]
+        }
+      },
+      {
+        "title": "303",
+        "content": {
+          "type": "map",
+          "maps": [
+            "303"
+          ]
+        }
+      },
+      {
+        "title": "304",
+        "content": {
+          "type": "map",
+          "maps": [
+            "304"
+          ]
+        }
+      },
+      {
+        "title": "305",
+        "content": {
+          "type": "map",
+          "maps": [
+            "305"
+          ]
+        }
+      },
+      {
+        "title": "306",
+        "content": {
+          "type": "map",
+          "maps": [
+            "306"
+          ]
+        }
+      },
+      {
+        "title": "307",
+        "content": {
+          "type": "map",
+          "maps": [
+            "307"
+          ]
+        }
+      },
+      {
+        "title": "308",
+        "content": {
+          "type": "map",
+          "maps": [
+            "308"
+          ]
+        }
+      },
+      {
+        "title": "309",
+        "content": {
+          "type": "map",
+          "maps": [
+            "309"
+          ]
+        }
+      },
+      {
+        "title": "310",
+        "content": {
+          "type": "map",
+          "maps": [
+            "310"
+          ]
+        }
+      },
+      {
+        "title": "311",
+        "content": {
+          "type": "map",
+          "maps": [
+            "311"
+          ]
+        }
+      },
+      {
+        "title": "312",
+        "content": {
+          "type": "map",
+          "maps": [
+            "312"
+          ]
+        }
+      }
+    ]
+  }
+}

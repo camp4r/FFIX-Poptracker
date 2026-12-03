@@ -1,0 +1,55 @@
+{
+  "tracker_default": {
+    "type": "container",
+    "background": "#1e1e1e",
+    "content": {
+      "type": "dock",
+      "content": [
+        {
+          "type": "dock",
+          "dock": "left",
+          "h_alignment": "stretch",
+          "v_alignment": "stretch",
+          "content": [
+            {
+              "type": "group",
+              "header": "Party Members",
+              "dock": "top",
+              "content": {
+                "type": "layout",
+                "key": "party_members"
+              }
+            },
+            {
+              "type": "group",
+              "header": "Key Items",
+              "dock": "top",
+              "content": {
+                "type": "layout",
+                "key": "key_items"
+              }
+            },
+            {
+              "type": "group",
+              "header": "Permits",
+              "dock": "top",
+              "content": {
+                "type": "layout",
+                "key": "permits"
+              }
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "header": "Maps",
+          "v_alignment": "top",
+          "content": {
+            "type": "layout",
+            "key": "tabs"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "gargan_roo": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "950",
+        "content": {
+          "type": "map",
+          "maps": [
+            "950"
+          ]
+        }
+      },
+      {
+        "title": "951",
+        "content": {
+          "type": "map",
+          "maps": [
+            "951"
+          ]
+        }
+      },
+      {
+        "title": "952",
+        "content": {
+          "type": "map",
+          "maps": [
+            "952"
+          ]
+        }
+      },
+      {
+        "title": "953",
+        "content": {
+          "type": "map",
+          "maps": [
+            "953"
+          ]
+        }
+      },
+      {
+        "title": "954",
+        "content": {
+          "type": "map",
+          "maps": [
+            "954"
+          ]
+        }
+      },
+      {
+        "title": "956",
+        "content": {
+          "type": "map",
+          "maps": [
+            "956"
+          ]
+        }
+      }
+    ]
+  }
+}

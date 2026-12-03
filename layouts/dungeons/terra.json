@@ -1,0 +1,88 @@
+{
+  "terra": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "2600",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2600"
+          ]
+        }
+      },
+      {
+        "title": "2601",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2601"
+          ]
+        }
+      },
+      {
+        "title": "2602",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2602"
+          ]
+        }
+      },
+      {
+        "title": "2603",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2603"
+          ]
+        }
+      },
+      {
+        "title": "2604",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2604"
+          ]
+        }
+      },
+      {
+        "title": "2605",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2605"
+          ]
+        }
+      },
+      {
+        "title": "2606",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2606"
+          ]
+        }
+      },
+      {
+        "title": "2607",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2607"
+          ]
+        }
+      },
+      {
+        "title": "2608",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2608"
+          ]
+        }
+      }
+    ]
+  }
+}

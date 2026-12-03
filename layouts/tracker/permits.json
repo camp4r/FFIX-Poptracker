@@ -1,0 +1,120 @@
+{
+    "permits": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0, 0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0, 0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "1, 1",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 40,
+                        "item_width": 40,
+                        "rows": [
+                            [
+                                "progressive_alexandria_pass",
+                                "progressive_dali_pass",
+                                "progressive_lindblum_pass",
+                                "progressive_treno_crest"
+                            ],
+                            [
+                                "cleyra_pass",
+                                "conde_petie_pass",
+                                "progressive_black_mage_pass",
+                                "madain_sari_pass"
+                            ],
+                            [
+                                "esto_gaza_pass",
+                                "shimmering_pearl",
+                                "daguerreo_token"
+                            ],
+                            [
+                                "evil_forest_pass",
+                                "ice_cavern_pass",
+                                "gizamaluke_bell",
+                                "protection_bell"
+                            ],
+                            [
+                                "continental_gate_key",
+                                "iifa_tree_spores",
+                                "desert_palace_key",
+                                "gulug_stone"
+                            ],
+                            [
+                                "gulug_crest",
+                                "ipsen_mirror",
+                                "memoria_shard"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "broadcast_permits": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0, 0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0, 0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "1, 1",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 54,
+                        "item_width": 54,
+                        "rows": [
+                            [
+                                "progressive_alexandria_pass",
+                                "progressive_dali_pass",
+                                "progressive_lindblum_pass",
+                                "progressive_treno_crest"
+                            ],
+                            [
+                                "cleyra_pass",
+                                "conde_petie_pass",
+                                "progressive_black_mage_pass",
+                                "madain_sari_pass"
+                            ],
+                            [
+                                "esto_gaza_pass",
+                                "shimmering_pearl",
+                                "daguerreo_token"
+                            ],
+                            [
+                                "evil_forest_pass",
+                                "ice_cavern_pass",
+                                "gizamaluke_bell",
+                                "protection_bell"
+                            ],
+                            [
+                                "continental_gate_key",
+                                "iifa_tree_spores",
+                                "desert_palace_key",
+                                "gulug_stone"
+                            ],
+                            [
+                                "gulug_crest",
+                                "ipsen_mirror",
+                                "memoria_shard"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

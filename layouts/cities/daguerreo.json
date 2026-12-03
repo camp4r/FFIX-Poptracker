@@ -1,0 +1,43 @@
+{
+  "daguerreo": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "2800",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2800"
+          ]
+        }
+      },
+      {
+        "title": "2801",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2801"
+          ]
+        }
+      },
+      {
+        "title": "2802",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2802"
+          ]
+        }
+      },
+      {
+        "title": "2803",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2803"
+          ]
+        }
+      }
+    ]
+  }
+}

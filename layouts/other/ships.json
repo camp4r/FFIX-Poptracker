@@ -1,0 +1,43 @@
+{
+  "ships": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "2750",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2750"
+          ]
+        }
+      },
+      {
+        "title": "2753",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2753"
+          ]
+        }
+      },
+      {
+        "title": "2754",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2754"
+          ]
+        }
+      },
+      {
+        "title": "2755",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2755"
+          ]
+        }
+      }
+    ]
+  }
+}

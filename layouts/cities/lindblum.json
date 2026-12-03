@@ -1,0 +1,417 @@
+{
+  "lindblum_districts": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "550",
+        "content": {
+          "type": "map",
+          "maps": [
+            "550"
+          ]
+        }
+      },
+      {
+        "title": "551",
+        "content": {
+          "type": "map",
+          "maps": [
+            "551"
+          ]
+        }
+      },
+      {
+        "title": "552",
+        "content": {
+          "type": "map",
+          "maps": [
+            "552"
+          ]
+        }
+      },
+      {
+        "title": "553",
+        "content": {
+          "type": "map",
+          "maps": [
+            "553"
+          ]
+        }
+      },
+      {
+        "title": "554",
+        "content": {
+          "type": "map",
+          "maps": [
+            "554"
+          ]
+        }
+      },
+      {
+        "title": "555",
+        "content": {
+          "type": "map",
+          "maps": [
+            "555"
+          ]
+        }
+      },
+      {
+        "title": "556",
+        "content": {
+          "type": "map",
+          "maps": [
+            "556"
+          ]
+        }
+      },
+      {
+        "title": "557",
+        "content": {
+          "type": "map",
+          "maps": [
+            "557"
+          ]
+        }
+      },
+      {
+        "title": "558",
+        "content": {
+          "type": "map",
+          "maps": [
+            "558"
+          ]
+        }
+      },
+      {
+        "title": "559",
+        "content": {
+          "type": "map",
+          "maps": [
+            "559"
+          ]
+        }
+      },
+      {
+        "title": "560",
+        "content": {
+          "type": "map",
+          "maps": [
+            "560"
+          ]
+        }
+      },
+      {
+        "title": "561",
+        "content": {
+          "type": "map",
+          "maps": [
+            "561"
+          ]
+        }
+      },
+      {
+        "title": "562",
+        "content": {
+          "type": "map",
+          "maps": [
+            "562"
+          ]
+        }
+      },
+      {
+        "title": "563",
+        "content": {
+          "type": "map",
+          "maps": [
+            "563"
+          ]
+        }
+      },
+      {
+        "title": "564",
+        "content": {
+          "type": "map",
+          "maps": [
+            "564"
+          ]
+        }
+      },
+      {
+        "title": "565",
+        "content": {
+          "type": "map",
+          "maps": [
+            "565"
+          ]
+        }
+      },
+      {
+        "title": "566",
+        "content": {
+          "type": "map",
+          "maps": [
+            "566"
+          ]
+        }
+      },
+      {
+        "title": "567",
+        "content": {
+          "type": "map",
+          "maps": [
+            "567"
+          ]
+        }
+      },
+      {
+        "title": "568",
+        "content": {
+          "type": "map",
+          "maps": [
+            "568"
+          ]
+        }
+      },
+      {
+        "title": "569",
+        "content": {
+          "type": "map",
+          "maps": [
+            "569"
+          ]
+        }
+      },
+      {
+        "title": "570",
+        "content": {
+          "type": "map",
+          "maps": [
+            "570"
+          ]
+        }
+      },
+      {
+        "title": "571",
+        "content": {
+          "type": "map",
+          "maps": [
+            "571"
+          ]
+        }
+      },
+      {
+        "title": "572",
+        "content": {
+          "type": "map",
+          "maps": [
+            "572"
+          ]
+        }
+      },
+      {
+        "title": "573",
+        "content": {
+          "type": "map",
+          "maps": [
+            "573"
+          ]
+        }
+      }
+    ]
+  },
+  "lindblum_castle": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "600",
+        "content": {
+          "type": "map",
+          "maps": [
+            "600"
+          ]
+        }
+      },
+      {
+        "title": "601",
+        "content": {
+          "type": "map",
+          "maps": [
+            "601"
+          ]
+        }
+      },
+      {
+        "title": "602",
+        "content": {
+          "type": "map",
+          "maps": [
+            "602"
+          ]
+        }
+      },
+      {
+        "title": "603",
+        "content": {
+          "type": "map",
+          "maps": [
+            "603"
+          ]
+        }
+      },
+      {
+        "title": "604",
+        "content": {
+          "type": "map",
+          "maps": [
+            "604"
+          ]
+        }
+      },
+      {
+        "title": "605",
+        "content": {
+          "type": "map",
+          "maps": [
+            "605"
+          ]
+        }
+      },
+      {
+        "title": "606",
+        "content": {
+          "type": "map",
+          "maps": [
+            "606"
+          ]
+        }
+      },
+      {
+        "title": "607",
+        "content": {
+          "type": "map",
+          "maps": [
+            "607"
+          ]
+        }
+      },
+      {
+        "title": "608",
+        "content": {
+          "type": "map",
+          "maps": [
+            "608"
+          ]
+        }
+      },
+      {
+        "title": "609",
+        "content": {
+          "type": "map",
+          "maps": [
+            "609"
+          ]
+        }
+      },
+      {
+        "title": "610",
+        "content": {
+          "type": "map",
+          "maps": [
+            "610"
+          ]
+        }
+      },
+      {
+        "title": "611",
+        "content": {
+          "type": "map",
+          "maps": [
+            "611"
+          ]
+        }
+      },
+      {
+        "title": "612",
+        "content": {
+          "type": "map",
+          "maps": [
+            "612"
+          ]
+        }
+      },
+      {
+        "title": "613",
+        "content": {
+          "type": "map",
+          "maps": [
+            "613"
+          ]
+        }
+      },
+      {
+        "title": "614",
+        "content": {
+          "type": "map",
+          "maps": [
+            "614"
+          ]
+        }
+      },
+      {
+        "title": "615",
+        "content": {
+          "type": "map",
+          "maps": [
+            "615"
+          ]
+        }
+      },
+      {
+        "title": "616",
+        "content": {
+          "type": "map",
+          "maps": [
+            "616"
+          ]
+        }
+      },
+      {
+        "title": "617",
+        "content": {
+          "type": "map",
+          "maps": [
+            "617"
+          ]
+        }
+      },
+      {
+        "title": "618",
+        "content": {
+          "type": "map",
+          "maps": [
+            "618"
+          ]
+        }
+      },
+      {
+        "title": "619",
+        "content": {
+          "type": "map",
+          "maps": [
+            "619"
+          ]
+        }
+      },
+      {
+        "title": "620",
+        "content": {
+          "type": "map",
+          "maps": [
+            "620"
+          ]
+        }
+      }
+    ]
+  }
+}

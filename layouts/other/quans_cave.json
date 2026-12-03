@@ -1,0 +1,43 @@
+{
+  "quans_cave": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "1950",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1950"
+          ]
+        }
+      },
+      {
+        "title": "1951",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1951"
+          ]
+        }
+      },
+      {
+        "title": "1952",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1952"
+          ]
+        }
+      },
+      {
+        "title": "1953",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1953"
+          ]
+        }
+      }
+    ]
+  }
+}

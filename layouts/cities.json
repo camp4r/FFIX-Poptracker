@@ -1,0 +1,116 @@
+{
+  "cities": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "type": "dock",
+        "header": "Alexandria",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Districts",
+              "content": {
+                "type": "layout",
+                "key": "alexandria_districts"
+              }
+            },
+            {
+              "title": "Castle",
+              "content": {
+                "type": "layout",
+                "key": "alexandria_castle"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Black Mage Village",
+        "content": {
+          "type": "layout",
+          "key": "black_mage_village"
+        }
+      },
+      {
+        "title": "Bran Bal",
+        "content": {
+          "type": "layout",
+          "key": "bran_bal"
+        }
+      },
+      {
+        "title": "Cleyra",
+        "content": {
+          "type": "layout",
+          "key": "cleyra"
+        }
+      },
+      {
+        "title": "Conde Petie",
+        "content": {
+          "type": "layout",
+          "key": "conde_petie"
+        }
+      },
+      {
+        "title": "Daguerreo",
+        "content": {
+          "type": "layout",
+          "key": "daguerreo"
+        }
+      },
+      {
+        "title": "Dali",
+        "content": {
+          "type": "layout",
+          "key": "dali"
+        }
+      },
+      {
+        "title": "Esto Gaza",
+        "content": {
+          "type": "layout",
+          "key": "esto_gaza"
+        }
+      },
+      {
+        "type": "dock",
+        "header": "Lindblum",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Districts",
+              "content": {
+                "type": "layout",
+                "key": "lindblum_districts"
+              }
+            },
+            {
+              "title": "Castle",
+              "content": {
+                "type": "layout",
+                "key": "lindblum_castle"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Madain Sari",
+        "content": {
+          "type": "layout",
+          "key": "madain_sari"
+        }
+      },
+      {
+        "title": "Treno",
+        "content": {
+          "type": "layout",
+          "key": "treno"
+        }
+      }
+    ]
+  }
+}

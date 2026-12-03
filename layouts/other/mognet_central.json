@@ -1,0 +1,16 @@
+{
+  "mognet_central": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "3100",
+        "content": {
+          "type": "map",
+          "maps": [
+            "3100"
+          ]
+        }
+      }
+    ]
+  }
+}

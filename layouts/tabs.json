@@ -1,0 +1,46 @@
+{
+  "tabs": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Overworld",
+        "content": {
+          "type": "map",
+          "maps": [
+            "overworld"
+          ]
+        }
+      },
+      {
+        "title": "Cities",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "cities"
+          }
+        }
+      },
+      {
+        "title": "Dungeons",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "dungeons"
+          }
+        }
+      },
+      {
+        "title": "Other",
+        "content": {
+          "type": "dock",
+          "content": {
+            "type": "layout",
+            "key": "other"
+          }
+        }
+      }
+    ]
+  }
+}

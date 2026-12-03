@@ -1,0 +1,200 @@
+[
+    {
+        "name": "Randomize Chests",
+        "type": "toggle",
+        "img": "images/chest_closed.png",
+        "initial_active_state": false,
+        "codes": "randomize_chests"
+    },
+    {
+        "name": "Randomize Hidden Chests",
+        "type": "toggle",
+        "img": "images/settings/hidden_chest.png",
+        "initial_active_state": false,
+        "codes": "randomize_hidden_chests"
+    },
+    {
+        "name": "Randomize Items",
+        "type": "toggle",
+        "img": "images/settings/hidden_item.png",
+        "initial_active_state": false,
+        "codes": "randomize_items"
+    },
+    {
+        "name": "Randomize Gil Rewards",
+        "type": "toggle",
+        "img": "images/settings/hidden_gil.png",
+        "initial_active_state": false,
+        "codes": "randomize_gil_rewards"
+    },
+    {
+        "name": "Randomize Cards",
+        "type": "toggle",
+        "img": "images/settings/cards.png",
+        "initial_active_state": false,
+        "codes": "randomize_cards"
+    },
+    {
+        "name": "Shop Sanity",
+        "type": "toggle",
+        "img": "images/settings/shop_sanity.png",
+        "initial_active_state": false,
+        "codes": "shop_sanity"
+    },
+    {
+        "name": "Boss Sanity",
+        "type": "toggle",
+        "img": "images/settings/boss_sanity.png",
+        "initial_active_state": false,
+        "codes": "boss_sanity"
+    },
+    {
+        "name": "Super Boss Checks",
+        "type": "toggle",
+        "img": "images/settings/super_boss.png",
+        "initial_active_state": false,
+        "codes": "superboss_checks"
+    },
+    {
+        "name": "Excalibur II Side Quest",
+        "type": "toggle",
+        "img": "images/settings/excalibur_2.png",
+        "initial_active_state": false,
+        "codes": "excalibur_ii_side_quest"
+    },
+    {
+        "name": "Mognet Side Quest",
+        "type": "toggle",
+        "img": "images/settings/mognet.png",
+        "initial_active_state": false,
+        "codes": "mognet_side_quest"
+    },
+    {
+        "name": "Jump Rope Side Quest",
+        "type": "toggle",
+        "img": "images/settings/jump_rope.png",
+        "initial_active_state": false,
+        "codes": "jump_rope_side_quest"
+    },
+    {
+        "name": "Stiltzkin Side Quest",
+        "type": "toggle",
+        "img": "images/settings/stiltzkin.png",
+        "initial_active_state": false,
+        "codes": "stiltzkin_side_quest"
+    },
+    {
+        "name": "Hippaul Racing Side Quest",
+        "type": "toggle",
+        "img": "images/settings/racing.png",
+        "initial_active_state": false,
+        "codes": "hippaul_racing_side_quest"
+    },
+    {
+        "name": "Excalibur Side Quest",
+        "type": "toggle",
+        "img": "images/settings/excalibur.png",
+        "initial_active_state": false,
+        "codes": "excalibur_side_quest"
+    },
+    {
+        "name": "Chocobo Side Quest",
+        "type": "toggle",
+        "img": "images/settings/chocobo.png",
+        "initial_active_state": false,
+        "codes": "chocobo_side_quest"
+    },
+    {
+        "name": "Protect Ring Side Quest",
+        "type": "toggle",
+        "img": "images/settings/protect_ring.png",
+        "initial_active_state": false,
+        "codes": "protect_ring_side_quest"
+    },
+    {
+        "name": "Frog Catching Side Quest",
+        "type": "toggle",
+        "img": "images/settings/frog.png",
+        "initial_active_state": false,
+        "codes": "frog_catching_side_quest"
+    },
+    {
+        "name": "Stellazzio Side Quest",
+        "type": "toggle",
+        "img": "images/settings/stellazzio.png",
+        "initial_active_state": false,
+        "codes": "stellazzio_side_quest"
+    },
+    {
+        "name": "Card Tournament Side Quest",
+        "type": "toggle",
+        "img": "images/settings/card_tournament.png",
+        "initial_active_state": false,
+        "codes": "card_tournament_side_quest"
+    },
+    {
+        "name": "Rank S Side Quest",
+        "type": "toggle",
+        "img": "images/settings/s_rank.png",
+        "initial_active_state": false,
+        "codes": "rank_s_side_quest"
+    },
+    {
+        "name": "Awaken Chocobo",
+        "type": "toggle",
+        "img": "images/settings/awaken.png",
+        "initial_active_state": false,
+        "codes": "awaken_chocobo"
+    },
+    {
+        "name": "Starting Zone",
+        "type": "progressive",
+        "allow_disabled": false,
+        "codes": "starting_zone",
+        "stages": [
+            {
+                "name": "Mist Continent",
+                "img": "images/settings/mist.png",
+                "codes": "start_mist"
+            },
+            {
+                "name": "Outer Continent",
+                "img": "images/settings/outer.png",
+                "codes": "start_outer"
+            },
+            {
+                "name": "Forgotten Continent",
+                "img": "images/settings/forgotten.png",
+                "codes": "start_forgotten"
+            },
+            {
+                "name": "Lost Continent",
+                "img": "images/settings/lost.png",
+                "codes": "start_lost"
+            },
+            {
+                "name": "Salvage Archipelago",
+                "img": "images/settings/salvage.png",
+                "codes": "start_salvage"
+            }
+        ]
+    },
+    {
+        "name": "Goal",
+        "type": "progressive",
+        "allow_disabled": false,
+        "codes": "goal",
+        "stages": [
+            {
+                "name": "Necron",
+                "img": "images/settings/necron.png",
+                "codes": "goal_necron"
+            },
+            {
+                "name": "4 Mirrors",
+                "img": "images/settings/earth_mirror.png",
+                "codes": "goal_4_mirrors"
+            }
+        ]
+    }
+]

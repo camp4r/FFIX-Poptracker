@@ -1,0 +1,97 @@
+{
+  "conde_petie": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "1500",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1500"
+          ]
+        }
+      },
+      {
+        "title": "1501",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1501"
+          ]
+        }
+      },
+      {
+        "title": "1502",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1502"
+          ]
+        }
+      },
+      {
+        "title": "1503",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1503"
+          ]
+        }
+      },
+      {
+        "title": "1504",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1504"
+          ]
+        }
+      },
+      {
+        "title": "1505",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1505"
+          ]
+        }
+      },
+      {
+        "title": "1506",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1506"
+          ]
+        }
+      },
+      {
+        "title": "1507",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1507"
+          ]
+        }
+      },
+      {
+        "title": "1508",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1508"
+          ]
+        }
+      },
+      {
+        "title": "1509",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1509"
+          ]
+        }
+      }
+    ]
+  }
+}

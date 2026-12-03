@@ -1,0 +1,52 @@
+{
+  "esto_gaza": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "2300",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2300"
+          ]
+        }
+      },
+      {
+        "title": "2301",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2301"
+          ]
+        }
+      },
+      {
+        "title": "2303",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2303"
+          ]
+        }
+      },
+      {
+        "title": "2304",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2304"
+          ]
+        }
+      },
+      {
+        "title": "2305",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2305"
+          ]
+        }
+      }
+    ]
+  }
+}

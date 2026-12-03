@@ -1,0 +1,106 @@
+{
+  "ipsens_castle": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "2500",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2500"
+          ]
+        }
+      },
+      {
+        "title": "2502",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2502"
+          ]
+        }
+      },
+      {
+        "title": "2503",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2503"
+          ]
+        }
+      },
+      {
+        "title": "2504",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2504"
+          ]
+        }
+      },
+      {
+        "title": "2505",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2505"
+          ]
+        }
+      },
+      {
+        "title": "2506",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2506"
+          ]
+        }
+      },
+      {
+        "title": "2507",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2507"
+          ]
+        }
+      },
+      {
+        "title": "2508",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2508"
+          ]
+        }
+      },
+      {
+        "title": "2509",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2509"
+          ]
+        }
+      },
+      {
+        "title": "2510",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2510"
+          ]
+        }
+      },
+      {
+        "title": "2513",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2513"
+          ]
+        }
+      }
+    ]
+  }
+}

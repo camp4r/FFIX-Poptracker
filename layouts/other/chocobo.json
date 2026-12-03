@@ -1,0 +1,61 @@
+{
+  "chocobo": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "2950",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2950"
+          ]
+        }
+      },
+      {
+        "title": "2951",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2951"
+          ]
+        }
+      },
+      {
+        "title": "2952",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2952"
+          ]
+        }
+      },
+      {
+        "title": "2953",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2953"
+          ]
+        }
+      },
+      {
+        "title": "2954",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2954"
+          ]
+        }
+      },
+      {
+        "title": "2955",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2955"
+          ]
+        }
+      }
+    ]
+  }
+}

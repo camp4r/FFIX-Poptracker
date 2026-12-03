@@ -1,0 +1,88 @@
+{
+    "party_members": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0, 0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0, 0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "1, 1",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 40,
+                        "item_width": 40,
+                        "rows": [
+                            [
+                                "unlock_zidane",
+                                "unlock_vivi",
+                                "unlock_garnet",
+                                "unlock_steiner"
+                            ],
+                            [
+                                "unlock_freya",
+                                "unlock_quina",
+                                "unlock_eiko",
+                                "unlock_amarant"
+                            ],
+                            [
+                                "unlock_cinna",
+                                "unlock_marcus",
+                                "unlock_blank",
+                                "unlock_beatrix"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "broadcast_party_members": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0, 0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0, 0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "1, 1",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 54,
+                        "item_width": 54,
+                        "rows": [
+                            [
+                                "unlock_zidane",
+                                "unlock_vivi",
+                                "unlock_garnet",
+                                "unlock_steiner"
+                            ],
+                            [
+                                "unlock_freya",
+                                "unlock_quina",
+                                "unlock_eiko",
+                                "unlock_amarant"
+                            ],
+                            [
+                                "unlock_cinna",
+                                "unlock_marcus",
+                                "unlock_blank",
+                                "unlock_beatrix"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,34 @@
+{
+  "observatory_mountain": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "455",
+        "content": {
+          "type": "map",
+          "maps": [
+            "455"
+          ]
+        }
+      },
+      {
+        "title": "456",
+        "content": {
+          "type": "map",
+          "maps": [
+            "456"
+          ]
+        }
+      },
+      {
+        "title": "457",
+        "content": {
+          "type": "map",
+          "maps": [
+            "457"
+          ]
+        }
+      }
+    ]
+  }
+}

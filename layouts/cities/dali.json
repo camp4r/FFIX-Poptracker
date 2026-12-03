@@ -1,0 +1,241 @@
+{
+  "dali": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "350",
+        "content": {
+          "type": "map",
+          "maps": [
+            "350"
+          ]
+        }
+      },
+      {
+        "title": "351",
+        "content": {
+          "type": "map",
+          "maps": [
+            "351"
+          ]
+        }
+      },
+      {
+        "title": "352",
+        "content": {
+          "type": "map",
+          "maps": [
+            "352"
+          ]
+        }
+      },
+      {
+        "title": "353",
+        "content": {
+          "type": "map",
+          "maps": [
+            "353"
+          ]
+        }
+      },
+      {
+        "title": "354",
+        "content": {
+          "type": "map",
+          "maps": [
+            "354"
+          ]
+        }
+      },
+      {
+        "title": "355",
+        "content": {
+          "type": "map",
+          "maps": [
+            "355"
+          ]
+        }
+      },
+      {
+        "title": "356",
+        "content": {
+          "type": "map",
+          "maps": [
+            "356"
+          ]
+        }
+      },
+      {
+        "title": "357",
+        "content": {
+          "type": "map",
+          "maps": [
+            "357"
+          ]
+        }
+      },
+      {
+        "title": "358",
+        "content": {
+          "type": "map",
+          "maps": [
+            "358"
+          ]
+        }
+      },
+      {
+        "title": "359",
+        "content": {
+          "type": "map",
+          "maps": [
+            "359"
+          ]
+        }
+      },
+      {
+        "title": "401",
+        "content": {
+          "type": "map",
+          "maps": [
+            "401"
+          ]
+        }
+      },
+      {
+        "title": "402",
+        "content": {
+          "type": "map",
+          "maps": [
+            "402"
+          ]
+        }
+      },
+      {
+        "title": "403",
+        "content": {
+          "type": "map",
+          "maps": [
+            "403"
+          ]
+        }
+      },
+      {
+        "title": "404",
+        "content": {
+          "type": "map",
+          "maps": [
+            "404"
+          ]
+        }
+      },
+      {
+        "title": "405",
+        "content": {
+          "type": "map",
+          "maps": [
+            "405"
+          ]
+        }
+      },
+      {
+        "title": "406",
+        "content": {
+          "type": "map",
+          "maps": [
+            "406"
+          ]
+        }
+      },
+      {
+        "title": "407",
+        "content": {
+          "type": "map",
+          "maps": [
+            "407"
+          ]
+        }
+      },
+      {
+        "title": "408",
+        "content": {
+          "type": "map",
+          "maps": [
+            "408"
+          ]
+        }
+      },
+      {
+        "title": "450",
+        "content": {
+          "type": "map",
+          "maps": [
+            "450"
+          ]
+        }
+      },
+      {
+        "title": "451",
+        "content": {
+          "type": "map",
+          "maps": [
+            "451"
+          ]
+        }
+      },
+      {
+        "title": "500",
+        "content": {
+          "type": "map",
+          "maps": [
+            "500"
+          ]
+        }
+      },
+      {
+        "title": "501",
+        "content": {
+          "type": "map",
+          "maps": [
+            "501"
+          ]
+        }
+      },
+      {
+        "title": "502",
+        "content": {
+          "type": "map",
+          "maps": [
+            "502"
+          ]
+        }
+      },
+      {
+        "title": "503",
+        "content": {
+          "type": "map",
+          "maps": [
+            "503"
+          ]
+        }
+      },
+      {
+        "title": "504",
+        "content": {
+          "type": "map",
+          "maps": [
+            "504"
+          ]
+        }
+      },
+      {
+        "title": "507",
+        "content": {
+          "type": "map",
+          "maps": [
+            "507"
+          ]
+        }
+      }
+    ]
+  }
+}

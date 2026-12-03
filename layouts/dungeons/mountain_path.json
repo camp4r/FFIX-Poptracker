@@ -1,0 +1,79 @@
+{
+  "mountain_path": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "1550",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1550"
+          ]
+        }
+      },
+      {
+        "title": "1551",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1551"
+          ]
+        }
+      },
+      {
+        "title": "1552",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1552"
+          ]
+        }
+      },
+      {
+        "title": "1553",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1553"
+          ]
+        }
+      },
+      {
+        "title": "1554",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1554"
+          ]
+        }
+      },
+      {
+        "title": "1555",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1555"
+          ]
+        }
+      },
+      {
+        "title": "1556",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1556"
+          ]
+        }
+      },
+      {
+        "title": "1557",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1557"
+          ]
+        }
+      }
+    ]
+  }
+}

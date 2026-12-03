@@ -1,0 +1,52 @@
+{
+  "pinnacle_rocks": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "1251",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1251"
+          ]
+        }
+      },
+      {
+        "title": "1252",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1252"
+          ]
+        }
+      },
+      {
+        "title": "1253",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1253"
+          ]
+        }
+      },
+      {
+        "title": "1254",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1254"
+          ]
+        }
+      },
+      {
+        "title": "1256",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1256"
+          ]
+        }
+      }
+    ]
+  }
+}

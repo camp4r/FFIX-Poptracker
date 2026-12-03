@@ -1,0 +1,133 @@
+{
+  "dungeons": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Burmecia",
+        "content": {
+          "type": "layout",
+          "key": "burmecia"
+        }
+      },
+      {
+        "title": "Cleyra's Trunk",
+        "content": {
+          "type": "layout",
+          "key": "cleyras_trunk"
+        }
+      },
+      {
+        "title": "Desert Palace",
+        "content": {
+          "type": "layout",
+          "key": "desert_palace"
+        }
+      },
+      {
+        "title": "Earth Shrine",
+        "content": {
+          "type": "layout",
+          "key": "earth_shrine"
+        }
+      },
+      {
+        "title": "Evil Forest",
+        "content": {
+          "type": "layout",
+          "key": "evil_forest"
+        }
+      },
+      {
+        "title": "Fossil Roo",
+        "content": {
+          "type": "layout",
+          "key": "fossil_roo"
+        }
+      },
+      {
+        "title": "Gargan Roo",
+        "content": {
+          "type": "layout",
+          "key": "gargan_roo"
+        }
+      },
+      {
+        "title": "Gizamaluke's Grotto",
+        "content": {
+          "type": "layout",
+          "key": "gizamalukes_grotto"
+        }
+      },
+      {
+        "title": "Mount Gulug",
+        "content": {
+          "type": "layout",
+          "key": "mount_gulug"
+        }
+      },
+      {
+        "title": "Ice Cavern",
+        "content": {
+          "type": "layout",
+          "key": "ice_cavern"
+        }
+      },
+      {
+        "title": "Iifa Tree",
+        "content": {
+          "type": "layout",
+          "key": "iifa_tree"
+        }
+      },
+      {
+        "title": "Ipsen's Castle",
+        "content": {
+          "type": "layout",
+          "key": "ipsens_castle"
+        }
+      },
+      {
+        "title": "Memoria",
+        "content": {
+          "type": "layout",
+          "key": "memoria"
+        }
+      },
+      {
+        "title": "Mountain Path",
+        "content": {
+          "type": "layout",
+          "key": "mountain_path"
+        }
+      },
+      {
+        "title": "Oeilvert",
+        "content": {
+          "type": "layout",
+          "key": "oeilvert"
+        }
+      },
+      {
+        "title": "Pandemonium",
+        "content": {
+          "type": "layout",
+          "key": "pandemonium"
+        }
+      },
+      {
+        "title": "Pinnacle Rocks",
+        "content": {
+          "type": "layout",
+          "key": "pinnacle_rocks"
+        }
+      },
+      {
+        "title": "Terra",
+        "content": {
+          "type": "layout",
+          "key": "terra"
+        }
+      }
+    ]
+  }
+}

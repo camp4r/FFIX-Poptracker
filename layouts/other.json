@@ -1,0 +1,56 @@
+{
+  "other": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Chocobo",
+        "content": {
+          "type": "layout",
+          "key": "chocobo"
+        }
+      },
+      {
+        "title": "Continental Gates",
+        "content": {
+          "type": "layout",
+          "key": "continental_gates"
+        }
+      },
+      {
+        "title": "Mognet Central",
+        "content": {
+          "type": "layout",
+          "key": "mognet_central"
+        }
+      },
+      {
+        "title": "Observatory Mountain",
+        "content": {
+          "type": "layout",
+          "key": "observatory_mountain"
+        }
+      },
+      {
+        "title": "Quan's Cave",
+        "content": {
+          "type": "layout",
+          "key": "quans_cave"
+        }
+      },
+      {
+        "title": "Qu's Marsh",
+        "content": {
+          "type": "layout",
+          "key": "qus_marsh"
+        }
+      },
+      {
+        "title": "Ships",
+        "content": {
+          "type": "layout",
+          "key": "ships"
+        }
+      }
+    ]
+  }
+}

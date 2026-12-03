@@ -1,0 +1,12 @@
+{
+  "versions": [
+    {
+      "package_version": "1.0.0",
+      "download_url": "https://github.com",
+      "sha256": "PASTE_YOUR_ZIP_SHA256_HASH_HERE",
+      "changelog": [
+        "Initial release with full map tracking, auto-tabbing, and dynamic starting zone logic."
+      ]
+    }
+  ]
+}

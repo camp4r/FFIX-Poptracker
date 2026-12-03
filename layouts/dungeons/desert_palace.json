@@ -1,0 +1,115 @@
+{
+  "desert_palace": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "2201",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2201"
+          ]
+        }
+      },
+      {
+        "title": "2202",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2202"
+          ]
+        }
+      },
+      {
+        "title": "2203",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2203"
+          ]
+        }
+      },
+      {
+        "title": "2206",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2206"
+          ]
+        }
+      },
+      {
+        "title": "2213",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2213"
+          ]
+        }
+      },
+      {
+        "title": "2214",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2214"
+          ]
+        }
+      },
+      {
+        "title": "2215",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2215"
+          ]
+        }
+      },
+      {
+        "title": "2216",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2216"
+          ]
+        }
+      },
+      {
+        "title": "2217",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2217"
+          ]
+        }
+      },
+      {
+        "title": "2220",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2220"
+          ]
+        }
+      },
+      {
+        "title": "2221",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2221"
+          ]
+        }
+      },
+      {
+        "title": "2222",
+        "content": {
+          "type": "map",
+          "maps": [
+            "2222"
+          ]
+        }
+      }
+    ]
+  }
+}

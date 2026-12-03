@@ -1,0 +1,97 @@
+{
+  "black_mage_village": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "1450",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1450"
+          ]
+        }
+      },
+      {
+        "title": "1451",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1451"
+          ]
+        }
+      },
+      {
+        "title": "1452",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1452"
+          ]
+        }
+      },
+      {
+        "title": "1454",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1454"
+          ]
+        }
+      },
+      {
+        "title": "1455",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1455"
+          ]
+        }
+      },
+      {
+        "title": "1456",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1456"
+          ]
+        }
+      },
+      {
+        "title": "1457",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1457"
+          ]
+        }
+      },
+      {
+        "title": "1458",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1458"
+          ]
+        }
+      },
+      {
+        "title": "1459",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1459"
+          ]
+        }
+      },
+      {
+        "title": "1460",
+        "content": {
+          "type": "map",
+          "maps": [
+            "1460"
+          ]
+        }
+      }
+    ]
+  }
+}
