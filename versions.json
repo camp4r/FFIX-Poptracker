@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "package_version": "1.0.1",
+      "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.1/ffix_poptracker_v1.0.1.zip",
+      "sha256": "bda0bb7d15b9df0f8ec17209724f77acff7a9b985930b3def744fdd2077b3148",
+      "changelog": [
+        "Compress images, add Qu's Marsh locations"
+      ]
+    },
+    {
       "package_version": "1.0.0",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.0/ffix_poptracker_v1.0.0.zip",
       "sha256": "c6d9aa12ef9ec560babd7e522dbe0feb0e85a2e2b1488273d814aab32b8e8812",
