@@ -2,8 +2,9 @@
     "name": "Final Fantasy IX Archipelago Tracker",
     "game_name": "Final Fantasy IX",
     "package_version": "1.0.0",
-    "package_uid": "final fantasy ix_ap",
+    "package_uid": "ffix_poptracker",
     "author": "camp4r",
+    "versions_url": "https://github.com/camp4r/FFIX-Poptracker",
     "variants": {
         "Map Tracker": {
             "display_name": "Map Tracker",

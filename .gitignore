@@ -5,6 +5,7 @@ __pycache__/
 *.py
 .venv/
 venv/
+dist/
 
 # PopTracker / Packbuilder temporary & cache files
 locations/.pin_cache.json
