@@ -4,7 +4,7 @@
     "package_version": "1.0.0",
     "package_uid": "ffix_poptracker",
     "author": "camp4r",
-    "versions_url": "https://github.com/camp4r/FFIX-Poptracker",
+    "versions_url": "https://raw.githubusercontent.com/camp4r/FFIX-Poptracker/refs/heads/main/versions.json",
     "variants": {
         "Map Tracker": {
             "display_name": "Map Tracker",
