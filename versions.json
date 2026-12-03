@@ -3,10 +3,10 @@
     {
       "package_version": "1.0.0",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.0/ffix_poptracker_v1.0.0.zip",
-      "sha256": "0d379215360c5acf0e7acb44ff1c83ea75457fb197a98f4e030aaa38f767adc8",
+      "sha256": "182a4d12b3d6cc173faaeb3d40a78230bb5528a220fa947a7fa3da19e73d0f73",
       "changelog": [
         "Initial release with full map tracking, auto-tabbing, and dynamic starting zone logic."
       ]
-    }   
+    }  
   ]
 }
