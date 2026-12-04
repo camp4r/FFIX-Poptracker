@@ -229,7 +229,7 @@ local ACCESS_RULES = {
     ["burmecia"]                = function() return (can_reach("Daines-Horse Basin") or (can_reach("Eunorus Plains") and has("gizamaluke_bell"))) and has("protection_bell") end,
     ["cleyra"]                  = function() return (can_reach("Vube Desert") and has("cleyra_pass")) end,
     ["fossil_roo"]              = function() return (can_reach("Eunorus Plains") or can_reach("Donna Plains")) and has("continental_gate_key") end,
-    ["quans_cave"]              = function() return can_reach("Bentini Heights") end,
+    ["quans_dwelling"]          = function() return can_reach("Bentini Heights") end,
 
     -- Continental Gates
     ["summit_station"]          = function() return can_reach("Nolrich Heights") and has("continental_gate_key") end,
