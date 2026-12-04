@@ -183,15 +183,6 @@
         }
       },
       {
-        "title": "500",
-        "content": {
-          "type": "map",
-          "maps": [
-            "500"
-          ]
-        }
-      },
-      {
         "title": "501",
         "content": {
           "type": "map",

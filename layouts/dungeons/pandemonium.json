@@ -39,15 +39,6 @@
         }
       },
       {
-        "title": "2704",
-        "content": {
-          "type": "map",
-          "maps": [
-            "2704"
-          ]
-        }
-      },
-      {
         "title": "2705",
         "content": {
           "type": "map",
@@ -179,15 +170,6 @@
           "type": "map",
           "maps": [
             "2719"
-          ]
-        }
-      },
-      {
-        "title": "2720",
-        "content": {
-          "type": "map",
-          "maps": [
-            "2720"
           ]
         }
       }
