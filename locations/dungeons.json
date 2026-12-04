@@ -253,11 +253,11 @@
                         "shape": "rect"
                       }
                     ],
+                    "chest_unopened_img": "images/chest_closed.png",
+                    "chest_opened_img": "images/chest_open.png",
                     "visibility_rules": [
                       "shop_sanity"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
                     "sections": [
                       {
                         "name": "Slot 1"
@@ -330,11 +330,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "stiltzkin_side_quest"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "(Soft)"
@@ -387,11 +387,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Beatrix (Round 1)"
@@ -870,11 +870,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "stiltzkin_side_quest"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "(Magic Tag)"
@@ -927,11 +927,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Hilgigars"
@@ -1130,11 +1130,11 @@
                         "shape": "rect"
                       }
                     ],
+                    "chest_unopened_img": "images/chest_closed.png",
+                    "chest_opened_img": "images/chest_open.png",
                     "visibility_rules": [
                       "shop_sanity"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
                     "sections": [
                       {
                         "name": "Slot 1"
@@ -1246,11 +1246,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Valia Pira"
@@ -1367,11 +1367,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Baku"
@@ -1608,11 +1608,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Prison Cage"
@@ -1635,11 +1635,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Plant Brain"
@@ -1694,11 +1694,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "stiltzkin_side_quest"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "(Phoenix Pinion)"
@@ -1820,11 +1820,11 @@
                 "shape": "rect"
               }
             ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
             "visibility_rules": [
               "shop_sanity"
             ],
-            "chest_unopened_img": "images/chest_closed.png",
-            "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
                 "name": "Slot 1"
@@ -1908,11 +1908,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Lani"
@@ -2133,11 +2133,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Gizamaluke"
@@ -2359,11 +2359,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Soulcage"
@@ -2559,11 +2559,11 @@
                         "shape": "rect"
                       }
                     ],
+                    "chest_unopened_img": "images/chest_closed.png",
+                    "chest_opened_img": "images/chest_open.png",
                     "visibility_rules": [
                       "shop_sanity"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
                     "sections": [
                       {
                         "name": "Slot 1"
@@ -2849,11 +2849,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Taharka"
@@ -2975,11 +2975,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Tiamat"
@@ -3048,11 +3048,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Lich"
@@ -3064,11 +3064,11 @@
           {
             "name": "Boss",
             "map_locations": [],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
             "visibility_rules": [
               "boss_sanity"
             ],
-            "chest_unopened_img": "images/chest_closed.png",
-            "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
                 "name": "Nova Dragon"
@@ -3089,11 +3089,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Maliris"
@@ -3116,11 +3116,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Kraken"
@@ -3143,11 +3143,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Deathguise"
@@ -3173,11 +3173,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "superboss_checks"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Hades"
@@ -3392,11 +3392,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Black Waltz No. 1 & Sealion"
@@ -3790,11 +3790,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Red Dragon x2"
@@ -3817,11 +3817,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Meltigemini"
@@ -4000,11 +4000,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "stiltzkin_side_quest"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "(Hi-Potion)"
@@ -4057,11 +4057,11 @@
                         "shape": "rect"
                       }
                     ],
+                    "chest_unopened_img": "images/chest_closed.png",
+                    "chest_opened_img": "images/chest_open.png",
                     "visibility_rules": [
                       "shop_sanity"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
                     "sections": [
                       {
                         "name": "Slot 1"
@@ -4176,11 +4176,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Ark"
@@ -4463,11 +4463,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Amdusias"
@@ -4490,11 +4490,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Abadon"
@@ -4517,11 +4517,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Shell Dragon"
@@ -4544,11 +4544,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Silver Dragon"
@@ -4574,11 +4574,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Kuja"
@@ -4652,11 +4652,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Ralvurahva"
@@ -4687,11 +4687,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Earth Guardian"

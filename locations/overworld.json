@@ -33,14 +33,14 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_sky_chocobo"
         ],
         "visibility_rules": [
           "chocobo_side_quest"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Chocograph Piece)",
@@ -123,14 +123,14 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_sky_chocobo"
         ],
         "visibility_rules": [
           "chocobo_side_quest"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Item_595)",
@@ -209,14 +209,14 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has|superslick, $has_sky_or_air"
         ],
         "visibility_rules": [
           "mognet_side_quest"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Protect Ring)",
@@ -235,11 +235,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|alexandria|1"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Phoenix Down)",
@@ -438,11 +438,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|alexandria|2"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Ice Brand)",
@@ -481,11 +481,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|alexandria|3"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Opal)",
@@ -744,11 +744,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|alexandria|4"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Peridot)",
@@ -835,11 +835,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|bmv|1"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Elixir)",
@@ -1010,11 +1010,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|bmv|2"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Kupo Nut)",
@@ -1057,11 +1057,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|burmecia"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Cancer)",
@@ -1204,11 +1204,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|cleyra"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Phoenix Down)",
@@ -1295,11 +1295,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|cleyra"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Phoenix Pinion)",
@@ -1498,11 +1498,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|conde_petie"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(2700 Gil)",
@@ -1593,11 +1593,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|conde_petie"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Tent)",
@@ -1640,11 +1640,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|daguerreo"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Rank S Medal)",
@@ -1807,11 +1807,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|dali|1"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(120 Gil)",
@@ -1962,11 +1962,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|dali|2"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Mini-Brahne)",
@@ -2005,11 +2005,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|desert_palace"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Promist Ring)",
@@ -2176,11 +2176,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|esto_gaza"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Wing Edge)",
@@ -2327,11 +2327,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|evil_forest"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Blank's Medicine)",
@@ -2414,11 +2414,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|fossil_roo"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Survival Vest)",
@@ -2557,11 +2557,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|gizamaluke"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Gizamaluke Bell)",
@@ -2636,11 +2636,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|iifa_tree"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Ruby)",
@@ -2695,11 +2695,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|iifa_tree"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Aquamarine)",
@@ -2718,11 +2718,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|ipsen"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Barette)",
@@ -2925,11 +2925,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|lindblum|1"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(163 Gil)",
@@ -3100,11 +3100,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|lindblum|2"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Item_606)",
@@ -3359,11 +3359,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|lindblum|3"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Sagittarius)",
@@ -3566,11 +3566,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|madain_sari"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Libra)",
@@ -3721,11 +3721,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|memoria"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Kain's Lance)",
@@ -3796,11 +3796,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|ice_cavern"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Tent)",
@@ -3879,11 +3879,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|observatory_mountain"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(135 Gil)",
@@ -3906,11 +3906,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|summit_station"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Gate Pass)",
@@ -4033,14 +4033,14 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_chocobo"
         ],
         "visibility_rules": [
           "chocobo_side_quest"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Chocograph Piece)",
@@ -4204,11 +4204,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|alexandria|2"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Mythril Vest)",
@@ -4239,11 +4239,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|pinnacle_rocks"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Phoenix Down)",
@@ -4266,11 +4266,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|quans_dwelling"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Scorpio)",
@@ -4305,11 +4305,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|treno_arch"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Elixir)",
@@ -4336,11 +4336,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|bohden_arch"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Ether)",
@@ -4363,11 +4363,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|burmecian_arch"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Tent)",
@@ -4390,11 +4390,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|melda_arch"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Potion)",
@@ -4417,14 +4417,14 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_reef_chocobo"
         ],
         "visibility_rules": [
           "chocobo_side_quest"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Chocograph Piece)",
@@ -4495,11 +4495,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|mount_gulug"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Red Hat)",
@@ -4558,11 +4558,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|oeilvert"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Remedy)",
@@ -4749,11 +4749,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|terra"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Coronet)",
@@ -4792,11 +4792,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|terra"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Minerva's Plate)",
@@ -4971,11 +4971,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|terra"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Holy Miter)",
@@ -5034,11 +5034,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|treno|1"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Power Belt)",
@@ -5273,11 +5273,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|treno|1"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Chain Plate)",
@@ -5304,11 +5304,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|treno|2"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Chimera Armlet)",
@@ -5471,11 +5471,11 @@
             "shape": "rect"
           }
         ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
         "access_rules": [
           "$has_access|earth_shrine"
         ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "Earth Guardian",

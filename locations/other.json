@@ -137,11 +137,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "superboss_checks"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Ozma"
@@ -483,11 +483,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "shop_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Slot 1"
@@ -567,11 +567,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "boss_sanity"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Black Waltz No. 3 (Rematch)"
@@ -710,14 +710,14 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "access_rules": [
                   "$has_access|marsh, $has|unlock_quina"
                 ],
                 "visibility_rules": [
                   "frog_catching_side_quest"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "(Ore) (2)"
@@ -756,11 +756,11 @@
                     "shape": "rect"
                   }
                 ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "superboss_checks"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
                     "name": "Quale"
