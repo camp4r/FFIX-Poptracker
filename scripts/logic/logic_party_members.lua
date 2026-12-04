@@ -1,9 +1,6 @@
 require("scripts.logic.logic_helper")
 
-local CACHED_MEMBERS = 0
-
 function has_party(amount)
-    if tonumber(amount) <= CACHED_MEMBERS then return true end
     local current_members = 1
     if has_vivi() then
         current_members = current_members + 1
@@ -38,7 +35,6 @@ function has_party(amount)
     if has_beatrix() then
         current_members = current_members + 1
     end
-    CACHED_MEMBERS = current_members
     return tonumber(amount) <= current_members
 end
 
