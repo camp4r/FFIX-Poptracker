@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "package_version": "1.0.2",
+      "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.2/ffix_poptracker_v1.0.2.zip",
+      "sha256": "ba32e2ef27612e55fbf5547eb33e7bb882cec6f1b83849a67d6c06bba4d76606",
+      "changelog": [
+        "Renamed Quan's Cave to Dwelling",
+        "Separated Qu's Marsh Mois into individual location",
+        "Fixed Libra location",
+        "Fixed Alexandria/Lindblum auto-tab",
+        "Improved auto-tab design",
+        "Fixed choco awaken accessibility"
+      ]
+    },
+    {
       "package_version": "1.0.1",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.1/ffix_poptracker_v1.0.1.zip",
       "sha256": "bda0bb7d15b9df0f8ec17209724f77acff7a9b985930b3def744fdd2077b3148",
@@ -15,6 +28,6 @@
       "changelog": [
         "Initial release with full map tracking, auto-tabbing, and dynamic starting zone logic."
       ]
-    } 
+    }
   ]
 }
