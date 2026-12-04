@@ -2,7 +2,7 @@ require("scripts.logic.logic_helper")
 require("scripts.logic.logic_key_items")
 require("scripts.logic.logic_party_members")
 
-local CHOCO_IS_AWAKENED = false
+local IS_AWAKEN_CHOCOBO = false
 
 -- Checks progressive chocobo count and if awaken_chocobo is set
 function has_chocobo(tier)
@@ -10,7 +10,7 @@ function has_chocobo(tier)
     if not has("progressive_chocobo", tier) then
         return false
     end
-    return CHOCO_IS_AWAKENED
+    return IS_AWAKEN_CHOCOBO
 end
 
 function has_reef_or_ocean()
@@ -192,15 +192,15 @@ local function set_reachable()
         start_region = STARTING_ZONE_BY_STAGE[zone_obj.CurrentStage] or "Eunorus Plains"
     end
 
-    -- opt_awaken_chocobo ON (true / 1) = pre-awakened; OFF (false / 0) = must reach King Ed Plains
-    CHOCO_IS_AWAKENED = has("choco_awakened")
+    -- awaken_chocobo ON (true / 1) = pre-awakened; OFF (false / 0) = must reach King Ed Plains
+    IS_AWAKEN_CHOCOBO = has("awaken_chocobo")
 
     -- Pass 1: Traverse with initial Chocobo state
     local visited = traverse_graph(start_region)
 
     -- Pass 2: If Chocobo wasn't pre-awakened, awaken it once King Ed Plains (Chocobo's Forest) is reachable
-    if not CHOCO_IS_AWAKENED and visited["King Ed Plains"] and has("progressive_chocobo", 1) then
-        CHOCO_IS_AWAKENED = true
+    if not IS_AWAKEN_CHOCOBO and visited["King Ed Plains"] and has("progressive_chocobo", 1) then
+        IS_AWAKEN_CHOCOBO = true
         visited = traverse_graph(start_region)
     end
 
