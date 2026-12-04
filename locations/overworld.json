@@ -4175,7 +4175,15 @@
       },
       {
         "name": "Qu's Marsh (Mist)",
-        "map_locations": [],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 786,
+            "y": 766,
+            "size": 16,
+            "shape": "rect"
+          }
+        ],
         "chest_unopened_img": "images/chest_closed.png",
         "chest_opened_img": "images/chest_open.png",
         "sections": [
