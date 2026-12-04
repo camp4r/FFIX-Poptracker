@@ -40,7 +40,7 @@ Tracker:AddLayouts("layouts/other/chocobo.json")
 Tracker:AddLayouts("layouts/other/continental_gates.json")
 Tracker:AddLayouts("layouts/other/mognet_central.json")
 Tracker:AddLayouts("layouts/other/observatory_mountain.json")
-Tracker:AddLayouts("layouts/other/quans_cave.json")
+Tracker:AddLayouts("layouts/other/quans_dwelling.json")
 Tracker:AddLayouts("layouts/other/qus_marsh.json")
 Tracker:AddLayouts("layouts/other/ships.json")
 
