@@ -22,9 +22,6 @@
                     "shape": "rect"
                   }
                 ],
-                "visibility_rules": [
-                  ""
-                ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "sections": [
@@ -680,12 +677,6 @@
         "children": [
           {
             "name": "656",
-            "access_rules": [
-              "$has_access|marsh, $has|unlock_quina"
-            ],
-            "visibility_rules": [
-              "frog_catching_side_quest"
-            ],
             "children": [
               {
                 "name": "Catch Frogs",
@@ -718,6 +709,12 @@
                     "size": 40,
                     "shape": "rect"
                   }
+                ],
+                "access_rules": [
+                  "$has_access|marsh, $has|unlock_quina"
+                ],
+                "visibility_rules": [
+                  "frog_catching_side_quest"
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
@@ -771,7 +768,12 @@
                 ]
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "name": "Qu's Marsh (Mist)",
+        "children": [
           {
             "name": "662",
             "children": [
@@ -802,9 +804,9 @@
         ]
       },
       {
-        "name": "Quan's Cave",
+        "name": "Quan's Dwelling",
         "access_rules": [
-          "$has_access|quans_cave"
+          "$has_access|quans_dwelling"
         ],
         "children": [
           {
@@ -820,9 +822,6 @@
                     "size": 40,
                     "shape": "rect"
                   }
-                ],
-                "visibility_rules": [
-                  ""
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",

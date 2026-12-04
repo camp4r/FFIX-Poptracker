@@ -3574,7 +3574,7 @@
         "sections": [
           {
             "name": "(Libra)",
-            "ref": "Cities/Madain Sari/1601/Chest/(Libra)"
+            "ref": "Cities/Madain Sari/1601/Hidden Chest/(Libra)"
           },
           {
             "name": "(Tent)",
@@ -4168,12 +4168,20 @@
             "ref": "Other/Qu's Marsh/656/Catch Frogs/(Gastro Fork) (99)"
           },
           {
-            "name": "(Kupo Nut)",
-            "ref": "Other/Qu's Marsh/662/Mois/(Kupo Nut)"
-          },
-          {
             "name": "Quale",
             "ref": "Other/Qu's Marsh/656/Superboss/Quale"
+          }
+        ]
+      },
+      {
+        "name": "Qu's Marsh (Mist)",
+        "map_locations": [],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
+        "sections": [
+          {
+            "name": "(Kupo Nut)",
+            "ref": "Other/Qu's Marsh (Mist)/662/Mois/(Kupo Nut)"
           }
         ]
       },
@@ -4240,7 +4248,7 @@
         ]
       },
       {
-        "name": "Quan's Cave",
+        "name": "Quan's Dwelling",
         "map_locations": [
           {
             "map": "overworld",
@@ -4251,30 +4259,30 @@
           }
         ],
         "access_rules": [
-          "$has_access|quans_cave"
+          "$has_access|quans_dwelling"
         ],
         "chest_unopened_img": "images/chest_closed.png",
         "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
             "name": "(Scorpio)",
-            "ref": "Other/Quan's Cave/1950/Chest/(Scorpio)"
+            "ref": "Other/Quan's Dwelling/1950/Chest/(Scorpio)"
           },
           {
             "name": "(Ophiuchus)",
-            "ref": "Other/Quan's Cave/1950/Chest/(Ophiuchus)"
+            "ref": "Other/Quan's Dwelling/1950/Chest/(Ophiuchus)"
           },
           {
             "name": "(Ether)",
-            "ref": "Other/Quan's Cave/1950/Chest 1/(Ether)"
+            "ref": "Other/Quan's Dwelling/1950/Chest 1/(Ether)"
           },
           {
             "name": "(Ether)",
-            "ref": "Other/Quan's Cave/1950/Chest 2/(Ether)"
+            "ref": "Other/Quan's Dwelling/1950/Chest 2/(Ether)"
           },
           {
             "name": "(Ether)",
-            "ref": "Other/Quan's Cave/1952/Hidden Chest/(Ether)"
+            "ref": "Other/Quan's Dwelling/1952/Hidden Chest/(Ether)"
           }
         ]
       },
