@@ -2,6 +2,7 @@
 
 -- Cities, Dungeons, Other
 local mapArray = {
+    -- 11 Cities
     {"Alexandria", 50, 167, 955, 955, 1200, 1250, 1800, 1866, 2001, 2054, 2400, 2458},
     {"Black Mage Village", 1450, 1464, 3050, 3059},
     {"Bran Bal", 2650, 2661},
@@ -13,6 +14,8 @@ local mapArray = {
     {"Lindblum", 550, 620, 1300, 1370, 2100, 2173},
     {"Madain Sari", 1600, 1609, 1700, 1707},
     {"Treno", 900, 930, 1900, 1917},
+    
+    -- 18 Dungeons
     {"Burmecia", 750, 768},
     {"Cleyra's Trunk", 1000, 1018},
     {"Desert Palace", 2200, 2222},
@@ -30,68 +33,16 @@ local mapArray = {
     {"Oeilvert", 2250, 2260},
     {"Pandemonium", 2700, 2720},
     {"Pinnacle Rocks", 1251, 1256},
+    
+    -- 7 Other
     {"Terra", 2600, 2608},
     {"Chocobo", 2950, 2955},
     {"Continental Gates", 800, 856},
-    {"Hilde Garde 3", 2850, 2853},
     {"Mognet Central", 3100, 3100},
     {"Observatory Mountain", 455, 457},
-    {"Quan's Cave", 1950, 1953},
+    {"Quan's Dwelling", 1950, 1953},
     {"Qu's Marsh", 650, 663},
     {"Ships", 2750, 2755}
-}
-
-local cities = {
-  "Alexandria",
-  "Black Mage Village",
-  "Bran Bal",
-  "Cleyra",
-  "Conde Petie",
-  "Daguerreo",
-  "Dali",
-  "Esto Gaza",
-  "Lindblum",
-  "Madain Sari",
-  "Treno"
-}
-
-local dungeons = {
-  "Burmecia",
-  "Cleyra's Trunk",
-  "Desert Palace",
-  "Earth Shrine",
-  "Evil Forest",
-  "Fossil Roo",
-  "Gargan Roo",
-  "Gizamaluke's Grotto",
-  "Ice Cavern",
-  "Iifa Tree",
-  "Ipsen's Castle",
-  "Memoria",
-  "Mount Gulug",
-  "Mountain Path",
-  "Oeilvert",
-  "Pandemonium",
-  "Pinnacle Rocks",
-  "Terra"
-}
-
-local other = {
-  "Chocobo",
-  "Continental Gates",
-  "Mognet Central",
-  "Observatory Mountain",
-  "Quan's Cave",
-  "Qu's Marsh",
-  "Ships"
-}
-
-local continentalGates = {
-    "Summit Station",
-    "S. Treno Arch",
-    "S. Bohden Arch",
-    "N. Burm. Arch",
-    "N. Melda Arch"
 }
 
 local duplicateAlexandria = {
@@ -273,9 +224,12 @@ local function is_value_in_range(maps, value)
     return false
 end
 
+local MAP_INDEX = 1
+
 local function get_child_tab(value)
-    for _, maps in ipairs(mapArray) do
+    for i, maps in ipairs(mapArray) do
         if is_value_in_range(maps, value) then
+            MAP_INDEX = i
             return maps[1]
         end
     end
@@ -283,7 +237,7 @@ local function get_child_tab(value)
 end
 
 local function array_contains(array, targetValue)
-    for _, value in ipairs(array) do
+    for _, value in pairs(array) do
         print(("Auto Comparing Values: %s || %s"):format(value, targetValue))
         if value == targetValue then
             return true
@@ -331,12 +285,13 @@ local function duplicate_handler(childTab, value)
     end
 end
 
+-- MAP_INDEX ranges must be updated if mapArray changes
 local function get_overlay_tab(childTab)
-    if array_contains(cities, childTab) then
+    if MAP_INDEX < 12 then
         return "Cities"
-    elseif array_contains(dungeons, childTab) then
+    elseif MAP_INDEX < 29 then
         return "Dungeons"
-    elseif array_contains(other, childTab) then
+    else
         return "Other"
     end
 end
@@ -358,12 +313,7 @@ function auto_tab(value)
 
         print(("Auto Tabbing to: %s -> %s -> %s"):format(overlayTab, childTab, value))
         Tracker:UiHint("ActivateTab", overlayTab)
-        if array_contains(continentalGates, childTab) then
-            Tracker:UiHint("ActivateTab", "Continental Gates")
-        end
-
         Tracker:UiHint("ActivateTab", childTab)
-
         value = duplicate_handler(childTab, value)
         if childTab == "Alexandria" then
             if value < 150 then Tracker:UiHint("ActivateTab", "Districts")
