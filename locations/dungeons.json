@@ -24,9 +24,6 @@
                     "shape": "rect"
                   }
                 ],
-                "visibility_rules": [
-                  ""
-                ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "sections": [
@@ -247,7 +244,15 @@
                 "children": [
                   {
                     "name": "(Shop 2)",
-                    "map_locations": [],
+                    "map_locations": [
+                      {
+                        "map": "764",
+                        "x": 897,
+                        "y": 751,
+                        "size": 40,
+                        "shape": "rect"
+                      }
+                    ],
                     "visibility_rules": [
                       "shop_sanity"
                     ],
@@ -2377,9 +2382,6 @@
         "children": [
           {
             "name": "1656",
-            "visibility_rules": [
-              "frog_catching_side_quest"
-            ],
             "children": [
               {
                 "name": "Garnet",
@@ -2461,9 +2463,6 @@
                     "size": 40,
                     "shape": "rect"
                   }
-                ],
-                "visibility_rules": [
-                  ""
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
@@ -3782,6 +3781,13 @@
                     "y": 175,
                     "size": 40,
                     "shape": "rect"
+                  },
+                  {
+                    "map": "2361",
+                    "x": 130,
+                    "y": 837,
+                    "size": 40,
+                    "shape": "rect"
                   }
                 ],
                 "visibility_rules": [
@@ -4562,8 +4568,8 @@
                 "map_locations": [
                   {
                     "map": "2716",
-                    "x": 1272,
-                    "y": 888,
+                    "x": 1017,
+                    "y": 916,
                     "size": 40,
                     "shape": "rect"
                   }
