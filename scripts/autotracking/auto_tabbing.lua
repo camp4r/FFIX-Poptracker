@@ -16,13 +16,13 @@ local mapArray = {
     {"Burmecia", 750, 768},
     {"Cleyra's Trunk", 1000, 1018},
     {"Desert Palace", 2200, 2222},
-    {"Earth Shrine", 2552, 2554},
+    {"Earth Shrine", 2550, 2554},
     {"Evil Forest", 200, 262},
     {"Fossil Roo", 1400, 1425},
     {"Gargan Roo", 950, 954, 956, 957},
     {"Gizamaluke's Grotto", 701, 707},
     {"Ice Cavern", 300, 312},
-    {"Iifa Tree", 1650, 1663, 1750, 1759},
+    {"Iifa Tree", 1650, 1657, 1663, 1663, 1750, 1759},
     {"Ipsen's Castle", 2500, 2513},
     {"Memoria", 2900, 2928},
     {"Mount Gulug", 2350, 2365},
@@ -264,7 +264,7 @@ local function ranges_of(maps)
     end
 end
 
-local function isValueInRange(maps, value)
+local function is_value_in_range(maps, value)
     for a, b in ranges_of(maps) do
         if value >= a and value <= b then
             return true
@@ -273,18 +273,18 @@ local function isValueInRange(maps, value)
     return false
 end
 
-local function getChildTab(value)
+local function get_child_tab(value)
     for _, maps in ipairs(mapArray) do
-        if isValueInRange(maps, value) then
+        if is_value_in_range(maps, value) then
             return maps[1]
         end
     end
-    return nil
+    return ""
 end
 
-local function arrayContains(array, targetValue)
+local function array_contains(array, targetValue)
     for _, value in ipairs(array) do
-        -- print(("Auto Comparing Values: %s || %s"):format(value, targetValue))
+        print(("Auto Comparing Values: %s || %s"):format(value, targetValue))
         if value == targetValue then
             return true
         end
@@ -292,88 +292,87 @@ local function arrayContains(array, targetValue)
     return false
 end
 
-local function strContains(str, targetValue)
-    return string.find(str, targetValue)
-end
-
-local function getTargetMap(duplicates, value)
+local function get_target_map(duplicates, value)
     for _, maps in ipairs(duplicates) do
-        if arrayContains(maps, value) then
+        if array_contains(maps, value) then
             return maps[1]
         end
     end
         return value
 end
 
-local function duplicateHandler(childTab, value)
+local function duplicate_handler(childTab, value)
     if childTab == "Alexandria" then
-        return getTargetMap(duplicateAlexandria, value)
+        return get_target_map(duplicateAlexandria, value)
     elseif childTab == "Lindblum" then
-        return getTargetMap(duplicateLindblum, value)
+        return get_target_map(duplicateLindblum, value)
     elseif childTab == "Black Mage Village" then
-        return getTargetMap(duplicateBlackMageVillage, value)
+        return get_target_map(duplicateBlackMageVillage, value)
     elseif childTab == "Treno" then
-        return getTargetMap(duplicateTreno, value)
+        return get_target_map(duplicateTreno, value)
     elseif childTab == "Cleyra's Trunk" then
-        return getTargetMap(duplicateCleyrasTrunk, value)
+        return get_target_map(duplicateCleyrasTrunk, value)
     elseif childTab == "Cleyra" then
-        return getTargetMap(duplicateCleyra, value)
+        return get_target_map(duplicateCleyra, value)
     elseif childTab == "Madain Sari" then
-        return getTargetMap(duplicateMadainSari, value)
+        return get_target_map(duplicateMadainSari, value)
     elseif childTab == "Iifa Tree" then
-        return getTargetMap(duplicateIifaTree, value)
+        return get_target_map(duplicateIifaTree, value)
     elseif childTab == "Ipsen's Castle" then
-        return getTargetMap(duplicateIpsensCastle, value)
+        return get_target_map(duplicateIpsensCastle, value)
     elseif childTab == "Summit Station" then
-        return getTargetMap(duplicateSummitStation, value)
+        return get_target_map(duplicateSummitStation, value)
     elseif childTab == "Pinnacle Rocks" then
-        return getTargetMap(duplicatePinnacleRocks, value)
+        return get_target_map(duplicatePinnacleRocks, value)
     elseif childTab == "Esto Gaza" then
-        return getTargetMap(duplicateEstoGaza, value)
+        return get_target_map(duplicateEstoGaza, value)
     else
         return value
     end
 end
 
-local function getOverlayTab(childTab)
-    if arrayContains(cities, childTab) then
+local function get_overlay_tab(childTab)
+    if array_contains(cities, childTab) then
         return "Cities"
-    elseif arrayContains(dungeons, childTab) then
+    elseif array_contains(dungeons, childTab) then
         return "Dungeons"
-    elseif arrayContains(other, childTab) then
+    elseif array_contains(other, childTab) then
         return "Other"
     end
 end
 
-function autoTab(value)
+function auto_tab(value)
     if value == nil then
         return
     end
-
-    local overlayTab = nil
-    local childTab = getChildTab(value)
-
-    if childTab ~= nil then
-        overlayTab = getOverlayTab(childTab)
-    end
-
-    if overlayTab == nil then
+    if value > 9000 then
         print("Auto Tabbing to: Overworld")
         Tracker:UiHint("ActivateTab", "Overworld")
     else
+        local overlayTab = ""
+        local childTab = get_child_tab(value)
+
+        if childTab ~= "" then
+            overlayTab = get_overlay_tab(childTab)
+        end
+
         print(("Auto Tabbing to: %s -> %s -> %s"):format(overlayTab, childTab, value))
-        Tracker:UiHint("ActivateTab", overlayTab)     
-        if arrayContains(continentalGates, childTab) then
+        Tracker:UiHint("ActivateTab", overlayTab)
+        if array_contains(continentalGates, childTab) then
             Tracker:UiHint("ActivateTab", "Continental Gates")
         end
+
         Tracker:UiHint("ActivateTab", childTab)
-        if strContains(childTab, "Alexandria") then
+
+        value = duplicate_handler(childTab, value)
+        if childTab == "Alexandria" then
             if value < 150 then Tracker:UiHint("ActivateTab", "Districts")
             else Tracker:UiHint("ActivateTab", "Castle") end
-        elseif strContains(childTab, "Lindblum") then
+        elseif childTab == "Lindblum" then
             if value < 600 then Tracker:UiHint("ActivateTab", "Districts")
             else Tracker:UiHint("ActivateTab", "Castle") end
         end
-        Tracker:UiHint("ActivateTab", duplicateHandler(childTab, value))
+
+        Tracker:UiHint("ActivateTab", value)
     end
 end

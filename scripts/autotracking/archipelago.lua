@@ -173,7 +173,7 @@ function onNotify(key, value, old_value)
     if key == HINT_KEY then
         update_hints(value)
     elseif key == CURRENT_MAP_KEY then
-        autoTab(value)
+        auto_tab(value)
     end
 end
 
@@ -182,7 +182,7 @@ function onNotifyLaunch(key, value)
     if key == HINT_KEY then
         update_hints(value)
     elseif key == CURRENT_MAP_KEY then
-        autoTab(value)
+        auto_tab(value)
     end
 end
 
