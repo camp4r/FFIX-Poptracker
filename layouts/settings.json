@@ -44,7 +44,7 @@
                     "item_width": 40,
                     "rows": [
                         ["randomize_chests", "randomize_hidden_chests", "randomize_items", "randomize_gil_rewards"],
-                        ["randomize_cards"]
+                        ["randomize_card_pickups"]
                     ]
                 }
             },

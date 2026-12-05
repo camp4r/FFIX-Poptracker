@@ -28,11 +28,11 @@
         "codes": "randomize_gil_rewards"
     },
     {
-        "name": "Randomize Cards",
+        "name": "Randomize Card Pickups",
         "type": "toggle",
-        "img": "images/settings/cards.png",
+        "img": "images/settings/card_pickups.png",
         "initial_active_state": false,
-        "codes": "randomize_cards"
+        "codes": "randomize_card_pickups"
     },
     {
         "name": "Shop Sanity",
@@ -189,11 +189,6 @@
                 "name": "Necron",
                 "img": "images/settings/necron.png",
                 "codes": "goal_necron"
-            },
-            {
-                "name": "4 Mirrors",
-                "img": "images/settings/earth_mirror.png",
-                "codes": "goal_4_mirrors"
             }
         ]
     }
