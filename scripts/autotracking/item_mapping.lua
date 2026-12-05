@@ -53,6 +53,6 @@ ITEM_MAPPING = {
 	[190314] = {{"stellazzio", "consumable"}},
 	[190315] = {{"stellazzio", "consumable"}},
 	[190316] = {{"stellazzio", "consumable"}},
-	[190294] = {{"kuponut", "toggle"}},
+	[190294] = {{"kuponut", "consumable"}},
 	[190324] = {{"superslick", "toggle"}}
 }
