@@ -219,7 +219,7 @@ local ACCESS_RULES = {
     -- Mist Continent Towns & Dungeons
     ["alexandria"]              = function(disc) return can_reach("Alexandria Plateau") and has("progressive_alexandria_pass", tonumber(disc) or 1) end,
     ["evil_forest"]             = function() return can_reach("Gunitas Basin") and has("evil_forest_pass") end,
-    ["ice_cavern"]              = function() return can_reach("Gunitas Basin") and has("ice_cavern_pass") end,
+    ["ice_cavern"]              = function() return can_reach("Gunitas Basin") and has("water_mirror") end,
     ["lindblum"]                = function(tier) return can_reach("Eunorus Plains") and has("progressive_lindblum_pass", tonumber(tier) or 1) end,
     ["pinnacle_rocks"]          = function() return can_reach("Lindblum Plateau") end,
     ["dali"]                    = function(tier) return can_reach("Nolrich Heights") and has("progressive_dali_pass", tonumber(tier) or 1) end,
@@ -227,7 +227,7 @@ local ACCESS_RULES = {
     ["treno"]                   = function(tier) return can_reach("Bentini Heights") and has("progressive_treno_crest", tonumber(tier) or 1) end,
     ["gizamaluke"]              = function() return can_reach("Eunorus Plains") and has("gizamaluke_bell") end,
     ["burmecia"]                = function() return (can_reach("Daines-Horse Basin") or (can_reach("Eunorus Plains") and has("gizamaluke_bell"))) and has("protection_bell") end,
-    ["cleyra"]                  = function() return (can_reach("Vube Desert") and has("cleyra_pass")) end,
+    ["cleyra"]                  = function() return (can_reach("Vube Desert") and has("wind_mirror")) end,
     ["fossil_roo"]              = function() return (can_reach("Eunorus Plains") or can_reach("Donna Plains")) and has("continental_gate_key") end,
     ["quans_dwelling"]          = function() return can_reach("Bentini Heights") end,
 
@@ -250,10 +250,10 @@ local ACCESS_RULES = {
     ["oeilvert"]                = function() return can_reach("Seaways Canyon") and has("gulug_stone") end,
     ["ipsen"]                   = function() return can_reach("Hadris Basin") and has("ipsen_mirror") end,
     ["esto_gaza"]               = function() return can_reach("Gulug Mountains") and has("esto_gaza_pass") end,
-    ["mount_gulug"]             = function() return can_reach("Gulug Mountains") and has("esto_gaza_pass") and has("gulug_crest") end,
+    ["mount_gulug"]             = function() return can_reach("Gulug Mountains") and has("esto_gaza_pass") and has("fire_mirror") end,
     ["daguerreo"]               = function() return can_reach("Sacrobless Island") and has("daguerreo_token") end,
     ["terra"]                   = function() return can_reach("Shimmering Island") and has("shimmering_pearl") and has_sky_or_air() and has_party(2) end,
-    ["memoria"]                 = function() return can_reach("Sky and Airship Travel") and has_all_mirrors() and has("memoria_shard") and (has_invincible() or has_chocobo(5)) end,
+    ["memoria"]                 = function() return can_reach("Sky and Airship Travel") and has("memoria_shard") and (has_invincible() or has_chocobo(5)) end,
 
     -- Qu's Marsh
     ["marsh"]                   =  function() return can_reach("Lachenta Wetlands") or can_reach("Donna Plains") or can_reach("Blairsurpass Plains") or can_reach("Lanar Island") end,

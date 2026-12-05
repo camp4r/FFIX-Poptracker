@@ -17,9 +17,6 @@ function has_sky_chocobo()
     return has("progressive_chocobo", 5)
 end
 
-function has_all_mirrors()
-    return has("earth_mirror") and has("fire_mirror") and has("wind_mirror") and has("water_mirror")
-end
 
 function has_airship()
     return has("progressive_airship")
