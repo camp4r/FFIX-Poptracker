@@ -140,43 +140,43 @@
                     ],
                     "sections": [
                       {
-                        "name": "(Item_524) [A3]",
+                        "name": "(Wyerd) [A3]",
                         "access_rules": [
                           "$has_access|alexandria|3"
                         ]
                       },
                       {
-                        "name": "(Item_532) [A3]",
+                        "name": "(Carrion Worm) [A3]",
                         "access_rules": [
                           "$has_access|alexandria|3"
                         ]
                       },
                       {
-                        "name": "(Item_546) [A3]",
+                        "name": "(Tantarian) [A3]",
                         "access_rules": [
                           "$has_access|alexandria|3"
                         ]
                       },
                       {
-                        "name": "(Item_551) [A3]",
+                        "name": "(Armstrong) [A3]",
                         "access_rules": [
                           "$has_access|alexandria|3"
                         ]
                       },
                       {
-                        "name": "(Item_587) [A3]",
+                        "name": "(Ribbon) [A3]",
                         "access_rules": [
                           "$has_access|alexandria|3"
                         ]
                       },
                       {
-                        "name": "(Item_565) [A3]",
+                        "name": "(Nova Dragon) [A3]",
                         "access_rules": [
                           "$has_access|alexandria|3"
                         ]
                       },
                       {
-                        "name": "(Item_590) [A3]",
+                        "name": "(Genji) [A3]",
                         "access_rules": [
                           "$has_access|alexandria|3"
                         ]
@@ -230,7 +230,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_512) [A1]",
+                    "name": "(Goblin) [A1]",
                     "access_rules": [
                       "$has_access|alexandria|1"
                     ]
@@ -313,25 +313,25 @@
                     ],
                     "sections": [
                       {
-                        "name": "(Item_535) [A1]",
+                        "name": "(Cactuar) [A1]",
                         "access_rules": [
                           "$has_access|alexandria|1"
                         ]
                       },
                       {
-                        "name": "(Item_590) [A1]",
+                        "name": "(Genji) [A1]",
                         "access_rules": [
                           "$has_access|alexandria|1"
                         ]
                       },
                       {
-                        "name": "(Item_605) [A1]",
+                        "name": "(Alexandria) [A1]",
                         "access_rules": [
                           "$has_access|alexandria|1"
                         ]
                       },
                       {
-                        "name": "(Item_588) [A1]",
+                        "name": "(Tiger Racket) [A1]",
                         "access_rules": [
                           "$has_access|alexandria|1"
                         ]
@@ -405,7 +405,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_605) [A4]",
+                    "name": "(Alexandria) [A4]",
                     "access_rules": [
                       "$has_access|alexandria|4"
                     ]
@@ -552,7 +552,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_519) [A1]",
+                    "name": "(Bomb) [A1]",
                     "access_rules": [
                       "$has_access|alexandria|1"
                     ]
@@ -607,7 +607,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_517) [A1]",
+                    "name": "(Lizard Man) [A1]",
                     "access_rules": [
                       "$has_access|alexandria|1"
                     ]
@@ -632,7 +632,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_521) [A1]",
+                    "name": "(Sahagin) [A1]",
                     "access_rules": [
                       "$has_access|alexandria|1"
                     ]
@@ -657,7 +657,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_518) [A1]",
+                    "name": "(Zombie) [A1]",
                     "access_rules": [
                       "$has_access|alexandria|1"
                     ]
@@ -777,7 +777,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_515) [A1]",
+                    "name": "(Flan) [A1]",
                     "access_rules": [
                       "$has_access|alexandria|1"
                     ]
@@ -912,7 +912,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_513) [A1]",
+                    "name": "(Fang) [A1]",
                     "access_rules": [
                       "$has_access|alexandria|1"
                     ]
@@ -3481,7 +3481,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_528)"
+                    "name": "(Nymph)"
                   }
                 ]
               },
@@ -3503,7 +3503,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_530)"
+                    "name": "(Zuu)"
                   }
                 ]
               }
@@ -3833,7 +3833,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_604)"
+                    "name": "(Oglop)"
                   }
                 ]
               }
@@ -4163,7 +4163,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_570)"
+                    "name": "(Meteor)"
                   }
                 ]
               },
@@ -6062,7 +6062,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_523) [L1]",
+                    "name": "(Mimic) [L1]",
                     "access_rules": [
                       "$has_access|lindblum|1"
                     ]
@@ -8350,7 +8350,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_557) [T1]",
+                    "name": "(Tonberry) [T1]",
                     "access_rules": [
                       "$has_access|treno|1"
                     ]
@@ -8615,7 +8615,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(Item_522) [T1]",
+                    "name": "(Yeti) [T1]",
                     "access_rules": [
                       "$has_access|treno|1"
                     ]

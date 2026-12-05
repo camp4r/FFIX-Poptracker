@@ -83,8 +83,8 @@
             "ref": "Other/Chocobo's Air Garden/Moogle Male/Items/(Wing Edge)"
           },
           {
-            "name": "Moogle Male - (Item_599)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Card Pickups/(Item_599)"
+            "name": "Moogle Male - (Viltgance)",
+            "ref": "Other/Chocobo's Air Garden/Moogle Male/Card Pickups/(Viltgance)"
           },
           {
             "name": "Moogle Male - (Ether)",
@@ -99,8 +99,8 @@
             "ref": "Other/Chocobo's Air Garden/Moogle Male/Items/(Phoenix Pinion)"
           },
           {
-            "name": "Moogle Male - (Item_566)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Card Pickups/(Item_566)"
+            "name": "Moogle Male - (Ozma)",
+            "ref": "Other/Chocobo's Air Garden/Moogle Male/Card Pickups/(Ozma)"
           },
           {
             "name": "Moogle Male - (Strategy Guide)",
@@ -255,8 +255,8 @@
             "ref": "Cities/Alexandria/Main Street 1/Hidden Chests 2/(Potion) [A1]"
           },
           {
-            "name": "Main Street 2 - (Item_512) [A1]",
-            "ref": "Cities/Alexandria/Main Street 2/Card Pickups/(Item_512) [A1]"
+            "name": "Main Street 2 - (Goblin) [A1]",
+            "ref": "Cities/Alexandria/Main Street 2/Card Pickups/(Goblin) [A1]"
           },
           {
             "name": "Main Street 2 - (33 Gil) [A1]",
@@ -267,20 +267,20 @@
             "ref": "Cities/Alexandria/Square/Jump Rope/Gil Rewards/(10 Gil) [A1]"
           },
           {
-            "name": "Square - (Item_535) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Item_535) [A1]"
+            "name": "Square - (Cactuar) [A1]",
+            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Cactuar) [A1]"
           },
           {
-            "name": "Square - (Item_590) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Item_590) [A1]"
+            "name": "Square - (Genji) [A1]",
+            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Genji) [A1]"
           },
           {
-            "name": "Square - (Item_605) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Item_605) [A1]"
+            "name": "Square - (Alexandria) [A1]",
+            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Alexandria) [A1]"
           },
           {
-            "name": "Square - (Item_588) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Item_588) [A1]"
+            "name": "Square - (Tiger Racket) [A1]",
+            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Tiger Racket) [A1]"
           },
           {
             "name": "Square - (King of Jump Rope) [A1]",
@@ -303,24 +303,24 @@
             "ref": "Cities/Alexandria/Ticket Booth/Card Pickups/(Skeleton Card) [A1]"
           },
           {
-            "name": "By the Stee - (Item_519) [A1]",
-            "ref": "Cities/Alexandria/By the Stee/Card Pickups/(Item_519) [A1]"
+            "name": "By the Stee - (Bomb) [A1]",
+            "ref": "Cities/Alexandria/By the Stee/Card Pickups/(Bomb) [A1]"
           },
           {
             "name": "Main Street 3 - (Potion) [A1]",
             "ref": "Cities/Alexandria/Main Street 3/Hidden Chests/(Potion) [A1]"
           },
           {
-            "name": "Main Street 3 - (Item_517) [A1]",
-            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 1/(Item_517) [A1]"
+            "name": "Main Street 3 - (Lizard Man) [A1]",
+            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 1/(Lizard Man) [A1]"
           },
           {
-            "name": "Main Street 3 - (Item_521) [A1]",
-            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 2/(Item_521) [A1]"
+            "name": "Main Street 3 - (Sahagin) [A1]",
+            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 2/(Sahagin) [A1]"
           },
           {
-            "name": "Main Street 3 - (Item_518) [A1]",
-            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 3/(Item_518) [A1]"
+            "name": "Main Street 3 - (Zombie) [A1]",
+            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 3/(Zombie) [A1]"
           },
           {
             "name": "Item Shop - (38 Gil) [A1]",
@@ -335,8 +335,8 @@
             "ref": "Cities/Alexandria/Synthesist/Hidden Chests/(Ether) [A1]"
           },
           {
-            "name": "Pub - (Item_515) [A1]",
-            "ref": "Cities/Alexandria/Pub/Card Pickups/(Item_515) [A1]"
+            "name": "Pub - (Flan) [A1]",
+            "ref": "Cities/Alexandria/Pub/Card Pickups/(Flan) [A1]"
           },
           {
             "name": "Pub - (27 Gil) [A1]",
@@ -355,8 +355,8 @@
             "ref": "Cities/Alexandria/Residence 1/Gil Rewards/(3 Gil) [A1]"
           },
           {
-            "name": "Residence 2 - (Item_513) [A1]",
-            "ref": "Cities/Alexandria/Residence 2/Card Pickups/(Item_513) [A1]"
+            "name": "Residence 2 - (Fang) [A1]",
+            "ref": "Cities/Alexandria/Residence 2/Card Pickups/(Fang) [A1]"
           },
           {
             "name": "Residence 2 - (9 Gil) [A1]",
@@ -531,32 +531,32 @@
             "ref": "Cities/Alexandria/Hallway 2/Key Items 4/(Desert Star) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_524) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_524) [A3]"
+            "name": "Main Street 1 - (Wyerd) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Wyerd) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_532) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_532) [A3]"
+            "name": "Main Street 1 - (Carrion Worm) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Carrion Worm) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_546) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_546) [A3]"
+            "name": "Main Street 1 - (Tantarian) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Tantarian) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_551) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_551) [A3]"
+            "name": "Main Street 1 - (Armstrong) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Armstrong) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_587) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_587) [A3]"
+            "name": "Main Street 1 - (Ribbon) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Ribbon) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_565) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_565) [A3]"
+            "name": "Main Street 1 - (Nova Dragon) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Nova Dragon) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_590) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_590) [A3]"
+            "name": "Main Street 1 - (Genji) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Genji) [A3]"
           },
           {
             "name": "Main Street 1 - (Athlete Queen) [A3]",
@@ -759,8 +759,8 @@
             "ref": "Cities/Alexandria/Main Street 4/Hidden Chests/(Ether) [A4]"
           },
           {
-            "name": "Square - (Item_605) [A4]",
-            "ref": "Cities/Alexandria/Square/Card Pickups/(Item_605) [A4]"
+            "name": "Square - (Alexandria) [A4]",
+            "ref": "Cities/Alexandria/Square/Card Pickups/(Alexandria) [A4]"
           },
           {
             "name": "Square - (365 Gil) [A4]",
@@ -1324,12 +1324,12 @@
             "ref": "Cities/Cleyra/Cathedral 3/Items 5/(Elixir)"
           },
           {
-            "name": "Cathedral 3 - (Item_528)",
-            "ref": "Cities/Cleyra/Cathedral 3/Card Pickups 1/(Item_528)"
+            "name": "Cathedral 3 - (Nymph)",
+            "ref": "Cities/Cleyra/Cathedral 3/Card Pickups 1/(Nymph)"
           },
           {
-            "name": "Cathedral 3 - (Item_530)",
-            "ref": "Cities/Cleyra/Cathedral 3/Card Pickups 2/(Item_530)"
+            "name": "Cathedral 3 - (Zuu)",
+            "ref": "Cities/Cleyra/Cathedral 3/Card Pickups 2/(Zuu)"
           },
           {
             "name": "Cathedral 4 - (Emerald)",
@@ -1451,8 +1451,8 @@
             "ref": "Cities/Conde Petie/Corridor 1/Gil Rewards/(2700 Gil)"
           },
           {
-            "name": "Corridor 2 - (Item_604)",
-            "ref": "Cities/Conde Petie/Corridor 2/Card Pickups/(Item_604)"
+            "name": "Corridor 2 - (Oglop)",
+            "ref": "Cities/Conde Petie/Corridor 2/Card Pickups/(Oglop)"
           },
           {
             "name": "Shrine - (Diamond)",
@@ -1609,8 +1609,8 @@
             "ref": "Cities/Daguerreo/Right Hall/Key Items/(Kupo Nut)"
           },
           {
-            "name": "2nd Floor - (Item_570)",
-            "ref": "Cities/Daguerreo/2nd Floor/Card Pickups/(Item_570)"
+            "name": "2nd Floor - (Meteor)",
+            "ref": "Cities/Daguerreo/2nd Floor/Card Pickups/(Meteor)"
           },
           {
             "name": "2nd Floor - (Excalibur)",
@@ -2914,8 +2914,8 @@
             "ref": "Cities/Lindblum/Residence 2/Chests/(Steepled Hat) [L1]"
           },
           {
-            "name": "Residence 2 - (Item_523) [L1]",
-            "ref": "Cities/Lindblum/Residence 2/Card Pickups/(Item_523) [L1]"
+            "name": "Residence 2 - (Mimic) [L1]",
+            "ref": "Cities/Lindblum/Residence 2/Card Pickups/(Mimic) [L1]"
           },
           {
             "name": "Dragon's Gate - (Tent) [L1]",
@@ -3797,8 +3797,8 @@
             "ref": "Other/S. Gate/Bohden Gate/Key Items/(Gate Pass)"
           },
           {
-            "name": "Bohden Gate - (Item_585)",
-            "ref": "Other/S. Gate/Bohden Gate/Card Pickups/(Item_585)"
+            "name": "Bohden Gate - (Elixir)",
+            "ref": "Other/S. Gate/Bohden Gate/Card Pickups/(Elixir)"
           },
           {
             "name": "Bohden Gate - (Multina Racket)",
@@ -3963,8 +3963,8 @@
             "ref": "Other/Chocobo's Forest/Moogle Male/Items/(Wing Edge)"
           },
           {
-            "name": "Moogle Male - (Item_599)",
-            "ref": "Other/Chocobo's Forest/Moogle Male/Card Pickups/(Item_599)"
+            "name": "Moogle Male - (Viltgance)",
+            "ref": "Other/Chocobo's Forest/Moogle Male/Card Pickups/(Viltgance)"
           },
           {
             "name": "Moogle Male - (Ether)",
@@ -4341,8 +4341,8 @@
             "ref": "Other/Chocobo's Lagoon/Moogle Male/Items/(Wing Edge)"
           },
           {
-            "name": "Moogle Male - (Item_599)",
-            "ref": "Other/Chocobo's Lagoon/Moogle Male/Card Pickups/(Item_599)"
+            "name": "Moogle Male - (Viltgance)",
+            "ref": "Other/Chocobo's Lagoon/Moogle Male/Card Pickups/(Viltgance)"
           },
           {
             "name": "Moogle Male - (Ether)",
@@ -4932,8 +4932,8 @@
             "ref": "Cities/Treno/Gate/Key Items/(Gemini) [T1]"
           },
           {
-            "name": "Knight's House - (Item_557) [T1]",
-            "ref": "Cities/Treno/Knight's House/Card Pickups/(Item_557) [T1]"
+            "name": "Knight's House - (Tonberry) [T1]",
+            "ref": "Cities/Treno/Knight's House/Card Pickups/(Tonberry) [T1]"
           },
           {
             "name": "Queen's House 2 - (Aries) [T1]",
@@ -5016,8 +5016,8 @@
             "ref": "Cities/Treno/Slums/Key Items/(Taurus) [T1]"
           },
           {
-            "name": "Slums - (Item_522) [T1]",
-            "ref": "Cities/Treno/Slums/Card Pickups/(Item_522) [T1]"
+            "name": "Slums - (Yeti) [T1]",
+            "ref": "Cities/Treno/Slums/Card Pickups/(Yeti) [T1]"
           },
           {
             "name": "Slums - (1 Gil) [T1]",
