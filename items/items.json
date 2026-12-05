@@ -62,7 +62,7 @@
     {
         "name": "fire_mirror",
         "type": "toggle",
-        "img": "images/items/key_items/fire_mirror.png",
+        "img": "images/items/permits/fire_mirror.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "fire_mirror"
@@ -70,7 +70,7 @@
     {
         "name": "wind_mirror",
         "type": "toggle",
-        "img": "images/items/key_items/wind_mirror.png",
+        "img": "images/items/permits/wind_mirror.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "wind_mirror"
@@ -96,14 +96,6 @@
         "codes": "progressive_black_mage_pass"
     },
     {
-        "name": "ice_cavern_pass",
-        "type": "toggle",
-        "img": "images/items/permits/ice_cavern_pass.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "ice_cavern_pass"
-    },
-    {
         "name": "progressive_chocobo",
         "type": "consumable",
         "img": "images/items/key_items/progressive_chocobo.png",
@@ -122,14 +114,6 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "unlock_beatrix"
-    },
-    {
-        "name": "gulug_crest",
-        "type": "toggle",
-        "img": "images/items/permits/gulug_crest.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "gulug_crest"
     },
     {
         "name": "Eiko",
@@ -196,14 +180,6 @@
         "codes": "unlock_quina"
     },
     {
-        "name": "cleyra_pass",
-        "type": "toggle",
-        "img": "images/items/permits/cleyra_pass.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "cleyra_pass"
-    },
-    {
         "name": "iifa_tree_spores",
         "type": "toggle",
         "img": "images/items/permits/iifa_tree_spores.png",
@@ -242,7 +218,7 @@
     {
         "name": "earth_mirror",
         "type": "toggle",
-        "img": "images/items/key_items/earth_mirror.png",
+        "img": "images/items/permits/earth_mirror.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "earth_mirror"
@@ -382,7 +358,7 @@
     {
         "name": "water_mirror",
         "type": "toggle",
-        "img": "images/items/key_items/water_mirror.png",
+        "img": "images/items/permits/water_mirror.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "water_mirror"
