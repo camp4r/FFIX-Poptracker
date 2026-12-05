@@ -16,7 +16,7 @@
         "codes": "superslick"
     },
     {
-        "name": "unlock_amarant",
+        "name": "Amarant",
         "type": "toggle",
         "img": "images/items/party_members/unlock_amarant.png",
         "initial_active_state": false,
@@ -116,7 +116,7 @@
         "codes": "progressive_chocobo"
     },
     {
-        "name": "unlock_beatrix",
+        "name": "Beatrix",
         "type": "toggle",
         "img": "images/items/party_members/unlock_beatrix.png",
         "initial_active_state": false,
@@ -132,7 +132,7 @@
         "codes": "gulug_crest"
     },
     {
-        "name": "unlock_eiko",
+        "name": "Eiko",
         "type": "toggle",
         "img": "images/items/party_members/unlock_eiko.png",
         "initial_active_state": false,
@@ -148,7 +148,7 @@
         "codes": "conde_petie_pass"
     },
     {
-        "name": "unlock_zidane",
+        "name": "Zidane",
         "type": "toggle",
         "img": "images/items/party_members/unlock_zidane.png",
         "initial_active_state": true,
@@ -156,7 +156,7 @@
         "codes": "unlock_zidane"
     },
     {
-        "name": "unlock_garnet",
+        "name": "Garnet",
         "type": "toggle",
         "img": "images/items/party_members/unlock_garnet.png",
         "initial_active_state": false,
@@ -188,7 +188,7 @@
         "codes": "progressive_lindblum_pass"
     },
     {
-        "name": "unlock_quina",
+        "name": "Quina",
         "type": "toggle",
         "img": "images/items/party_members/unlock_quina.png",
         "initial_active_state": false,
@@ -260,7 +260,7 @@
         "codes": "progressive_alexandria_pass"
     },
     {
-        "name": "unlock_cinna",
+        "name": "Cinna",
         "type": "toggle",
         "img": "images/items/party_members/unlock_cinna.png",
         "initial_active_state": false,
@@ -276,7 +276,7 @@
         "codes": "blue_narciss"
     },
     {
-        "name": "unlock_marcus",
+        "name": "Marcus",
         "type": "toggle",
         "img": "images/items/party_members/unlock_marcus.png",
         "initial_active_state": false,
@@ -284,7 +284,7 @@
         "codes": "unlock_marcus"
     },
     {
-        "name": "unlock_vivi",
+        "name": "Vivi",
         "type": "toggle",
         "img": "images/items/party_members/unlock_vivi.png",
         "initial_active_state": false,
@@ -340,7 +340,7 @@
         "codes": "stellazzio"
     },
     {
-        "name": "unlock_blank",
+        "name": "Blank",
         "type": "toggle",
         "img": "images/items/party_members/unlock_blank.png",
         "initial_active_state": false,
@@ -364,7 +364,7 @@
         "codes": "continental_gate_key"
     },
     {
-        "name": "unlock_steiner",
+        "name": "Steiner",
         "type": "toggle",
         "img": "images/items/party_members/unlock_steiner.png",
         "initial_active_state": false,
@@ -372,7 +372,7 @@
         "codes": "unlock_steiner"
     },
     {
-        "name": "unlock_freya",
+        "name": "Freya",
         "type": "toggle",
         "img": "images/items/party_members/unlock_freya.png",
         "initial_active_state": false,

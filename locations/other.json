@@ -6,13 +6,10 @@
         "name": "Ships",
         "children": [
           {
-            "name": "2753",
-            "access_rules": [
-              "$has_invincible"
-            ],
+            "name": "Core",
             "children": [
               {
-                "name": "Chest",
+                "name": "Key Items",
                 "map_locations": [
                   {
                     "map": "2753",
@@ -26,7 +23,13 @@
                 "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
-                    "name": "(Pisces)"
+                    "name": "(Pisces)",
+                    "access_rules": [
+                      "$has_invincible"
+                    ],
+                    "visibility_rules": [
+                      "stellazzio_side_quest"
+                    ]
                   }
                 ]
               }
@@ -44,10 +47,10 @@
         ],
         "children": [
           {
-            "name": "2952",
+            "name": "Hot and Cold",
             "children": [
               {
-                "name": "Hot and Cold (AG)",
+                "name": "Key Items",
                 "map_locations": [
                   {
                     "map": "2952",
@@ -64,24 +67,29 @@
                     "name": "(Chocograph Piece)"
                   },
                   {
-                    "name": "#2 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #2"
                   },
                   {
-                    "name": "#3 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #3"
                   },
                   {
-                    "name": "#4 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #4"
                   },
                   {
-                    "name": "#5 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #5"
                   },
                   {
-                    "name": "#6 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #6"
                   }
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "name": "Moogle Male",
+            "children": [
               {
-                "name": "Mene (AG)",
+                "name": "Items",
                 "map_locations": [
                   {
                     "map": "2952",
@@ -93,6 +101,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Gysahl Greens)"
@@ -107,9 +118,6 @@
                     "name": "(Wing Edge)"
                   },
                   {
-                    "name": "(Item_599)"
-                  },
-                  {
                     "name": "(Ether)"
                   },
                   {
@@ -117,36 +125,71 @@
                   },
                   {
                     "name": "(Phoenix Pinion)"
-                  },
-                  {
-                    "name": "(Item_566)"
-                  },
-                  {
-                    "name": "(Strategy Guide)"
                   }
                 ]
               },
               {
-                "name": "Superboss",
+                "name": "Cards",
                 "map_locations": [
                   {
                     "map": "2952",
-                    "x": 542,
-                    "y": 431,
+                    "x": 933,
+                    "y": 1312,
                     "size": 40,
                     "shape": "rect"
                   }
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
-                "visibility_rules": [
-                  "superboss_checks"
-                ],
                 "sections": [
                   {
-                    "name": "Ozma"
+                    "name": "(Item_599)"
+                  },
+                  {
+                    "name": "(Item_566)"
                   }
                 ]
+              },
+              {
+                "name": "Key Items",
+                "map_locations": [
+                  {
+                    "map": "2952",
+                    "x": 933,
+                    "y": 1312,
+                    "size": 40,
+                    "shape": "rect"
+                  }
+                ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
+                "sections": [
+                  {
+                    "name": "(Strategy Guide)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Superboss",
+            "map_locations": [
+              {
+                "map": "2952",
+                "x": 542,
+                "y": 431,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "superboss_checks"
+            ],
+            "sections": [
+              {
+                "name": "Ozma"
               }
             ]
           }
@@ -162,10 +205,10 @@
         ],
         "children": [
           {
-            "name": "2955",
+            "name": "Fat Chocobo",
             "children": [
               {
-                "name": "Fat Chocobo",
+                "name": "Cards",
                 "map_locations": [
                   {
                     "map": "2955",
@@ -224,9 +267,14 @@
                     "name": "(Item_601)"
                   }
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "name": "Chocobo Gold",
+            "children": [
               {
-                "name": "Chocobo Gold",
+                "name": "Items",
                 "map_locations": [
                   {
                     "map": "2955",
@@ -238,6 +286,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Dead Pepper)"
@@ -258,26 +309,24 @@
         ],
         "children": [
           {
-            "name": "3100",
-            "children": [
+            "name": "Items",
+            "map_locations": [
               {
-                "name": "Artemicion",
-                "map_locations": [
-                  {
-                    "map": "3100",
-                    "x": 1315,
-                    "y": 483,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Protect Ring)"
-                  }
-                ]
+                "map": "3100",
+                "x": 1315,
+                "y": 483,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "randomize_items"
+            ],
+            "sections": [
+              {
+                "name": "(Protect Ring)"
               }
             ]
           }
@@ -290,10 +339,10 @@
         ],
         "children": [
           {
-            "name": "455",
+            "name": "Base",
             "children": [
               {
-                "name": "Hidden Gil",
+                "name": "Gil Rewards",
                 "map_locations": [
                   {
                     "map": "455",
@@ -305,6 +354,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_gil_rewards"
+                ],
                 "sections": [
                   {
                     "name": "(135 Gil)"
@@ -312,7 +364,7 @@
                 ]
               },
               {
-                "name": "Chest",
+                "name": "Chests",
                 "map_locations": [
                   {
                     "map": "455",
@@ -324,6 +376,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_chests"
+                ],
                 "sections": [
                   {
                     "name": "(Hi-Potion)"
@@ -335,16 +390,16 @@
         ]
       },
       {
-        "name": "Summit Station",
+        "name": "S. Gate",
         "access_rules": [
           "$has_access|summit_station"
         ],
         "children": [
           {
-            "name": "801",
+            "name": "Bohden Gate",
             "children": [
               {
-                "name": "Event",
+                "name": "Key Items",
                 "map_locations": [
                   {
                     "map": "801",
@@ -363,7 +418,7 @@
                 ]
               },
               {
-                "name": "Chest 1",
+                "name": "Cards",
                 "map_locations": [
                   {
                     "map": "801",
@@ -375,6 +430,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_cards"
+                ],
                 "sections": [
                   {
                     "name": "(Item_585)"
@@ -382,7 +440,7 @@
                 ]
               },
               {
-                "name": "Chest 2",
+                "name": "Chests",
                 "map_locations": [
                   {
                     "map": "801",
@@ -394,6 +452,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_chests"
+                ],
                 "sections": [
                   {
                     "name": "(Multina Racket)"
@@ -403,10 +464,10 @@
             ]
           },
           {
-            "name": "802",
+            "name": "Bohden Sta.",
             "children": [
               {
-                "name": "Chest",
+                "name": "Chests",
                 "map_locations": [
                   {
                     "map": "802",
@@ -418,6 +479,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_chests"
+                ],
                 "sections": [
                   {
                     "name": "(Potion)"
@@ -427,10 +491,10 @@
             ]
           },
           {
-            "name": "805",
+            "name": "Bridge",
             "children": [
               {
-                "name": "Chest",
+                "name": "Gil Rewards",
                 "map_locations": [
                   {
                     "map": "805",
@@ -442,6 +506,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_gil_rewards"
+                ],
                 "sections": [
                   {
                     "name": "(1610 Gil)"
@@ -451,10 +518,10 @@
             ]
           },
           {
-            "name": "810",
+            "name": "Rest Stop",
             "children": [
               {
-                "name": "Chest",
+                "name": "Chests",
                 "map_locations": [
                   {
                     "map": "810",
@@ -466,117 +533,172 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_chests"
+                ],
                 "sections": [
                   {
                     "name": "(Phoenix Down)"
-                  }
-                ]
-              },
-              {
-                "name": "Summit Station Shop (Shop 3)",
-                "map_locations": [
-                  {
-                    "map": "810",
-                    "x": 1384,
-                    "y": 1472,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "visibility_rules": [
-                  "shop_sanity"
-                ],
-                "sections": [
-                  {
-                    "name": "Slot 1"
-                  },
-                  {
-                    "name": "Slot 2"
-                  },
-                  {
-                    "name": "Slot 3"
-                  },
-                  {
-                    "name": "Slot 4"
-                  },
-                  {
-                    "name": "Slot 5"
-                  },
-                  {
-                    "name": "Slot 6"
-                  },
-                  {
-                    "name": "Slot 7"
-                  },
-                  {
-                    "name": "Slot 8"
-                  },
-                  {
-                    "name": "Slot 9"
-                  },
-                  {
-                    "name": "Slot 10"
-                  },
-                  {
-                    "name": "Slot 11"
-                  },
-                  {
-                    "name": "Slot 12"
-                  },
-                  {
-                    "name": "Slot 13"
-                  },
-                  {
-                    "name": "Slot 14"
-                  },
-                  {
-                    "name": "Slot 15"
-                  },
-                  {
-                    "name": "Slot 16"
-                  },
-                  {
-                    "name": "Slot 17"
-                  },
-                  {
-                    "name": "Slot 18"
-                  },
-                  {
-                    "name": "Slot 19"
-                  },
-                  {
-                    "name": "Slot 20"
                   }
                 ]
               }
             ]
           },
           {
-            "name": "811",
-            "children": [
+            "name": "Summit Station Shop (Shop 3)",
+            "map_locations": [
               {
-                "name": "Boss",
-                "map_locations": [
-                  {
-                    "map": "811",
-                    "x": 1218,
-                    "y": 659,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
+                "map": "810",
+                "x": 1384,
+                "y": 1472,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Slot 1",
                 "visibility_rules": [
-                  "boss_sanity"
-                ],
-                "sections": [
-                  {
-                    "name": "Black Waltz No. 3 (Rematch)"
-                  }
+                  "shop_sanity"
                 ]
+              },
+              {
+                "name": "Slot 2",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 3",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 4",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 5",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 6",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 7",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 8",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 9",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 10",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 11",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 12",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 13",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 14",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 15",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 16",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 17",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 18",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 19",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              },
+              {
+                "name": "Slot 20",
+                "visibility_rules": [
+                  "shop_sanity"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Boss",
+            "map_locations": [
+              {
+                "map": "811",
+                "x": 1218,
+                "y": 659,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "boss_sanity"
+            ],
+            "sections": [
+              {
+                "name": "Black Waltz No. 3 (Rematch)"
               }
             ]
           }
@@ -592,10 +714,10 @@
         ],
         "children": [
           {
-            "name": "2950",
+            "name": "Hot and Cold",
             "children": [
               {
-                "name": "Hot and Cold (CF)",
+                "name": "Key Items",
                 "map_locations": [
                   {
                     "map": "2950",
@@ -612,24 +734,29 @@
                     "name": "(Chocograph Piece)"
                   },
                   {
-                    "name": "#2 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #2"
                   },
                   {
-                    "name": "#3 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #3"
                   },
                   {
-                    "name": "#4 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #4"
                   },
                   {
-                    "name": "#5 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #5"
                   },
                   {
-                    "name": "#6 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #6"
                   }
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "name": "Moogle Male",
+            "children": [
               {
-                "name": "Mene",
+                "name": "Items",
                 "map_locations": [
                   {
                     "map": "2950",
@@ -641,6 +768,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Gysahl Greens)"
@@ -655,9 +785,6 @@
                     "name": "(Wing Edge)"
                   },
                   {
-                    "name": "(Item_599)"
-                  },
-                  {
                     "name": "(Ether)"
                   },
                   {
@@ -665,6 +792,25 @@
                   },
                   {
                     "name": "(Phoenix Pinion)"
+                  }
+                ]
+              },
+              {
+                "name": "Cards",
+                "map_locations": [
+                  {
+                    "map": "2950",
+                    "x": 958,
+                    "y": 1585,
+                    "size": 40,
+                    "shape": "rect"
+                  }
+                ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
+                "sections": [
+                  {
+                    "name": "(Item_599)"
                   }
                 ]
               }
@@ -676,95 +822,106 @@
         "name": "Qu's Marsh",
         "children": [
           {
-            "name": "656",
+            "name": "Pond",
             "children": [
               {
-                "name": "Catch Frogs",
-                "map_locations": [
-                  {
-                    "map": "656",
-                    "x": 785,
-                    "y": 644,
-                    "size": 40,
-                    "shape": "rect"
-                  },
-                  {
-                    "map": "657",
-                    "x": 785,
-                    "y": 644,
-                    "size": 40,
-                    "shape": "rect"
-                  },
-                  {
-                    "map": "658",
-                    "x": 785,
-                    "y": 644,
-                    "size": 40,
-                    "shape": "rect"
-                  },
-                  {
-                    "map": "659",
-                    "x": 785,
-                    "y": 644,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
+                "name": "Frog Catching",
                 "access_rules": [
                   "$has_access|marsh, $has|unlock_quina"
                 ],
                 "visibility_rules": [
                   "frog_catching_side_quest"
                 ],
-                "sections": [
+                "children": [
                   {
-                    "name": "(Ore) (2)"
-                  },
-                  {
-                    "name": "(Ether) (5)"
-                  },
-                  {
-                    "name": "(Silk Robe) (9)"
-                  },
-                  {
-                    "name": "(Elixir) (15)"
-                  },
-                  {
-                    "name": "(Silver Fork) (23)"
-                  },
-                  {
-                    "name": "(Bistro Fork) (33)"
-                  },
-                  {
-                    "name": "(Battle Boots) (45)"
-                  },
-                  {
-                    "name": "(Gastro Fork) (99)"
+                    "name": "Items",
+                    "map_locations": [
+                      {
+                        "map": "656",
+                        "x": 785,
+                        "y": 644,
+                        "size": 40,
+                        "shape": "rect"
+                      },
+                      {
+                        "map": "657",
+                        "x": 785,
+                        "y": 644,
+                        "size": 40,
+                        "shape": "rect"
+                      },
+                      {
+                        "map": "658",
+                        "x": 785,
+                        "y": 644,
+                        "size": 40,
+                        "shape": "rect"
+                      },
+                      {
+                        "map": "659",
+                        "x": 785,
+                        "y": 644,
+                        "size": 40,
+                        "shape": "rect"
+                      }
+                    ],
+                    "chest_unopened_img": "images/chest_closed.png",
+                    "chest_opened_img": "images/chest_open.png",
+                    "visibility_rules": [
+                      "randomize_items"
+                    ],
+                    "sections": [
+                      {
+                        "name": "(Ore) (2)"
+                      },
+                      {
+                        "name": "(Ether) (5)"
+                      },
+                      {
+                        "name": "(Silk Robe) (9)"
+                      },
+                      {
+                        "name": "(Elixir) (15)"
+                      },
+                      {
+                        "name": "(Silver Fork) (23)"
+                      },
+                      {
+                        "name": "(Bistro Fork) (33)"
+                      },
+                      {
+                        "name": "(Battle Boots) (45)"
+                      },
+                      {
+                        "name": "(Gastro Fork) (99)"
+                      }
+                    ]
                   }
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "name": "Superboss",
+            "map_locations": [
               {
-                "name": "Superboss",
-                "map_locations": [
-                  {
-                    "map": "661",
-                    "x": 1393,
-                    "y": 524,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "visibility_rules": [
-                  "superboss_checks"
-                ],
-                "sections": [
-                  {
-                    "name": "Quale"
-                  }
+                "map": "661",
+                "x": 1393,
+                "y": 524,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "superboss_checks"
+            ],
+            "sections": [
+              {
+                "name": "Quale",
+                "access_rules": [
+                  "$has_access|marsh, $has|unlock_quina"
                 ]
               }
             ]
@@ -775,10 +932,10 @@
         "name": "Qu's Marsh (Mist)",
         "children": [
           {
-            "name": "662",
+            "name": "Thicket",
             "children": [
               {
-                "name": "Mois",
+                "name": "Key Items",
                 "map_locations": [
                   {
                     "map": "662",
@@ -793,6 +950,9 @@
                 "sections": [
                   {
                     "name": "(Kupo Nut)",
+                    "access_rules": [
+                      "$has|kuponut"
+                    ],
                     "visibility_rules": [
                       "mognet_side_quest"
                     ]
@@ -810,10 +970,10 @@
         ],
         "children": [
           {
-            "name": "1950",
+            "name": "Cave 1",
             "children": [
               {
-                "name": "Chest",
+                "name": "Key Items",
                 "map_locations": [
                   {
                     "map": "1950",
@@ -838,7 +998,7 @@
                 ]
               },
               {
-                "name": "Chest 1",
+                "name": "Chests 1",
                 "map_locations": [
                   {
                     "map": "1950",
@@ -850,6 +1010,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_chests"
+                ],
                 "sections": [
                   {
                     "name": "(Ether)"
@@ -857,7 +1020,7 @@
                 ]
               },
               {
-                "name": "Chest 2",
+                "name": "Chests 2",
                 "map_locations": [
                   {
                     "map": "1950",
@@ -869,6 +1032,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_chests"
+                ],
                 "sections": [
                   {
                     "name": "(Ether)"
@@ -878,10 +1044,10 @@
             ]
           },
           {
-            "name": "1952",
+            "name": "Cave 2",
             "children": [
               {
-                "name": "Hidden Chest",
+                "name": "Items",
                 "map_locations": [
                   {
                     "map": "1952",
@@ -893,6 +1059,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Ether)"
@@ -904,223 +1073,227 @@
         ]
       },
       {
-        "name": "S. Treno Arch",
+        "name": "Treno Arch",
         "access_rules": [
           "$has_access|treno_arch"
         ],
         "children": [
           {
-            "name": "853",
-            "children": [
+            "name": "Chests 1",
+            "map_locations": [
               {
-                "name": "Chest 1",
-                "map_locations": [
-                  {
-                    "map": "853",
-                    "x": 496,
-                    "y": 777,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Elixir)"
-                  }
-                ]
-              },
+                "map": "853",
+                "x": 496,
+                "y": 777,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "randomize_chests"
+            ],
+            "sections": [
               {
-                "name": "Chest 2",
-                "map_locations": [
-                  {
-                    "map": "853",
-                    "x": 349,
-                    "y": 441,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(3206 Gil)"
-                  }
-                ]
-              },
+                "name": "(Elixir)"
+              }
+            ]
+          },
+          {
+            "name": "Gil Rewards",
+            "map_locations": [
               {
-                "name": "Chest 3",
-                "map_locations": [
-                  {
-                    "map": "853",
-                    "x": 691,
-                    "y": 464,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Elixir)"
-                  }
-                ]
+                "map": "853",
+                "x": 349,
+                "y": 441,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "randomize_gil_rewards"
+            ],
+            "sections": [
+              {
+                "name": "(3206 Gil)"
+              }
+            ]
+          },
+          {
+            "name": "Chests 2",
+            "map_locations": [
+              {
+                "map": "853",
+                "x": 691,
+                "y": 464,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "randomize_chests"
+            ],
+            "sections": [
+              {
+                "name": "(Elixir)"
               }
             ]
           }
         ]
       },
       {
-        "name": "S. Bohden Arch",
+        "name": "Bohden Arch",
         "access_rules": [
           "$has_access|bohden_arch"
         ],
         "children": [
           {
-            "name": "854",
-            "children": [
+            "name": "Chests",
+            "map_locations": [
               {
-                "name": "Chest",
-                "map_locations": [
-                  {
-                    "map": "854",
-                    "x": 1453,
-                    "y": 560,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Ether)"
-                  }
-                ]
-              },
+                "map": "854",
+                "x": 1453,
+                "y": 560,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "randomize_chests"
+            ],
+            "sections": [
               {
-                "name": "Hidden Chest",
-                "map_locations": [
-                  {
-                    "map": "854",
-                    "x": 1863,
-                    "y": 820,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Kirman Coffee)"
-                  }
-                ]
+                "name": "(Ether)"
+              }
+            ]
+          },
+          {
+            "name": "Key Items",
+            "map_locations": [
+              {
+                "map": "854",
+                "x": 1863,
+                "y": 820,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "(Kirman Coffee)"
               }
             ]
           }
         ]
       },
       {
-        "name": "N. Burm. Arch",
+        "name": "Burm. Arch",
         "access_rules": [
           "$has_access|burmecian_arch"
         ],
         "children": [
           {
-            "name": "855",
-            "children": [
+            "name": "Chests 1",
+            "map_locations": [
               {
-                "name": "Chest 1",
-                "map_locations": [
-                  {
-                    "map": "855",
-                    "x": 1185,
-                    "y": 592,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Tent)"
-                  }
-                ]
-              },
+                "map": "855",
+                "x": 1185,
+                "y": 592,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "randomize_chests"
+            ],
+            "sections": [
               {
-                "name": "Chest 2",
-                "map_locations": [
-                  {
-                    "map": "855",
-                    "x": 927,
-                    "y": 587,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Hi-Potion)"
-                  }
-                ]
+                "name": "(Tent)"
+              }
+            ]
+          },
+          {
+            "name": "Chests 2",
+            "map_locations": [
+              {
+                "map": "855",
+                "x": 927,
+                "y": 587,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "randomize_chests"
+            ],
+            "sections": [
+              {
+                "name": "(Hi-Potion)"
               }
             ]
           }
         ]
       },
       {
-        "name": "N. Melda Arch",
+        "name": "Melda Arch",
         "access_rules": [
           "$has_access|melda_arch"
         ],
         "children": [
           {
-            "name": "856",
-            "children": [
+            "name": "Chests 1",
+            "map_locations": [
               {
-                "name": "Chest 1",
-                "map_locations": [
-                  {
-                    "map": "856",
-                    "x": 1042,
-                    "y": 638,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Potion)"
-                  }
-                ]
-              },
+                "map": "856",
+                "x": 1042,
+                "y": 638,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "randomize_chests"
+            ],
+            "sections": [
               {
-                "name": "Chest 2",
-                "map_locations": [
-                  {
-                    "map": "856",
-                    "x": 1313,
-                    "y": 655,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Eye Drops)"
-                  }
-                ]
+                "name": "(Potion)"
+              }
+            ]
+          },
+          {
+            "name": "Chests 2",
+            "map_locations": [
+              {
+                "map": "856",
+                "x": 1313,
+                "y": 655,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "randomize_chests"
+            ],
+            "sections": [
+              {
+                "name": "(Eye Drops)"
               }
             ]
           }
@@ -1136,10 +1309,10 @@
         ],
         "children": [
           {
-            "name": "2951",
+            "name": "Hot and Cold",
             "children": [
               {
-                "name": "Hot and Cold (CL)",
+                "name": "Key Items",
                 "map_locations": [
                   {
                     "map": "2951",
@@ -1156,24 +1329,29 @@
                     "name": "(Chocograph Piece)"
                   },
                   {
-                    "name": "#2 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #2"
                   },
                   {
-                    "name": "#3 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #3"
                   },
                   {
-                    "name": "#4 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #4"
                   },
                   {
-                    "name": "#5 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #5"
                   },
                   {
-                    "name": "#6 (Chocograph Piece)"
+                    "name": "(Chocograph Piece) #6"
                   }
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "name": "Moogle Male",
+            "children": [
               {
-                "name": "Mene",
+                "name": "Items",
                 "map_locations": [
                   {
                     "map": "2951",
@@ -1185,6 +1363,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Gysahl Greens)"
@@ -1199,9 +1380,6 @@
                     "name": "(Wing Edge)"
                   },
                   {
-                    "name": "(Item_599)"
-                  },
-                  {
                     "name": "(Ether)"
                   },
                   {
@@ -1209,6 +1387,25 @@
                   },
                   {
                     "name": "(Phoenix Pinion)"
+                  }
+                ]
+              },
+              {
+                "name": "Cards",
+                "map_locations": [
+                  {
+                    "map": "2951",
+                    "x": 1768,
+                    "y": 637,
+                    "size": 40,
+                    "shape": "rect"
+                  }
+                ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
+                "sections": [
+                  {
+                    "name": "(Item_599)"
                   }
                 ]
               }
