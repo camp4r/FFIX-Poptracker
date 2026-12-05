@@ -1,6 +1,17 @@
 {
   "versions": [
     {
+      "package_version": "1.0.4",
+      "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.4/ffix_poptracker_v1.0.4.zip",
+      "sha256": "de55b516442a333c79a3d2a54ca28a15a4342df74f5b639a65b0620d64f0d9a6",
+      "changelog": [
+        "Accessibility/Layout fixes for apworld 1.5.0",
+        "Modified randomize_cards to randomize_card_pickups to match slot data",
+        "Updated locations to use Card Pickups instead of Cards",
+        "Removed mirrors goal and moved mirrors to permits"
+      ]
+    },
+    {
       "package_version": "1.0.3",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.3/ffix_poptracker_v1.0.3.zip",
       "sha256": "ef8975f877a76363545d2731b16d328d209d443f7f8f3f5ebb4c9b82e45a3569",
