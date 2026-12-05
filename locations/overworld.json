@@ -84,7 +84,7 @@
           },
           {
             "name": "Moogle Male - (Item_599)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Cards/(Item_599)"
+            "ref": "Other/Chocobo's Air Garden/Moogle Male/Card Pickups/(Item_599)"
           },
           {
             "name": "Moogle Male - (Ether)",
@@ -100,7 +100,7 @@
           },
           {
             "name": "Moogle Male - (Item_566)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Cards/(Item_566)"
+            "ref": "Other/Chocobo's Air Garden/Moogle Male/Card Pickups/(Item_566)"
           },
           {
             "name": "Moogle Male - (Strategy Guide)",
@@ -134,63 +134,63 @@
         "sections": [
           {
             "name": "Fat Chocobo - (Item_595)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_595)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_595)"
           },
           {
             "name": "Fat Chocobo - (Item_598)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_598)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_598)"
           },
           {
             "name": "Fat Chocobo - (Item_564)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_564)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_564)"
           },
           {
             "name": "Fat Chocobo - (Item_584)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_584)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_584)"
           },
           {
             "name": "Fat Chocobo - (Item_581)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_581)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_581)"
           },
           {
             "name": "Fat Chocobo - (Item_593)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_593)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_593)"
           },
           {
             "name": "Fat Chocobo - (Item_586)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_586)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_586)"
           },
           {
             "name": "Fat Chocobo - (Item_578)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_578)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_578)"
           },
           {
             "name": "Fat Chocobo - (Item_596)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_596)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_596)"
           },
           {
             "name": "Fat Chocobo - (Item_575)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_575)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_575)"
           },
           {
             "name": "Fat Chocobo - (Item_611)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_611)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_611)"
           },
           {
             "name": "Fat Chocobo - (Item_594)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_594)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_594)"
           },
           {
             "name": "Fat Chocobo - (Item_592)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_592)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_592)"
           },
           {
             "name": "Fat Chocobo - (Item_597)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_597)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_597)"
           },
           {
             "name": "Fat Chocobo - (Item_601)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Cards/(Item_601)"
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_601)"
           },
           {
             "name": "Chocobo Gold - (Dead Pepper)",
@@ -256,7 +256,7 @@
           },
           {
             "name": "Main Street 2 - (Item_512) [A1]",
-            "ref": "Cities/Alexandria/Main Street 2/Cards/(Item_512) [A1]"
+            "ref": "Cities/Alexandria/Main Street 2/Card Pickups/(Item_512) [A1]"
           },
           {
             "name": "Main Street 2 - (33 Gil) [A1]",
@@ -268,19 +268,19 @@
           },
           {
             "name": "Square - (Item_535) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Cards/(Item_535) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Item_535) [A1]"
           },
           {
             "name": "Square - (Item_590) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Cards/(Item_590) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Item_590) [A1]"
           },
           {
             "name": "Square - (Item_605) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Cards/(Item_605) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Item_605) [A1]"
           },
           {
             "name": "Square - (Item_588) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Cards/(Item_588) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Item_588) [A1]"
           },
           {
             "name": "Square - (King of Jump Rope) [A1]",
@@ -292,19 +292,19 @@
           },
           {
             "name": "Ticket Booth - (Goblin Card) [A1]",
-            "ref": "Cities/Alexandria/Ticket Booth/Cards/(Goblin Card) [A1]"
+            "ref": "Cities/Alexandria/Ticket Booth/Card Pickups/(Goblin Card) [A1]"
           },
           {
             "name": "Ticket Booth - (Fang Card) [A1]",
-            "ref": "Cities/Alexandria/Ticket Booth/Cards/(Fang Card) [A1]"
+            "ref": "Cities/Alexandria/Ticket Booth/Card Pickups/(Fang Card) [A1]"
           },
           {
             "name": "Ticket Booth - (Skeleton Card) [A1]",
-            "ref": "Cities/Alexandria/Ticket Booth/Cards/(Skeleton Card) [A1]"
+            "ref": "Cities/Alexandria/Ticket Booth/Card Pickups/(Skeleton Card) [A1]"
           },
           {
             "name": "By the Stee - (Item_519) [A1]",
-            "ref": "Cities/Alexandria/By the Stee/Cards/(Item_519) [A1]"
+            "ref": "Cities/Alexandria/By the Stee/Card Pickups/(Item_519) [A1]"
           },
           {
             "name": "Main Street 3 - (Potion) [A1]",
@@ -312,15 +312,15 @@
           },
           {
             "name": "Main Street 3 - (Item_517) [A1]",
-            "ref": "Cities/Alexandria/Main Street 3/Cards 1/(Item_517) [A1]"
+            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 1/(Item_517) [A1]"
           },
           {
             "name": "Main Street 3 - (Item_521) [A1]",
-            "ref": "Cities/Alexandria/Main Street 3/Cards 2/(Item_521) [A1]"
+            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 2/(Item_521) [A1]"
           },
           {
             "name": "Main Street 3 - (Item_518) [A1]",
-            "ref": "Cities/Alexandria/Main Street 3/Cards 3/(Item_518) [A1]"
+            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 3/(Item_518) [A1]"
           },
           {
             "name": "Item Shop - (38 Gil) [A1]",
@@ -336,7 +336,7 @@
           },
           {
             "name": "Pub - (Item_515) [A1]",
-            "ref": "Cities/Alexandria/Pub/Cards/(Item_515) [A1]"
+            "ref": "Cities/Alexandria/Pub/Card Pickups/(Item_515) [A1]"
           },
           {
             "name": "Pub - (27 Gil) [A1]",
@@ -356,7 +356,7 @@
           },
           {
             "name": "Residence 2 - (Item_513) [A1]",
-            "ref": "Cities/Alexandria/Residence 2/Cards/(Item_513) [A1]"
+            "ref": "Cities/Alexandria/Residence 2/Card Pickups/(Item_513) [A1]"
           },
           {
             "name": "Residence 2 - (9 Gil) [A1]",
@@ -376,15 +376,15 @@
           },
           {
             "name": "Steeple 1 - (Ironite Card) [A1]",
-            "ref": "Cities/Alexandria/Steeple 1/Cards/(Ironite Card) [A1]"
+            "ref": "Cities/Alexandria/Steeple 1/Card Pickups/(Ironite Card) [A1]"
           },
           {
             "name": "Steeple 1 - (Goblin Card) [A1]",
-            "ref": "Cities/Alexandria/Steeple 1/Cards/(Goblin Card) [A1]"
+            "ref": "Cities/Alexandria/Steeple 1/Card Pickups/(Goblin Card) [A1]"
           },
           {
             "name": "Steeple 1 - (Fang Card) [A1]",
-            "ref": "Cities/Alexandria/Steeple 1/Cards/(Fang Card) [A1]"
+            "ref": "Cities/Alexandria/Steeple 1/Card Pickups/(Fang Card) [A1]"
           },
           {
             "name": "Rooftop - (29 Gil) [A1]",
@@ -532,31 +532,31 @@
           },
           {
             "name": "Main Street 1 - (Item_524) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Cards/(Item_524) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_524) [A3]"
           },
           {
             "name": "Main Street 1 - (Item_532) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Cards/(Item_532) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_532) [A3]"
           },
           {
             "name": "Main Street 1 - (Item_546) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Cards/(Item_546) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_546) [A3]"
           },
           {
             "name": "Main Street 1 - (Item_551) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Cards/(Item_551) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_551) [A3]"
           },
           {
             "name": "Main Street 1 - (Item_587) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Cards/(Item_587) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_587) [A3]"
           },
           {
             "name": "Main Street 1 - (Item_565) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Cards/(Item_565) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_565) [A3]"
           },
           {
             "name": "Main Street 1 - (Item_590) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Cards/(Item_590) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_590) [A3]"
           },
           {
             "name": "Main Street 1 - (Athlete Queen) [A3]",
@@ -580,11 +580,11 @@
           },
           {
             "name": "Steeple 1 - (Shiva Card) [A3]",
-            "ref": "Cities/Alexandria/Steeple 1/Cards/(Shiva Card) [A3]"
+            "ref": "Cities/Alexandria/Steeple 1/Card Pickups/(Shiva Card) [A3]"
           },
           {
             "name": "Steeple 1 - (Ramuh Card) [A3]",
-            "ref": "Cities/Alexandria/Steeple 1/Cards/(Ramuh Card) [A3]"
+            "ref": "Cities/Alexandria/Steeple 1/Card Pickups/(Ramuh Card) [A3]"
           },
           {
             "name": "Dock - (Phoenix Pinion) [A3]",
@@ -760,7 +760,7 @@
           },
           {
             "name": "Square - (Item_605) [A4]",
-            "ref": "Cities/Alexandria/Square/Cards/(Item_605) [A4]"
+            "ref": "Cities/Alexandria/Square/Card Pickups/(Item_605) [A4]"
           },
           {
             "name": "Square - (365 Gil) [A4]",
@@ -1325,11 +1325,11 @@
           },
           {
             "name": "Cathedral 3 - (Item_528)",
-            "ref": "Cities/Cleyra/Cathedral 3/Cards 1/(Item_528)"
+            "ref": "Cities/Cleyra/Cathedral 3/Card Pickups 1/(Item_528)"
           },
           {
             "name": "Cathedral 3 - (Item_530)",
-            "ref": "Cities/Cleyra/Cathedral 3/Cards 2/(Item_530)"
+            "ref": "Cities/Cleyra/Cathedral 3/Card Pickups 2/(Item_530)"
           },
           {
             "name": "Cathedral 4 - (Emerald)",
@@ -1452,7 +1452,7 @@
           },
           {
             "name": "Corridor 2 - (Item_604)",
-            "ref": "Cities/Conde Petie/Corridor 2/Cards/(Item_604)"
+            "ref": "Cities/Conde Petie/Corridor 2/Card Pickups/(Item_604)"
           },
           {
             "name": "Shrine - (Diamond)",
@@ -1610,7 +1610,7 @@
           },
           {
             "name": "2nd Floor - (Item_570)",
-            "ref": "Cities/Daguerreo/2nd Floor/Cards/(Item_570)"
+            "ref": "Cities/Daguerreo/2nd Floor/Card Pickups/(Item_570)"
           },
           {
             "name": "2nd Floor - (Excalibur)",
@@ -2915,15 +2915,15 @@
           },
           {
             "name": "Residence 2 - (Item_523) [L1]",
-            "ref": "Cities/Lindblum/Residence 2/Cards/(Item_523) [L1]"
+            "ref": "Cities/Lindblum/Residence 2/Card Pickups/(Item_523) [L1]"
           },
           {
             "name": "Dragon's Gate - (Tent) [L1]",
             "ref": "Cities/Lindblum/Dragon's Gate/Chests/(Tent) [L1]"
           },
           {
-            "name": "Serpent's Gate - (Item_524) [L1]",
-            "ref": "Cities/Lindblum/Serpent's Gate/Cards/(Item_524) [L1]"
+            "name": "Serpent's Gate - (Wyerd) [L1]",
+            "ref": "Cities/Lindblum/Serpent's Gate/Card Pickups/(Wyerd) [L1]"
           },
           {
             "name": "Guest Room - (Glass Armlet) [L1]",
@@ -3018,8 +3018,8 @@
         "chest_opened_img": "images/chest_open.png",
         "sections": [
           {
-            "name": "Shopping Area - (Item_606) [L2]",
-            "ref": "Cities/Lindblum/Shopping Area/Cards/(Item_606) [L2]"
+            "name": "Shopping Area - (Lindblum) [L2]",
+            "ref": "Cities/Lindblum/Shopping Area/Card Pickups/(Lindblum) [L2]"
           },
           {
             "name": "Residence 1 - (Phoenix Pinion) [L2]",
@@ -3798,7 +3798,7 @@
           },
           {
             "name": "Bohden Gate - (Item_585)",
-            "ref": "Other/S. Gate/Bohden Gate/Cards/(Item_585)"
+            "ref": "Other/S. Gate/Bohden Gate/Card Pickups/(Item_585)"
           },
           {
             "name": "Bohden Gate - (Multina Racket)",
@@ -3964,7 +3964,7 @@
           },
           {
             "name": "Moogle Male - (Item_599)",
-            "ref": "Other/Chocobo's Forest/Moogle Male/Cards/(Item_599)"
+            "ref": "Other/Chocobo's Forest/Moogle Male/Card Pickups/(Item_599)"
           },
           {
             "name": "Moogle Male - (Ether)",
@@ -4342,7 +4342,7 @@
           },
           {
             "name": "Moogle Male - (Item_599)",
-            "ref": "Other/Chocobo's Lagoon/Moogle Male/Cards/(Item_599)"
+            "ref": "Other/Chocobo's Lagoon/Moogle Male/Card Pickups/(Item_599)"
           },
           {
             "name": "Moogle Male - (Ether)",
@@ -4933,7 +4933,7 @@
           },
           {
             "name": "Knight's House - (Item_557) [T1]",
-            "ref": "Cities/Treno/Knight's House/Cards/(Item_557) [T1]"
+            "ref": "Cities/Treno/Knight's House/Card Pickups/(Item_557) [T1]"
           },
           {
             "name": "Queen's House 2 - (Aries) [T1]",
@@ -5017,7 +5017,7 @@
           },
           {
             "name": "Slums - (Item_522) [T1]",
-            "ref": "Cities/Treno/Slums/Cards/(Item_522) [T1]"
+            "ref": "Cities/Treno/Slums/Card Pickups/(Item_522) [T1]"
           },
           {
             "name": "Slums - (1 Gil) [T1]",

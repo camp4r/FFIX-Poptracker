@@ -123,7 +123,7 @@
                 "name": "Race Hippaul",
                 "children": [
                   {
-                    "name": "Cards",
+                    "name": "Card Pickups",
                     "map_locations": [
                       {
                         "map": "100",
@@ -136,7 +136,7 @@
                     "chest_unopened_img": "images/chest_closed.png",
                     "chest_opened_img": "images/chest_open.png",
                     "visibility_rules": [
-                      "randomize_cards"
+                      "randomize_card_pickups"
                     ],
                     "sections": [
                       {
@@ -213,7 +213,7 @@
             "name": "Main Street 2",
             "children": [
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "101",
@@ -226,7 +226,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -296,7 +296,7 @@
                     ]
                   },
                   {
-                    "name": "Cards",
+                    "name": "Card Pickups",
                     "map_locations": [
                       {
                         "map": "103",
@@ -309,7 +309,7 @@
                     "chest_unopened_img": "images/chest_closed.png",
                     "chest_opened_img": "images/chest_open.png",
                     "visibility_rules": [
-                      "randomize_cards"
+                      "randomize_card_pickups"
                     ],
                     "sections": [
                       {
@@ -388,7 +388,7 @@
                 ]
               },
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "103",
@@ -401,7 +401,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -493,7 +493,7 @@
             "name": "Ticket Booth",
             "children": [
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "103",
@@ -506,7 +506,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -535,7 +535,7 @@
             "name": "By the Stee",
             "children": [
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "106",
@@ -548,7 +548,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -590,7 +590,7 @@
                 ]
               },
               {
-                "name": "Cards 1",
+                "name": "Card Pickups 1",
                 "map_locations": [
                   {
                     "map": "107",
@@ -603,7 +603,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -615,7 +615,7 @@
                 ]
               },
               {
-                "name": "Cards 2",
+                "name": "Card Pickups 2",
                 "map_locations": [
                   {
                     "map": "107",
@@ -628,7 +628,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -640,7 +640,7 @@
                 ]
               },
               {
-                "name": "Cards 3",
+                "name": "Card Pickups 3",
                 "map_locations": [
                   {
                     "map": "107",
@@ -653,7 +653,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -760,7 +760,7 @@
             "name": "Pub",
             "children": [
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "112",
@@ -773,7 +773,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -895,7 +895,7 @@
             "name": "Residence 2",
             "children": [
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "114",
@@ -908,7 +908,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -1025,7 +1025,7 @@
                 ]
               },
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "115",
@@ -1038,7 +1038,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -3464,7 +3464,7 @@
                 ]
               },
               {
-                "name": "Cards 1",
+                "name": "Card Pickups 1",
                 "map_locations": [
                   {
                     "map": "1059",
@@ -3477,7 +3477,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -3486,7 +3486,7 @@
                 ]
               },
               {
-                "name": "Cards 2",
+                "name": "Card Pickups 2",
                 "map_locations": [
                   {
                     "map": "1059",
@@ -3499,7 +3499,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -3816,7 +3816,7 @@
             "name": "Corridor 2",
             "children": [
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "1502",
@@ -3829,7 +3829,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -4146,7 +4146,7 @@
             "name": "2nd Floor",
             "children": [
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "2803",
@@ -4159,7 +4159,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -6045,7 +6045,7 @@
                 ]
               },
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "573",
@@ -6058,7 +6058,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -6117,7 +6117,7 @@
             "name": "Serpent's Gate",
             "children": [
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "605",
@@ -6130,11 +6130,11 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
-                    "name": "(Item_524) [L1]",
+                    "name": "(Wyerd) [L1]",
                     "access_rules": [
                       "$has_access|lindblum|1"
                     ]
@@ -6239,7 +6239,7 @@
             "name": "Shopping Area",
             "children": [
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "555",
@@ -6252,11 +6252,11 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
-                    "name": "(Item_606) [L2]",
+                    "name": "(Lindblum) [L2]",
                     "access_rules": [
                       "$has_access|lindblum|2"
                     ]
@@ -8333,7 +8333,7 @@
             "name": "Knight's House",
             "children": [
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "910",
@@ -8346,7 +8346,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -8598,7 +8598,7 @@
                 ]
               },
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "912",
@@ -8611,7 +8611,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {

@@ -129,7 +129,7 @@
                 ]
               },
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "2952",
@@ -141,6 +141,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_card_pickups"
+                ],
                 "sections": [
                   {
                     "name": "(Item_599)"
@@ -208,7 +211,7 @@
             "name": "Fat Chocobo",
             "children": [
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "2955",
@@ -220,6 +223,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_card_pickups"
+                ],
                 "sections": [
                   {
                     "name": "(Item_595)"
@@ -418,7 +424,7 @@
                 ]
               },
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "801",
@@ -431,7 +437,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_cards"
+                  "randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -796,7 +802,7 @@
                 ]
               },
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "2950",
@@ -808,6 +814,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_card_pickups"
+                ],
                 "sections": [
                   {
                     "name": "(Item_599)"
@@ -1391,7 +1400,7 @@
                 ]
               },
               {
-                "name": "Cards",
+                "name": "Card Pickups",
                 "map_locations": [
                   {
                     "map": "2951",
@@ -1403,6 +1412,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_card_pickups"
+                ],
                 "sections": [
                   {
                     "name": "(Item_599)"
