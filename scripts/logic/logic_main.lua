@@ -8,7 +8,6 @@ local IS_AWAKEN_CHOCOBO = false
 function has_chocobo(tier)
     if tier == nil then tier = 1 end
     return Tracker:FindObjectForCode("progressive_chocobo").CurrentStage >= tonumber(tier)
-    -- return has("progressive_chocobo", tier)
 end
 
 function has_reef_or_ocean()
