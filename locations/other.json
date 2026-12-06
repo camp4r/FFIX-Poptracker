@@ -40,7 +40,7 @@
       {
         "name": "Chocobo's Air Garden",
         "access_rules": [
-          "$has_sky_chocobo"
+          "$has_chocobo|5"
         ],
         "visibility_rules": [
           "chocobo_side_quest"
@@ -201,7 +201,7 @@
       {
         "name": "Chocobo's Paradise",
         "access_rules": [
-          "$has_sky_chocobo"
+          "$has_chocobo|5"
         ],
         "visibility_rules": [
           "chocobo_side_quest"
@@ -284,8 +284,8 @@
                 "map_locations": [
                   {
                     "map": "2955",
-                    "x": 1104,
-                    "y": 1067,
+                    "x": 916,
+                    "y": 1171,
                     "size": 40,
                     "shape": "rect"
                   }
@@ -1311,7 +1311,7 @@
       {
         "name": "Chocobo's Lagoon",
         "access_rules": [
-          "$has_reef_chocobo"
+          "$has_chocobo|2"
         ],
         "visibility_rules": [
           "chocobo_side_quest"

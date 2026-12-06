@@ -36,7 +36,7 @@
         "chest_unopened_img": "images/chest_closed.png",
         "chest_opened_img": "images/chest_open.png",
         "access_rules": [
-          "$has_sky_chocobo"
+          "$has_chocobo|5"
         ],
         "visibility_rules": [
           "chocobo_side_quest"
@@ -126,7 +126,7 @@
         "chest_unopened_img": "images/chest_closed.png",
         "chest_opened_img": "images/chest_open.png",
         "access_rules": [
-          "$has_sky_chocobo"
+          "$has_chocobo|5"
         ],
         "visibility_rules": [
           "chocobo_side_quest"
@@ -4294,7 +4294,7 @@
         "chest_unopened_img": "images/chest_closed.png",
         "chest_opened_img": "images/chest_open.png",
         "access_rules": [
-          "$has_reef_chocobo"
+          "$has_chocobo|2"
         ],
         "visibility_rules": [
           "chocobo_side_quest"
