@@ -8,6 +8,7 @@ SLOT_DATA_SETTINGS = {
     ["randomize_gil_rewards"]       = "randomize_gil_rewards",
     ["randomize_card_pickups"]      = "randomize_card_pickups",
     ["shop_sanity"]                 = "shop_sanity",
+    ["card_sanity"]                 = "card_sanity",
     ["boss_sanity"]                 = "boss_sanity",
     ["superboss_checks"]            = "superboss_checks",
     ["excalibur_ii_side_quest"]     = "excalibur_ii_side_quest",
