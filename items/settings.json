@@ -42,6 +42,13 @@
         "codes": "shop_sanity"
     },
     {
+        "name": "Card Sanity",
+        "type": "toggle",
+        "img": "images/settings/card_sanity.png",
+        "initial_active_state": false,
+        "codes": "card_sanity"
+    },
+    {
         "name": "Boss Sanity",
         "type": "toggle",
         "img": "images/settings/boss_sanity.png",
@@ -138,13 +145,6 @@
         "img": "images/settings/s_rank.png",
         "initial_active_state": false,
         "codes": "rank_s_side_quest"
-    },
-    {
-        "name": "Awaken Chocobo",
-        "type": "toggle",
-        "img": "images/settings/awaken.png",
-        "initial_active_state": false,
-        "codes": "awaken_chocobo"
     },
     {
         "name": "Starting Zone",
