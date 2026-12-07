@@ -121,6 +121,9 @@
               },
               {
                 "name": "Race Hippaul",
+                "visibility_rules": [
+                  "hippaul_racing_side_quest"
+                ],
                 "children": [
                   {
                     "name": "Card Pickups",
@@ -269,6 +272,9 @@
             "children": [
               {
                 "name": "Jump Rope",
+                "visibility_rules": [
+                  "jump_rope_side_quest"
+                ],
                 "children": [
                   {
                     "name": "Gil Rewards",
@@ -1086,6 +1092,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stiltzkin_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Phoenix Pinion) [A3]",
@@ -3275,6 +3284,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stiltzkin_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Hi-Potion)"
@@ -5920,6 +5932,9 @@
                     "name": "(Protect Ring) [L3]",
                     "access_rules": [
                       "$has_access|lindblum|3"
+                    ],
+                    "visibility_rules": [
+                      "protect_ring_side_quest"
                     ]
                   }
                 ]
@@ -7880,6 +7895,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stiltzkin_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Diamond)"
@@ -8642,6 +8660,9 @@
                     "name": "(Rebirth Ring) [T2]",
                     "access_rules": [
                       "$has_access|treno|2"
+                    ],
+                    "visibility_rules": [
+                      "card_tournament_side_quest"
                     ]
                   }
                 ]
