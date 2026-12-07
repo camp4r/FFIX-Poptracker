@@ -5232,7 +5232,6 @@
       },
       {
         "name": "Card Collected",
-        "map_locations": [],
         "chest_unopened_img": "images/chest_closed.png",
         "chest_opened_img": "images/chest_open.png",
         "sections": [
@@ -5803,8 +5802,8 @@
             "map_locations": [
               {
                 "map": "overworld",
-                "x": 233,
-                "y": 492,
+                "x": 237,
+                "y": 554,
                 "size": 16,
                 "shape": "rect"
               }
@@ -6023,8 +6022,8 @@
             "map_locations": [
               {
                 "map": "overworld",
-                "x": 148,
-                "y": 695,
+                "x": 144,
+                "y": 666,
                 "size": 16,
                 "shape": "rect"
               }
@@ -6045,8 +6044,8 @@
             "map_locations": [
               {
                 "map": "overworld",
-                "x": 380,
-                "y": 97,
+                "x": 385,
+                "y": 101,
                 "size": 16,
                 "shape": "rect"
               }
@@ -6111,8 +6110,8 @@
             "map_locations": [
               {
                 "map": "overworld",
-                "x": 948,
-                "y": 179,
+                "x": 951,
+                "y": 172,
                 "size": 16,
                 "shape": "rect"
               }
@@ -6199,8 +6198,8 @@
             "map_locations": [
               {
                 "map": "overworld",
-                "x": 299,
-                "y": 576,
+                "x": 310,
+                "y": 608,
                 "size": 16,
                 "shape": "rect"
               }
@@ -6221,8 +6220,8 @@
             "map_locations": [
               {
                 "map": "overworld",
-                "x": 496,
-                "y": 64,
+                "x": 477,
+                "y": 74,
                 "size": 16,
                 "shape": "rect"
               }
@@ -6265,8 +6264,8 @@
             "map_locations": [
               {
                 "map": "overworld",
-                "x": 459,
-                "y": 775,
+                "x": 455,
+                "y": 813,
                 "size": 16,
                 "shape": "rect"
               }
@@ -6331,8 +6330,8 @@
             "map_locations": [
               {
                 "map": "overworld",
-                "x": 746,
-                "y": 55,
+                "x": 696,
+                "y": 50,
                 "size": 16,
                 "shape": "rect"
               }
