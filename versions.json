@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "package_version": "1.0.6",
+      "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.6/ffix_poptracker_v1.0.6.zip",
+      "sha256": "11ec41c533d6320dd6df09808665f05187c9b693834a1d8505788100d95ab631",
+      "changelog": [
+        "Added tracking coffee side quest and mayor's key to layouts",
+        "Added access_rules to card sanity locations"
+      ]
+    },
+    {
       "package_version": "1.0.5",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.5/ffix_poptracker_v1.0.5.zip",
       "sha256": "57c229db2c35a8b4776f32a602489b993d30910d1c2837b704b5bd6bce9f4682",
