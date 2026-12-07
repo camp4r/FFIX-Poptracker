@@ -405,6 +405,9 @@
             "sections": [
               {
                 "name": "Carrion Worm",
+                "access_rules": [
+                "$has_access|alexandria|3"
+                ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png"
               }
@@ -603,6 +606,9 @@
             "sections": [
               {
                 "name": "Tantarian",
+                "access_rules": [
+                "$has_access|alexandria|3"
+                ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png"
               }
@@ -676,6 +682,9 @@
             "sections": [
               {
                 "name": "Armstrong",
+                "access_rules": [
+                "$has_access|alexandria|3"
+                ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png"
               }
@@ -874,6 +883,9 @@
             "sections": [
               {
                 "name": "Nova Dragon",
+                "access_rules": [
+                "$has_access|alexandria|3"
+                ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png"
               }
@@ -976,6 +988,9 @@
             "sections": [
               {
                 "name": "Shiva",
+                "access_rules": [
+                "$has_access|alexandria|3"
+                ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png"
               }
@@ -1010,6 +1025,9 @@
             "sections": [
               {
                 "name": "Ramuh",
+                "access_rules": [
+                "$has_access|alexandria|3"
+                ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png"
               }
@@ -1208,6 +1226,9 @@
             "sections": [
               {
                 "name": "Ribbon",
+                "access_rules": [
+                "$has_access|alexandria|3"
+                ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png"
               }
@@ -1503,6 +1524,9 @@
             "sections": [
               {
                 "name": "Lindblum",
+                "access_rules": [
+                "$has_access|lindblum|2"
+                ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png"
               }
