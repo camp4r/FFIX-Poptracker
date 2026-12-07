@@ -147,6 +147,13 @@
         "codes": "rank_s_side_quest"
     },
     {
+        "name": "Coffee Side Quest",
+        "type": "toggle",
+        "img": "images/settings/coffee.png",
+        "initial_active_state": false,
+        "codes": "coffee_side_quest"
+    },
+    {
         "name": "Starting Zone",
         "type": "progressive",
         "allow_disabled": false,

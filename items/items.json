@@ -84,9 +84,9 @@
         "codes": "wind_mirror"
     },
     {
-        "name": "mayors_key",
+        "name": "Mayor's Key",
         "type": "toggle",
-        "img": "images/items/mayors_key.png",
+        "img": "images/items/key_items/mayors_key.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "mayors_key"
@@ -359,7 +359,7 @@
     {
         "name": "Progressive Rare Coffee",
         "type": "consumable",
-        "img": "images/items/key_items/progressive_rare_coffee.png",
+        "img": "images/items/key_items/coffee.png",
         "min_quantity": 0,
         "max_quantity": 3,
         "initial_quantity": 0,

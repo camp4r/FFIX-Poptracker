@@ -78,9 +78,10 @@
                     "item_height": 40,
                     "item_width": 40,
                     "rows": [
-                        ["stiltzkin_side_quest", "mognet_side_quest", "stellazzio_side_quest", "rank_s_side_quest"],
-                        ["excalibur_side_quest",  "card_tournament_side_quest", "chocobo_side_quest", "frog_catching_side_quest"],
-                        ["excalibur_ii_side_quest", "protect_ring_side_quest", "jump_rope_side_quest", "hippaul_racing_side_quest"]
+                        ["excalibur_side_quest", "excalibur_ii_side_quest", "card_tournament_side_quest", "protect_ring_side_quest"],
+                        ["stiltzkin_side_quest", "mognet_side_quest", "chocobo_side_quest", "frog_catching_side_quest"],
+                        ["coffee_side_quest", "stellazzio_side_quest", "rank_s_side_quest"],
+                        [ "jump_rope_side_quest", "hippaul_racing_side_quest"]
                     ]
                 }
             }
