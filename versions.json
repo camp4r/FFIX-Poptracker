@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "package_version": "1.0.5",
+      "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.5/ffix_poptracker_v1.0.5.zip",
+      "sha256": "57c229db2c35a8b4776f32a602489b993d30910d1c2837b704b5bd6bce9f4682",
+      "changelog": [
+        "Compatibility for apworld 1.8.0",
+        "Added logic for card sanity",
+        "Updated progressive chocobo on layout",
+        "Added new location ids (chocographs, dead peppers, card collection, prima vista)",
+        "Modified some settings images"
+      ]
+    },
+    {
       "package_version": "1.0.4",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.4/ffix_poptracker_v1.0.4.zip",
       "sha256": "de55b516442a333c79a3d2a54ca28a15a4342df74f5b639a65b0620d64f0d9a6",
