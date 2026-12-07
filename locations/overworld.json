@@ -3757,6 +3757,10 @@
           {
             "name": "Base - (Hi-Potion)",
             "ref": "Other/Observatory Mountain/Base/Chests/(Hi-Potion)"
+          },
+          {
+            "name": "Shack - (Mini-Prima Vista)",
+            "ref": "Other/Observatory Mountain/Shack/Key Items/(Mini-Prima Vista)"
           }
         ]
       },
@@ -5636,6 +5640,9 @@
       },
       {
         "name": "Chocobo",
+        "visibility_rules": [
+          "chocobo_side_quest"
+        ],
         "children": [
           {
             "name": "Chocograph #1",
@@ -5650,15 +5657,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|1, $has_chocobo"
             ],
             "sections": [
               {
-                "name": "Streamside [field]",
-                "access_rules": [
-                  "$has_chocobo"
-                ]
+                "name": "Streamside [field]"
               }
             ]
           },
@@ -5675,15 +5679,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|2, $has_chocobo"
             ],
             "sections": [
               {
-                "name": "Between Mountains [field]",
-                "access_rules": [
-                  "$has_chocobo"
-                ]
+                "name": "Between Mountains [field]"
               }
             ]
           },
@@ -5700,15 +5701,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|3, $has_chocobo"
             ],
             "sections": [
               {
-                "name": "Uncultivated Land [field]",
-                "access_rules": [
-                  "$has_chocobo"
-                ]
+                "name": "Uncultivated Land [field]"
               }
             ]
           },
@@ -5725,15 +5723,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|4, $has_chocobo"
             ],
             "sections": [
               {
-                "name": "Healing Shore [field]",
-                "access_rules": [
-                  "$has_chocobo"
-                ]
+                "name": "Healing Shore [field]"
               }
             ]
           },
@@ -5750,15 +5745,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|5, $has_chocobo"
             ],
             "sections": [
               {
-                "name": "Abandoned Beach [field]",
-                "access_rules": [
-                  "$has_chocobo"
-                ]
+                "name": "Abandoned Beach [field]"
               }
             ]
           },
@@ -5775,15 +5767,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|6, $has_chocobo"
             ],
             "sections": [
               {
-                "name": "Cold Field [field]",
-                "access_rules": [
-                  "$has_chocobo"
-                ]
+                "name": "Cold Field [field]"
               }
             ]
           },
@@ -5800,15 +5789,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|7, $has_chocobo|2"
             ],
             "sections": [
               {
-                "name": "Forgotten Lagoon [reef]",
-                "access_rules": [
-                  "$has_chocobo|2"
-                ]
+                "name": "Forgotten Lagoon [reef]"
               }
             ]
           },
@@ -5825,15 +5811,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|8, $has_chocobo|2"
             ],
             "sections": [
               {
-                "name": "Faraway Lagoon [reef]",
-                "access_rules": [
-                  "$has_chocobo|2"
-                ]
+                "name": "Faraway Lagoon [reef]"
               }
             ]
           },
@@ -5850,15 +5833,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|9, $has_chocobo|2"
             ],
             "sections": [
               {
-                "name": "Abandoned Lagoon [reef]",
-                "access_rules": [
-                  "$has_chocobo|2"
-                ]
+                "name": "Abandoned Lagoon [reef]"
               }
             ]
           },
@@ -5875,15 +5855,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|10, $has_chocobo|2"
             ],
             "sections": [
               {
-                "name": "Birds-Eye Lagoon [reef]",
-                "access_rules": [
-                  "$has_chocobo|2"
-                ]
+                "name": "Birds-Eye Lagoon [reef]"
               }
             ]
           },
@@ -5900,15 +5877,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|11, $has_chocobo|2"
             ],
             "sections": [
               {
-                "name": "Small Beach [reef]",
-                "access_rules": [
-                  "$has_chocobo|2"
-                ]
+                "name": "Small Beach [reef]"
               }
             ]
           },
@@ -5925,15 +5899,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|12, $has_chocobo|2"
             ],
             "sections": [
               {
-                "name": "Dawn Lagoon [reef]",
-                "access_rules": [
-                  "$has_chocobo|2"
-                ]
+                "name": "Dawn Lagoon [reef]"
               }
             ]
           },
@@ -5950,15 +5921,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|13, $has_chocobo|3"
             ],
             "sections": [
               {
-                "name": "Forbidden Forest [mountain]",
-                "access_rules": [
-                  "$has_chocobo|3"
-                ]
+                "name": "Forbidden Forest [mountain]"
               }
             ]
           },
@@ -5975,15 +5943,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|14, $has_chocobo|3"
             ],
             "sections": [
               {
-                "name": "Green Plains [mountain]",
-                "access_rules": [
-                  "$has_chocobo|3"
-                ]
+                "name": "Green Plains [mountain]"
               }
             ]
           },
@@ -6000,15 +5965,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|15, $has_chocobo|3"
             ],
             "sections": [
               {
-                "name": "Dusk Plains [mountain]",
-                "access_rules": [
-                  "$has_chocobo|3"
-                ]
+                "name": "Dusk Plains [mountain]"
               }
             ]
           },
@@ -6025,15 +5987,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|16, $has_chocobo|3"
             ],
             "sections": [
               {
-                "name": "Forgotten Plains [mountain]",
-                "access_rules": [
-                  "$has_chocobo|3"
-                ]
+                "name": "Forgotten Plains [mountain]"
               }
             ]
           },
@@ -6050,15 +6009,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|17, $has_chocobo|4"
             ],
             "sections": [
               {
-                "name": "Sea at Dusk [sea]",
-                "access_rules": [
-                  "$has_chocobo|4"
-                ]
+                "name": "Sea at Dusk [sea]"
               }
             ]
           },
@@ -6075,15 +6031,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|18, $has_chocobo|4"
             ],
             "sections": [
               {
-                "name": "Ocean [sea]",
-                "access_rules": [
-                  "$has_chocobo|4"
-                ]
+                "name": "Ocean [sea]"
               }
             ]
           },
@@ -6100,15 +6053,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|19, $has_chocobo|4"
             ],
             "sections": [
               {
-                "name": "Cold Lagoon [sea]",
-                "access_rules": [
-                  "$has_chocobo|4"
-                ]
+                "name": "Cold Lagoon [sea]"
               }
             ]
           },
@@ -6125,15 +6075,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|20, $has_chocobo|4"
             ],
             "sections": [
               {
-                "name": "Mist Ocean [sea]",
-                "access_rules": [
-                  "$has_chocobo|4"
-                ]
+                "name": "Mist Ocean [sea]"
               }
             ]
           },
@@ -6150,15 +6097,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|21, $has_chocobo|5"
             ],
             "sections": [
               {
-                "name": "Outer Island [sky]",
-                "access_rules": [
-                  "$has_chocobo|5"
-                ]
+                "name": "Outer Island [sky]"
               }
             ]
           },
@@ -6175,15 +6119,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|22, $has_chocobo|5"
             ],
             "sections": [
               {
-                "name": "Outer Island 2 [sky]",
-                "access_rules": [
-                  "$has_chocobo|5"
-                ]
+                "name": "Outer Island 2 [sky]"
               }
             ]
           },
@@ -6200,15 +6141,12 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|23, $has_chocobo|5"
             ],
             "sections": [
               {
-                "name": "Fairy Island [sky]",
-                "access_rules": [
-                  "$has_chocobo|5"
-                ]
+                "name": "Fairy Island [sky]"
               }
             ]
           },
@@ -6225,14 +6163,187 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "chocobo_side_quest"
+            "access_rules": [
+              "$has|progressive_chocograph|24, $has_chocobo|5"
             ],
             "sections": [
               {
-                "name": "Forgotten Island [sky]",
+                "name": "Forgotten Island [sky]"
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Crack #1",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 358,
+                "y": 528,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Forgotten Continent NE [mountain]",
                 "access_rules": [
-                  "$has_chocobo|5"
+                  "$has_chocobo|3"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Crack #2",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 299,
+                "y": 576,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Forgotten Continent NW [mountain]",
+                "access_rules": [
+                  "$has_chocobo|3"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Crack #3",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 496,
+                "y": 64,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Lost Continent North [mountain]",
+                "access_rules": [
+                  "$has_chocobo|3"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Dive #1",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 372,
+                "y": 291,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Shimmering Island [sea]",
+                "access_rules": [
+                  "$has_chocobo|4"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Dive #2",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 459,
+                "y": 775,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Southern Ocean [sea]",
+                "access_rules": [
+                  "$has_chocobo|4"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Dive #3",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 1190,
+                "y": 740,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Quans Dwelling [sea]",
+                "access_rules": [
+                  "$has_chocobo|4"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Dive #4",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 1061,
+                "y": 393,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Eastern Ocean [sea]",
+                "access_rules": [
+                  "$has_chocobo|4"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Dive #5",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 746,
+                "y": 55,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Northern Ocean [sea]",
+                "access_rules": [
+                  "$has_chocobo|4"
                 ]
               }
             ]
