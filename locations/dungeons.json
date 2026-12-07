@@ -3699,6 +3699,9 @@
           },
           {
             "name": "Boss 6",
+            "access_rules": [
+              "$has_all_mirrors"
+            ],
             "map_locations": [
               {
                 "map": "2926",
