@@ -1,0 +1,137 @@
+{
+    "card_sanity": {
+    "type": "itemgrid",
+    "h_alignment": "center",
+    "v_alignment": "top",
+    "margin": "0, 8, 0, 0",
+    "item_size": "44, 52",
+    "item_margin": "2, 2",
+    "rows": [
+      [
+        "card_goblin",
+        "card_fang",
+        "card_skeleton",
+        "card_flan",
+        "card_zaghnol",
+        "card_lizard_man",
+        "card_zombie",
+        "card_bomb",
+        "card_ironite",
+        "card_sahagin"
+      ],
+      [
+        "card_yeti",
+        "card_mimic",
+        "card_wyerd",
+        "card_mandragora",
+        "card_crawler",
+        "card_sand_scorpion",
+        "card_nymph",
+        "card_sand_golem",
+        "card_zuu",
+        "card_dragonfly"
+      ],
+      [
+        "card_carrion_worm",
+        "card_cerberus",
+        "card_antlion",
+        "card_cactuar",
+        "card_gimme_cat",
+        "card_ragtimer",
+        "card_hedgehog_pie",
+        "card_ralvuimago",
+        "card_ochu",
+        "card_troll"
+      ],
+      [
+        "card_blazer_beetle",
+        "card_abomination",
+        "card_zemzelett",
+        "card_stroper",
+        "card_tantarian",
+        "card_grand_dragon",
+        "card_feather_circle",
+        "card_hecteyes",
+        "card_ogre",
+        "card_armstrong"
+      ],
+      [
+        "card_ash",
+        "card_wraith",
+        "card_gargoyle",
+        "card_vepal",
+        "card_grimlock",
+        "card_tonberry",
+        "card_veteran",
+        "card_garuda",
+        "card_malboro",
+        "card_mover"
+      ],
+      [
+        "card_abadon",
+        "card_behemoth",
+        "card_iron_man",
+        "card_nova_dragon",
+        "card_ozma",
+        "card_hades",
+        "card_holy",
+        "card_meteor",
+        "card_flare",
+        "card_shiva"
+      ],
+      [
+        "card_ifrit",
+        "card_ramuh",
+        "card_atomos",
+        "card_odin",
+        "card_leviathan",
+        "card_bahamut",
+        "card_ark",
+        "card_fenrir",
+        "card_madeen",
+        "card_alexander"
+      ],
+      [
+        "card_excalibur_ii",
+        "card_ultima_weapon",
+        "card_masamune",
+        "card_elixir",
+        "card_dark_matter",
+        "card_ribbon",
+        "card_tiger_racket",
+        "card_save_the_queen",
+        "card_genji",
+        "card_mythril_sword"
+      ],
+      [
+        "card_blue_narciss",
+        "card_hilda_garde_3",
+        "card_invincible",
+        "card_cargo_ship",
+        "card_hilda_garde_1",
+        "card_red_rose",
+        "card_theater_ship",
+        "card_viltgance",
+        "card_chocobo",
+        "card_fat_chocobo"
+      ],
+      [
+        "card_mog",
+        "card_frog",
+        "card_oglop",
+        "card_alexandria",
+        "card_lindblum",
+        "card_two_moons",
+        "card_gargant",
+        "card_namingway",
+        "card_boco",
+        "card_airship"
+      ]
+    ]
+  }
+}
+
+
+
+
+
