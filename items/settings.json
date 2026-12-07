@@ -2,7 +2,7 @@
     {
         "name": "Randomize Chests",
         "type": "toggle",
-        "img": "images/chest_closed.png",
+        "img": "images/settings/chests.png",
         "initial_active_state": false,
         "codes": "randomize_chests"
     },
@@ -189,6 +189,11 @@
                 "name": "Necron",
                 "img": "images/settings/necron.png",
                 "codes": "goal_necron"
+            },
+            {
+                "name": "Ozma and Necron",
+                "img": "images/settings/super_boss.png",
+                "codes": "defeat_ozma_and_necron"
             }
         ]
     }
