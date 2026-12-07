@@ -4,8 +4,12 @@ require("scripts.logic.logic_party_members")
 
 -- Checks progressive chocobo count
 function has_chocobo(tier)
-    if tier == nil then tier = 1 end
-    return Tracker:FindObjectForCode("progressive_chocobo").CurrentStage >= tonumber(tier)
+    tier = tonumber(tier) or 1
+    local obj = Tracker:FindObjectForCode("progressive_chocobo")
+    if not obj or not obj.Active then
+        return false
+    end
+    return obj.CurrentStage >= tier
 end
 
 function has_reef_or_ocean()
