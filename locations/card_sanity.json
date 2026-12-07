@@ -32,7 +32,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Goblin"
+                "name": "Goblin",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -51,7 +53,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Fang"
+                "name": "Fang",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -70,7 +74,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Skeleton"
+                "name": "Skeleton",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -89,17 +95,22 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Flan"
+                "name": "Flan",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Zaghnol",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Zaghnol"
+                "name": "Zaghnol",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -118,7 +129,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Lizard Man"
+                "name": "Lizard Man",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -137,7 +150,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Zombie"
+                "name": "Zombie",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -156,7 +171,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Bomb"
+                "name": "Bomb",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -175,7 +192,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Ironite"
+                "name": "Ironite",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -194,7 +213,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Sahagin"
+                "name": "Sahagin",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -213,7 +234,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Yeti"
+                "name": "Yeti",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -232,7 +255,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Mimic"
+                "name": "Mimic",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -251,37 +276,48 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Wyerd"
+                "name": "Wyerd",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Mandragora",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Mandragora"
+                "name": "Mandragora",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Crawler",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Crawler"
+                "name": "Crawler",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Sand Scorpion",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Sand Scorpion"
+                "name": "Sand Scorpion",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -300,17 +336,22 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Nymph"
+                "name": "Nymph",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Sand Golem",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Sand Golem"
+                "name": "Sand Golem",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -329,17 +370,22 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Zuu"
+                "name": "Zuu",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Dragonfly",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Dragonfly"
+                "name": "Dragonfly",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -358,27 +404,35 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Carrion Worm"
+                "name": "Carrion Worm",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Cerberus",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Cerberus"
+                "name": "Cerberus",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Antlion",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Antlion"
+                "name": "Antlion",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -397,107 +451,139 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Cactuar"
+                "name": "Cactuar",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Gimme Cat",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Gimme Cat"
+                "name": "Gimme Cat",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Ragtimer",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Ragtimer"
+                "name": "Ragtimer",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Hedgehog Pie",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Hedgehog Pie"
+                "name": "Hedgehog Pie",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Ralvuimago",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Ralvuimago"
+                "name": "Ralvuimago",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Ochu",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Ochu"
+                "name": "Ochu",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Troll",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Troll"
+                "name": "Troll",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Blazer Beetle",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Blazer Beetle"
+                "name": "Blazer Beetle",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Abomination",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Abomination"
+                "name": "Abomination",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Zemzelett",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Zemzelett"
+                "name": "Zemzelett",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Stroper",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Stroper"
+                "name": "Stroper",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -516,47 +602,61 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Tantarian"
+                "name": "Tantarian",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Grand Dragon",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Grand Dragon"
+                "name": "Grand Dragon",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Feather Circle",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Feather Circle"
+                "name": "Feather Circle",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Hecteyes",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Hecteyes"
+                "name": "Hecteyes",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Ogre",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Ogre"
+                "name": "Ogre",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -575,57 +675,74 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Armstrong"
+                "name": "Armstrong",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Ash",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Ash"
+                "name": "Ash",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Wraith",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Wraith"
+                "name": "Wraith",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Gargoyle",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Gargoyle"
+                "name": "Gargoyle",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Vepal",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Vepal"
+                "name": "Vepal",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Grimlock",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Grimlock"
+                "name": "Grimlock",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -644,77 +761,100 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Tonberry"
+                "name": "Tonberry",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Veteran",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Veteran"
+                "name": "Veteran",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Garuda",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Garuda"
+                "name": "Garuda",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Malboro",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Malboro"
+                "name": "Malboro",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Mover",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Mover"
+                "name": "Mover",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Abadon",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Abadon"
+                "name": "Abadon",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Behemoth",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Behemoth"
+                "name": "Behemoth",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Iron Man",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Iron Man"
+                "name": "Iron Man",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -733,37 +873,48 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Nova Dragon"
+                "name": "Nova Dragon",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Ozma",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Ozma"
+                "name": "Ozma",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Hades",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Hades"
+                "name": "Hades",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Holy",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Holy"
+                "name": "Holy",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -782,7 +933,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Meteor"
+                "name": "Meteor",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -801,7 +954,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Flare"
+                "name": "Flare",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -820,17 +975,22 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Shiva"
+                "name": "Shiva",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Ifrit",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Ifrit"
+                "name": "Ifrit",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -849,117 +1009,152 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Ramuh"
+                "name": "Ramuh",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Atomos",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Atomos"
+                "name": "Atomos",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Odin",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Odin"
+                "name": "Odin",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Leviathan",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Leviathan"
+                "name": "Leviathan",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Bahamut",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Bahamut"
+                "name": "Bahamut",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Ark",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Ark"
+                "name": "Ark",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Fenrir",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Fenrir"
+                "name": "Fenrir",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Madeen",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Madeen"
+                "name": "Madeen",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Alexander",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Alexander"
+                "name": "Alexander",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Excalibur II",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Excalibur II"
+                "name": "Excalibur II",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Ultima Weapon",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Ultima Weapon"
+                "name": "Ultima Weapon",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Masamune",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Masamune"
+                "name": "Masamune",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -978,17 +1173,22 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Elixir"
+                "name": "Elixir",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Dark Matter",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Dark Matter"
+                "name": "Dark Matter",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -1007,7 +1207,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Ribbon"
+                "name": "Ribbon",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -1026,17 +1228,22 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Tiger Racket"
+                "name": "Tiger Racket",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Save the Queen",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Save the Queen"
+                "name": "Save the Queen",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -1055,87 +1262,113 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Genji"
+                "name": "Genji",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Mythril Sword",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Mythril Sword"
+                "name": "Mythril Sword",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Blue Narciss",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Blue Narciss"
+                "name": "Blue Narciss",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Hilda Garde 3",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Hilda Garde 3"
+                "name": "Hilda Garde 3",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Invincible",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Invincible"
+                "name": "Invincible",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Cargo Ship",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Cargo Ship"
+                "name": "Cargo Ship",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Hilda Garde 1",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Hilda Garde 1"
+                "name": "Hilda Garde 1",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Red Rose",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Red Rose"
+                "name": "Red Rose",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Theater Ship",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Theater Ship"
+                "name": "Theater Ship",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -1154,47 +1387,61 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Viltgance"
+                "name": "Viltgance",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Chocobo",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Chocobo"
+                "name": "Chocobo",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Fat Chocobo",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Fat Chocobo"
+                "name": "Fat Chocobo",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Mog",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Mog"
+                "name": "Mog",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Frog",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Frog"
+                "name": "Frog",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -1213,7 +1460,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Oglop"
+                "name": "Oglop",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -1232,7 +1481,9 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Alexandria"
+                "name": "Alexandria",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
@@ -1251,57 +1502,74 @@
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Lindblum"
+                "name": "Lindblum",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Two Moons",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Two Moons"
+                "name": "Two Moons",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Gargant",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Gargant"
+                "name": "Gargant",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Namingway",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Namingway"
+                "name": "Namingway",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Boco",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Boco"
+                "name": "Boco",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           },
           {
             "name": "Airship",
+            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "sections": [
               {
-                "name": "Airship"
+                "name": "Airship",
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png"
               }
             ]
           }

@@ -47,87 +47,8 @@
         ],
         "children": [
           {
-            "name": "Hot and Cold",
-            "children": [
-              {
-                "name": "Key Items",
-                "map_locations": [
-                  {
-                    "map": "2952",
-                    "x": 1076,
-                    "y": 759,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Chocograph Piece)"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #2"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #3"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #4"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #5"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #6"
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "name": "Moogle Male",
             "children": [
-              {
-                "name": "Items",
-                "map_locations": [
-                  {
-                    "map": "2952",
-                    "x": 933,
-                    "y": 1312,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "visibility_rules": [
-                  "randomize_items"
-                ],
-                "sections": [
-                  {
-                    "name": "(Gysahl Greens)"
-                  },
-                  {
-                    "name": "(Robe of Lords)"
-                  },
-                  {
-                    "name": "(Protect Ring)"
-                  },
-                  {
-                    "name": "(Wing Edge)"
-                  },
-                  {
-                    "name": "(Ether)"
-                  },
-                  {
-                    "name": "(Ore)"
-                  },
-                  {
-                    "name": "(Phoenix Pinion)"
-                  }
-                ]
-              },
               {
                 "name": "Card Pickups",
                 "map_locations": [
@@ -142,12 +63,9 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_card_pickups"
+                  "$is_not_enabled|card_sanity, randomize_card_pickups"
                 ],
                 "sections": [
-                  {
-                    "name": "(Viltgance)"
-                  },
                   {
                     "name": "(Ozma)"
                   }
@@ -224,7 +142,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_card_pickups"
+                  "$is_not_enabled|card_sanity, randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -437,7 +355,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_card_pickups"
+                  "$is_not_enabled|card_sanity, randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -720,45 +638,6 @@
         ],
         "children": [
           {
-            "name": "Hot and Cold",
-            "children": [
-              {
-                "name": "Key Items",
-                "map_locations": [
-                  {
-                    "map": "2950",
-                    "x": 546,
-                    "y": 919,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Chocograph Piece)"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #2"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #3"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #4"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #5"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #6"
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "name": "Moogle Male",
             "children": [
               {
@@ -815,7 +694,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_card_pickups"
+                  "$is_not_enabled|card_sanity, randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -1303,123 +1182,6 @@
             "sections": [
               {
                 "name": "(Eye Drops)"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Chocobo's Lagoon",
-        "access_rules": [
-          "$has_chocobo|2"
-        ],
-        "visibility_rules": [
-          "chocobo_side_quest"
-        ],
-        "children": [
-          {
-            "name": "Hot and Cold",
-            "children": [
-              {
-                "name": "Key Items",
-                "map_locations": [
-                  {
-                    "map": "2951",
-                    "x": 899,
-                    "y": 592,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Chocograph Piece)"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #2"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #3"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #4"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #5"
-                  },
-                  {
-                    "name": "(Chocograph Piece) #6"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Moogle Male",
-            "children": [
-              {
-                "name": "Items",
-                "map_locations": [
-                  {
-                    "map": "2951",
-                    "x": 1768,
-                    "y": 637,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "visibility_rules": [
-                  "randomize_items"
-                ],
-                "sections": [
-                  {
-                    "name": "(Gysahl Greens)"
-                  },
-                  {
-                    "name": "(Robe of Lords)"
-                  },
-                  {
-                    "name": "(Protect Ring)"
-                  },
-                  {
-                    "name": "(Wing Edge)"
-                  },
-                  {
-                    "name": "(Ether)"
-                  },
-                  {
-                    "name": "(Ore)"
-                  },
-                  {
-                    "name": "(Phoenix Pinion)"
-                  }
-                ]
-              },
-              {
-                "name": "Card Pickups",
-                "map_locations": [
-                  {
-                    "map": "2951",
-                    "x": 1768,
-                    "y": 637,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "visibility_rules": [
-                  "randomize_card_pickups"
-                ],
-                "sections": [
-                  {
-                    "name": "(Viltgance)"
-                  }
-                ]
               }
             ]
           }
