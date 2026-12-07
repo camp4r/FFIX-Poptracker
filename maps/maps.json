@@ -6,12 +6,6 @@
     "img": "images/maps/world/overworld.jpg"
   },
   {
-    "name": "tetra_master",
-    "location_size": 6,
-    "location_border_thickness": 1,
-    "img": "images/tetra_master.png"
-  },
-  {
     "name": "54",
     "location_size": 6,
     "location_border_thickness": 1,

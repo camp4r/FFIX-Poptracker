@@ -265,6 +265,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stiltzkin_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Soft)"
@@ -996,6 +999,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stiltzkin_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Magic Tag)"
@@ -1944,6 +1950,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stiltzkin_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Phoenix Pinion)"
@@ -4627,6 +4636,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stiltzkin_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Hi-Potion)"

@@ -252,7 +252,7 @@ function auto_tab(value)
 
             -- Use the mapped ID if it exists, otherwise use the original value
             value = ID_DICT[value] or value
-            print("Resolved ID value:" .. value)
+            -- print("Resolved ID value:" .. value)
             if tab_path[2] == "Alexandria" then
                 if value < 150 then Tracker:UiHint("ActivateTab", "Districts")
                 else Tracker:UiHint("ActivateTab", "Castle") end

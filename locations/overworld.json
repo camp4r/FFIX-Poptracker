@@ -36,71 +36,15 @@
         "chest_unopened_img": "images/chest_closed.png",
         "chest_opened_img": "images/chest_open.png",
         "access_rules": [
-          "$has_sky_chocobo"
+          "$has_chocobo|5"
         ],
         "visibility_rules": [
           "chocobo_side_quest"
         ],
         "sections": [
           {
-            "name": "Hot and Cold - (Chocograph Piece)",
-            "ref": "Other/Chocobo's Air Garden/Hot and Cold/Key Items/(Chocograph Piece)"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #2",
-            "ref": "Other/Chocobo's Air Garden/Hot and Cold/Key Items/(Chocograph Piece) #2"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #3",
-            "ref": "Other/Chocobo's Air Garden/Hot and Cold/Key Items/(Chocograph Piece) #3"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #4",
-            "ref": "Other/Chocobo's Air Garden/Hot and Cold/Key Items/(Chocograph Piece) #4"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #5",
-            "ref": "Other/Chocobo's Air Garden/Hot and Cold/Key Items/(Chocograph Piece) #5"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #6",
-            "ref": "Other/Chocobo's Air Garden/Hot and Cold/Key Items/(Chocograph Piece) #6"
-          },
-          {
-            "name": "Moogle Male - (Gysahl Greens)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Items/(Gysahl Greens)"
-          },
-          {
-            "name": "Moogle Male - (Robe of Lords)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Items/(Robe of Lords)"
-          },
-          {
-            "name": "Moogle Male - (Protect Ring)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Items/(Protect Ring)"
-          },
-          {
-            "name": "Moogle Male - (Wing Edge)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Items/(Wing Edge)"
-          },
-          {
-            "name": "Moogle Male - (Item_599)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Card Pickups/(Item_599)"
-          },
-          {
-            "name": "Moogle Male - (Ether)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Items/(Ether)"
-          },
-          {
-            "name": "Moogle Male - (Ore)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Items/(Ore)"
-          },
-          {
-            "name": "Moogle Male - (Phoenix Pinion)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Items/(Phoenix Pinion)"
-          },
-          {
-            "name": "Moogle Male - (Item_566)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Card Pickups/(Item_566)"
+            "name": "Moogle Male - (Ozma)",
+            "ref": "Other/Chocobo's Air Garden/Moogle Male/Card Pickups/(Ozma)"
           },
           {
             "name": "Moogle Male - (Strategy Guide)",
@@ -126,7 +70,7 @@
         "chest_unopened_img": "images/chest_closed.png",
         "chest_opened_img": "images/chest_open.png",
         "access_rules": [
-          "$has_sky_chocobo"
+          "$has_chocobo|5"
         ],
         "visibility_rules": [
           "chocobo_side_quest"
@@ -255,8 +199,8 @@
             "ref": "Cities/Alexandria/Main Street 1/Hidden Chests 2/(Potion) [A1]"
           },
           {
-            "name": "Main Street 2 - (Item_512) [A1]",
-            "ref": "Cities/Alexandria/Main Street 2/Card Pickups/(Item_512) [A1]"
+            "name": "Main Street 2 - (Goblin) [A1]",
+            "ref": "Cities/Alexandria/Main Street 2/Card Pickups/(Goblin) [A1]"
           },
           {
             "name": "Main Street 2 - (33 Gil) [A1]",
@@ -267,20 +211,20 @@
             "ref": "Cities/Alexandria/Square/Jump Rope/Gil Rewards/(10 Gil) [A1]"
           },
           {
-            "name": "Square - (Item_535) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Item_535) [A1]"
+            "name": "Square - (Cactuar) [A1]",
+            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Cactuar) [A1]"
           },
           {
-            "name": "Square - (Item_590) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Item_590) [A1]"
+            "name": "Square - (Genji) [A1]",
+            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Genji) [A1]"
           },
           {
-            "name": "Square - (Item_605) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Item_605) [A1]"
+            "name": "Square - (Alexandria) [A1]",
+            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Alexandria) [A1]"
           },
           {
-            "name": "Square - (Item_588) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Item_588) [A1]"
+            "name": "Square - (Tiger Racket) [A1]",
+            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Tiger Racket) [A1]"
           },
           {
             "name": "Square - (King of Jump Rope) [A1]",
@@ -303,24 +247,24 @@
             "ref": "Cities/Alexandria/Ticket Booth/Card Pickups/(Skeleton Card) [A1]"
           },
           {
-            "name": "By the Stee - (Item_519) [A1]",
-            "ref": "Cities/Alexandria/By the Stee/Card Pickups/(Item_519) [A1]"
+            "name": "By the Stee - (Bomb) [A1]",
+            "ref": "Cities/Alexandria/By the Stee/Card Pickups/(Bomb) [A1]"
           },
           {
             "name": "Main Street 3 - (Potion) [A1]",
             "ref": "Cities/Alexandria/Main Street 3/Hidden Chests/(Potion) [A1]"
           },
           {
-            "name": "Main Street 3 - (Item_517) [A1]",
-            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 1/(Item_517) [A1]"
+            "name": "Main Street 3 - (Lizard Man) [A1]",
+            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 1/(Lizard Man) [A1]"
           },
           {
-            "name": "Main Street 3 - (Item_521) [A1]",
-            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 2/(Item_521) [A1]"
+            "name": "Main Street 3 - (Sahagin) [A1]",
+            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 2/(Sahagin) [A1]"
           },
           {
-            "name": "Main Street 3 - (Item_518) [A1]",
-            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 3/(Item_518) [A1]"
+            "name": "Main Street 3 - (Zombie) [A1]",
+            "ref": "Cities/Alexandria/Main Street 3/Card Pickups 3/(Zombie) [A1]"
           },
           {
             "name": "Item Shop - (38 Gil) [A1]",
@@ -335,8 +279,8 @@
             "ref": "Cities/Alexandria/Synthesist/Hidden Chests/(Ether) [A1]"
           },
           {
-            "name": "Pub - (Item_515) [A1]",
-            "ref": "Cities/Alexandria/Pub/Card Pickups/(Item_515) [A1]"
+            "name": "Pub - (Flan) [A1]",
+            "ref": "Cities/Alexandria/Pub/Card Pickups/(Flan) [A1]"
           },
           {
             "name": "Pub - (27 Gil) [A1]",
@@ -355,8 +299,8 @@
             "ref": "Cities/Alexandria/Residence 1/Gil Rewards/(3 Gil) [A1]"
           },
           {
-            "name": "Residence 2 - (Item_513) [A1]",
-            "ref": "Cities/Alexandria/Residence 2/Card Pickups/(Item_513) [A1]"
+            "name": "Residence 2 - (Fang) [A1]",
+            "ref": "Cities/Alexandria/Residence 2/Card Pickups/(Fang) [A1]"
           },
           {
             "name": "Residence 2 - (9 Gil) [A1]",
@@ -531,32 +475,32 @@
             "ref": "Cities/Alexandria/Hallway 2/Key Items 4/(Desert Star) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_524) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_524) [A3]"
+            "name": "Main Street 1 - (Wyerd) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Wyerd) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_532) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_532) [A3]"
+            "name": "Main Street 1 - (Carrion Worm) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Carrion Worm) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_546) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_546) [A3]"
+            "name": "Main Street 1 - (Tantarian) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Tantarian) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_551) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_551) [A3]"
+            "name": "Main Street 1 - (Armstrong) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Armstrong) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_587) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_587) [A3]"
+            "name": "Main Street 1 - (Ribbon) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Ribbon) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_565) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_565) [A3]"
+            "name": "Main Street 1 - (Nova Dragon) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Nova Dragon) [A3]"
           },
           {
-            "name": "Main Street 1 - (Item_590) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Item_590) [A3]"
+            "name": "Main Street 1 - (Genji) [A3]",
+            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Genji) [A3]"
           },
           {
             "name": "Main Street 1 - (Athlete Queen) [A3]",
@@ -759,8 +703,8 @@
             "ref": "Cities/Alexandria/Main Street 4/Hidden Chests/(Ether) [A4]"
           },
           {
-            "name": "Square - (Item_605) [A4]",
-            "ref": "Cities/Alexandria/Square/Card Pickups/(Item_605) [A4]"
+            "name": "Square - (Alexandria) [A4]",
+            "ref": "Cities/Alexandria/Square/Card Pickups/(Alexandria) [A4]"
           },
           {
             "name": "Square - (365 Gil) [A4]",
@@ -1324,12 +1268,12 @@
             "ref": "Cities/Cleyra/Cathedral 3/Items 5/(Elixir)"
           },
           {
-            "name": "Cathedral 3 - (Item_528)",
-            "ref": "Cities/Cleyra/Cathedral 3/Card Pickups 1/(Item_528)"
+            "name": "Cathedral 3 - (Nymph)",
+            "ref": "Cities/Cleyra/Cathedral 3/Card Pickups 1/(Nymph)"
           },
           {
-            "name": "Cathedral 3 - (Item_530)",
-            "ref": "Cities/Cleyra/Cathedral 3/Card Pickups 2/(Item_530)"
+            "name": "Cathedral 3 - (Zuu)",
+            "ref": "Cities/Cleyra/Cathedral 3/Card Pickups 2/(Zuu)"
           },
           {
             "name": "Cathedral 4 - (Emerald)",
@@ -1451,8 +1395,8 @@
             "ref": "Cities/Conde Petie/Corridor 1/Gil Rewards/(2700 Gil)"
           },
           {
-            "name": "Corridor 2 - (Item_604)",
-            "ref": "Cities/Conde Petie/Corridor 2/Card Pickups/(Item_604)"
+            "name": "Corridor 2 - (Oglop)",
+            "ref": "Cities/Conde Petie/Corridor 2/Card Pickups/(Oglop)"
           },
           {
             "name": "Shrine - (Diamond)",
@@ -1609,8 +1553,8 @@
             "ref": "Cities/Daguerreo/Right Hall/Key Items/(Kupo Nut)"
           },
           {
-            "name": "2nd Floor - (Item_570)",
-            "ref": "Cities/Daguerreo/2nd Floor/Card Pickups/(Item_570)"
+            "name": "2nd Floor - (Meteor)",
+            "ref": "Cities/Daguerreo/2nd Floor/Card Pickups/(Meteor)"
           },
           {
             "name": "2nd Floor - (Excalibur)",
@@ -2914,8 +2858,8 @@
             "ref": "Cities/Lindblum/Residence 2/Chests/(Steepled Hat) [L1]"
           },
           {
-            "name": "Residence 2 - (Item_523) [L1]",
-            "ref": "Cities/Lindblum/Residence 2/Card Pickups/(Item_523) [L1]"
+            "name": "Residence 2 - (Mimic) [L1]",
+            "ref": "Cities/Lindblum/Residence 2/Card Pickups/(Mimic) [L1]"
           },
           {
             "name": "Dragon's Gate - (Tent) [L1]",
@@ -3749,6 +3693,47 @@
         ]
       },
       {
+        "name": "Starting Inventory",
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
+        "children": [
+          {
+            "name": "Items",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 632,
+                "y": 436,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "randomize_items"
+            ],
+            "sections": [
+              {
+                "name": "Potion"
+              },
+              {
+                "name": "Hi-Potion"
+              },
+              {
+                "name": "Phoenix Down"
+              },
+              {
+                "name": "Tent"
+              },
+              {
+                "name": "Moonstone"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "name": "Observatory Mountain",
         "map_locations": [
           {
@@ -3772,6 +3757,10 @@
           {
             "name": "Base - (Hi-Potion)",
             "ref": "Other/Observatory Mountain/Base/Chests/(Hi-Potion)"
+          },
+          {
+            "name": "Shack - (Mini-Prima Vista)",
+            "ref": "Other/Observatory Mountain/Shack/Key Items/(Mini-Prima Vista)"
           }
         ]
       },
@@ -3797,8 +3786,8 @@
             "ref": "Other/S. Gate/Bohden Gate/Key Items/(Gate Pass)"
           },
           {
-            "name": "Bohden Gate - (Item_585)",
-            "ref": "Other/S. Gate/Bohden Gate/Card Pickups/(Item_585)"
+            "name": "Bohden Gate - (Elixir)",
+            "ref": "Other/S. Gate/Bohden Gate/Card Pickups/(Elixir)"
           },
           {
             "name": "Bohden Gate - (Multina Racket)",
@@ -3923,30 +3912,6 @@
         ],
         "sections": [
           {
-            "name": "Hot and Cold - (Chocograph Piece)",
-            "ref": "Other/Chocobo's Forest/Hot and Cold/Key Items/(Chocograph Piece)"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #2",
-            "ref": "Other/Chocobo's Forest/Hot and Cold/Key Items/(Chocograph Piece) #2"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #3",
-            "ref": "Other/Chocobo's Forest/Hot and Cold/Key Items/(Chocograph Piece) #3"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #4",
-            "ref": "Other/Chocobo's Forest/Hot and Cold/Key Items/(Chocograph Piece) #4"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #5",
-            "ref": "Other/Chocobo's Forest/Hot and Cold/Key Items/(Chocograph Piece) #5"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #6",
-            "ref": "Other/Chocobo's Forest/Hot and Cold/Key Items/(Chocograph Piece) #6"
-          },
-          {
             "name": "Moogle Male - (Gysahl Greens)",
             "ref": "Other/Chocobo's Forest/Moogle Male/Items/(Gysahl Greens)"
           },
@@ -3963,8 +3928,8 @@
             "ref": "Other/Chocobo's Forest/Moogle Male/Items/(Wing Edge)"
           },
           {
-            "name": "Moogle Male - (Item_599)",
-            "ref": "Other/Chocobo's Forest/Moogle Male/Card Pickups/(Item_599)"
+            "name": "Moogle Male - (Viltgance)",
+            "ref": "Other/Chocobo's Forest/Moogle Male/Card Pickups/(Viltgance)"
           },
           {
             "name": "Moogle Male - (Ether)",
@@ -4277,84 +4242,6 @@
           {
             "name": "Chests 2 - (Eye Drops)",
             "ref": "Other/Melda Arch/Chests 2/(Eye Drops)"
-          }
-        ]
-      },
-      {
-        "name": "Chocobo's Lagoon",
-        "map_locations": [
-          {
-            "map": "overworld",
-            "x": 494,
-            "y": 943,
-            "size": 16,
-            "shape": "rect"
-          }
-        ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
-        "access_rules": [
-          "$has_reef_chocobo"
-        ],
-        "visibility_rules": [
-          "chocobo_side_quest"
-        ],
-        "sections": [
-          {
-            "name": "Hot and Cold - (Chocograph Piece)",
-            "ref": "Other/Chocobo's Lagoon/Hot and Cold/Key Items/(Chocograph Piece)"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #2",
-            "ref": "Other/Chocobo's Lagoon/Hot and Cold/Key Items/(Chocograph Piece) #2"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #3",
-            "ref": "Other/Chocobo's Lagoon/Hot and Cold/Key Items/(Chocograph Piece) #3"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #4",
-            "ref": "Other/Chocobo's Lagoon/Hot and Cold/Key Items/(Chocograph Piece) #4"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #5",
-            "ref": "Other/Chocobo's Lagoon/Hot and Cold/Key Items/(Chocograph Piece) #5"
-          },
-          {
-            "name": "Hot and Cold - (Chocograph Piece) #6",
-            "ref": "Other/Chocobo's Lagoon/Hot and Cold/Key Items/(Chocograph Piece) #6"
-          },
-          {
-            "name": "Moogle Male - (Gysahl Greens)",
-            "ref": "Other/Chocobo's Lagoon/Moogle Male/Items/(Gysahl Greens)"
-          },
-          {
-            "name": "Moogle Male - (Robe of Lords)",
-            "ref": "Other/Chocobo's Lagoon/Moogle Male/Items/(Robe of Lords)"
-          },
-          {
-            "name": "Moogle Male - (Protect Ring)",
-            "ref": "Other/Chocobo's Lagoon/Moogle Male/Items/(Protect Ring)"
-          },
-          {
-            "name": "Moogle Male - (Wing Edge)",
-            "ref": "Other/Chocobo's Lagoon/Moogle Male/Items/(Wing Edge)"
-          },
-          {
-            "name": "Moogle Male - (Item_599)",
-            "ref": "Other/Chocobo's Lagoon/Moogle Male/Card Pickups/(Item_599)"
-          },
-          {
-            "name": "Moogle Male - (Ether)",
-            "ref": "Other/Chocobo's Lagoon/Moogle Male/Items/(Ether)"
-          },
-          {
-            "name": "Moogle Male - (Ore)",
-            "ref": "Other/Chocobo's Lagoon/Moogle Male/Items/(Ore)"
-          },
-          {
-            "name": "Moogle Male - (Phoenix Pinion)",
-            "ref": "Other/Chocobo's Lagoon/Moogle Male/Items/(Phoenix Pinion)"
           }
         ]
       },
@@ -4932,56 +4819,8 @@
             "ref": "Cities/Treno/Gate/Key Items/(Gemini) [T1]"
           },
           {
-            "name": "Knight's House - (Item_557) [T1]",
-            "ref": "Cities/Treno/Knight's House/Card Pickups/(Item_557) [T1]"
-          },
-          {
-            "name": "Queen's House 2 - (Aries) [T1]",
-            "ref": "Cities/Treno/Queen's House 2/Key Items/(Aries) [T1]"
-          },
-          {
-            "name": "Queen's House 2 - (Taurus) [T1]",
-            "ref": "Cities/Treno/Queen's House 2/Key Items/(Taurus) [T1]"
-          },
-          {
-            "name": "Queen's House 2 - (Gemini) [T1]",
-            "ref": "Cities/Treno/Queen's House 2/Key Items/(Gemini) [T1]"
-          },
-          {
-            "name": "Queen's House 2 - (Cancer) [T1]",
-            "ref": "Cities/Treno/Queen's House 2/Key Items/(Cancer) [T1]"
-          },
-          {
-            "name": "Queen's House 2 - (Leo) [T1]",
-            "ref": "Cities/Treno/Queen's House 2/Key Items/(Leo) [T1]"
-          },
-          {
-            "name": "Queen's House 2 - (Libra) [T1]",
-            "ref": "Cities/Treno/Queen's House 2/Key Items/(Libra) [T1]"
-          },
-          {
-            "name": "Queen's House 2 - (Scorpio) [T1]",
-            "ref": "Cities/Treno/Queen's House 2/Key Items/(Scorpio) [T1]"
-          },
-          {
-            "name": "Queen's House 2 - (Sagittarius) [T1]",
-            "ref": "Cities/Treno/Queen's House 2/Key Items/(Sagittarius) [T1]"
-          },
-          {
-            "name": "Queen's House 2 - (Capricorn) [T1]",
-            "ref": "Cities/Treno/Queen's House 2/Key Items/(Capricorn) [T1]"
-          },
-          {
-            "name": "Queen's House 2 - (Aquarius) [T1]",
-            "ref": "Cities/Treno/Queen's House 2/Key Items/(Aquarius) [T1]"
-          },
-          {
-            "name": "Queen's House 2 - (Pisces) [T1]",
-            "ref": "Cities/Treno/Queen's House 2/Key Items/(Pisces) [T1]"
-          },
-          {
-            "name": "Queen's House 2 - (Virgo) [T1]",
-            "ref": "Cities/Treno/Queen's House 2/Key Items/(Virgo) [T1]"
+            "name": "Knight's House - (Tonberry) [T1]",
+            "ref": "Cities/Treno/Knight's House/Card Pickups/(Tonberry) [T1]"
           },
           {
             "name": "Queen's House 2 - (Phoenix Pinion) [T1]",
@@ -5016,8 +4855,8 @@
             "ref": "Cities/Treno/Slums/Key Items/(Taurus) [T1]"
           },
           {
-            "name": "Slums - (Item_522) [T1]",
-            "ref": "Cities/Treno/Slums/Card Pickups/(Item_522) [T1]"
+            "name": "Slums - (Yeti) [T1]",
+            "ref": "Cities/Treno/Slums/Card Pickups/(Yeti) [T1]"
           },
           {
             "name": "Slums - (1 Gil) [T1]",
@@ -5388,6 +5227,1126 @@
           {
             "name": "Boss - Earth Guardian",
             "ref": "Dungeons/Earth Shrine/Boss/Earth Guardian"
+          }
+        ]
+      },
+      {
+        "name": "Card Collected",
+        "map_locations": [],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
+        "sections": [
+          {
+            "name": "Goblin - Goblin",
+            "ref": "Card Sanity/Card Collected/Goblin/Goblin"
+          },
+          {
+            "name": "Fang - Fang",
+            "ref": "Card Sanity/Card Collected/Fang/Fang"
+          },
+          {
+            "name": "Skeleton - Skeleton",
+            "ref": "Card Sanity/Card Collected/Skeleton/Skeleton"
+          },
+          {
+            "name": "Flan - Flan",
+            "ref": "Card Sanity/Card Collected/Flan/Flan"
+          },
+          {
+            "name": "Zaghnol - Zaghnol",
+            "ref": "Card Sanity/Card Collected/Zaghnol/Zaghnol"
+          },
+          {
+            "name": "Lizard Man - Lizard Man",
+            "ref": "Card Sanity/Card Collected/Lizard Man/Lizard Man"
+          },
+          {
+            "name": "Zombie - Zombie",
+            "ref": "Card Sanity/Card Collected/Zombie/Zombie"
+          },
+          {
+            "name": "Bomb - Bomb",
+            "ref": "Card Sanity/Card Collected/Bomb/Bomb"
+          },
+          {
+            "name": "Ironite - Ironite",
+            "ref": "Card Sanity/Card Collected/Ironite/Ironite"
+          },
+          {
+            "name": "Sahagin - Sahagin",
+            "ref": "Card Sanity/Card Collected/Sahagin/Sahagin"
+          },
+          {
+            "name": "Yeti - Yeti",
+            "ref": "Card Sanity/Card Collected/Yeti/Yeti"
+          },
+          {
+            "name": "Mimic - Mimic",
+            "ref": "Card Sanity/Card Collected/Mimic/Mimic"
+          },
+          {
+            "name": "Wyerd - Wyerd",
+            "ref": "Card Sanity/Card Collected/Wyerd/Wyerd"
+          },
+          {
+            "name": "Mandragora - Mandragora",
+            "ref": "Card Sanity/Card Collected/Mandragora/Mandragora"
+          },
+          {
+            "name": "Crawler - Crawler",
+            "ref": "Card Sanity/Card Collected/Crawler/Crawler"
+          },
+          {
+            "name": "Sand Scorpion - Sand Scorpion",
+            "ref": "Card Sanity/Card Collected/Sand Scorpion/Sand Scorpion"
+          },
+          {
+            "name": "Nymph - Nymph",
+            "ref": "Card Sanity/Card Collected/Nymph/Nymph"
+          },
+          {
+            "name": "Sand Golem - Sand Golem",
+            "ref": "Card Sanity/Card Collected/Sand Golem/Sand Golem"
+          },
+          {
+            "name": "Zuu - Zuu",
+            "ref": "Card Sanity/Card Collected/Zuu/Zuu"
+          },
+          {
+            "name": "Dragonfly - Dragonfly",
+            "ref": "Card Sanity/Card Collected/Dragonfly/Dragonfly"
+          },
+          {
+            "name": "Carrion Worm - Carrion Worm",
+            "ref": "Card Sanity/Card Collected/Carrion Worm/Carrion Worm"
+          },
+          {
+            "name": "Cerberus - Cerberus",
+            "ref": "Card Sanity/Card Collected/Cerberus/Cerberus"
+          },
+          {
+            "name": "Antlion - Antlion",
+            "ref": "Card Sanity/Card Collected/Antlion/Antlion"
+          },
+          {
+            "name": "Cactuar - Cactuar",
+            "ref": "Card Sanity/Card Collected/Cactuar/Cactuar"
+          },
+          {
+            "name": "Gimme Cat - Gimme Cat",
+            "ref": "Card Sanity/Card Collected/Gimme Cat/Gimme Cat"
+          },
+          {
+            "name": "Ragtimer - Ragtimer",
+            "ref": "Card Sanity/Card Collected/Ragtimer/Ragtimer"
+          },
+          {
+            "name": "Hedgehog Pie - Hedgehog Pie",
+            "ref": "Card Sanity/Card Collected/Hedgehog Pie/Hedgehog Pie"
+          },
+          {
+            "name": "Ralvuimago - Ralvuimago",
+            "ref": "Card Sanity/Card Collected/Ralvuimago/Ralvuimago"
+          },
+          {
+            "name": "Ochu - Ochu",
+            "ref": "Card Sanity/Card Collected/Ochu/Ochu"
+          },
+          {
+            "name": "Troll - Troll",
+            "ref": "Card Sanity/Card Collected/Troll/Troll"
+          },
+          {
+            "name": "Blazer Beetle - Blazer Beetle",
+            "ref": "Card Sanity/Card Collected/Blazer Beetle/Blazer Beetle"
+          },
+          {
+            "name": "Abomination - Abomination",
+            "ref": "Card Sanity/Card Collected/Abomination/Abomination"
+          },
+          {
+            "name": "Zemzelett - Zemzelett",
+            "ref": "Card Sanity/Card Collected/Zemzelett/Zemzelett"
+          },
+          {
+            "name": "Stroper - Stroper",
+            "ref": "Card Sanity/Card Collected/Stroper/Stroper"
+          },
+          {
+            "name": "Tantarian - Tantarian",
+            "ref": "Card Sanity/Card Collected/Tantarian/Tantarian"
+          },
+          {
+            "name": "Grand Dragon - Grand Dragon",
+            "ref": "Card Sanity/Card Collected/Grand Dragon/Grand Dragon"
+          },
+          {
+            "name": "Feather Circle - Feather Circle",
+            "ref": "Card Sanity/Card Collected/Feather Circle/Feather Circle"
+          },
+          {
+            "name": "Hecteyes - Hecteyes",
+            "ref": "Card Sanity/Card Collected/Hecteyes/Hecteyes"
+          },
+          {
+            "name": "Ogre - Ogre",
+            "ref": "Card Sanity/Card Collected/Ogre/Ogre"
+          },
+          {
+            "name": "Armstrong - Armstrong",
+            "ref": "Card Sanity/Card Collected/Armstrong/Armstrong"
+          },
+          {
+            "name": "Ash - Ash",
+            "ref": "Card Sanity/Card Collected/Ash/Ash"
+          },
+          {
+            "name": "Wraith - Wraith",
+            "ref": "Card Sanity/Card Collected/Wraith/Wraith"
+          },
+          {
+            "name": "Gargoyle - Gargoyle",
+            "ref": "Card Sanity/Card Collected/Gargoyle/Gargoyle"
+          },
+          {
+            "name": "Vepal - Vepal",
+            "ref": "Card Sanity/Card Collected/Vepal/Vepal"
+          },
+          {
+            "name": "Grimlock - Grimlock",
+            "ref": "Card Sanity/Card Collected/Grimlock/Grimlock"
+          },
+          {
+            "name": "Tonberry - Tonberry",
+            "ref": "Card Sanity/Card Collected/Tonberry/Tonberry"
+          },
+          {
+            "name": "Veteran - Veteran",
+            "ref": "Card Sanity/Card Collected/Veteran/Veteran"
+          },
+          {
+            "name": "Garuda - Garuda",
+            "ref": "Card Sanity/Card Collected/Garuda/Garuda"
+          },
+          {
+            "name": "Malboro - Malboro",
+            "ref": "Card Sanity/Card Collected/Malboro/Malboro"
+          },
+          {
+            "name": "Mover - Mover",
+            "ref": "Card Sanity/Card Collected/Mover/Mover"
+          },
+          {
+            "name": "Abadon - Abadon",
+            "ref": "Card Sanity/Card Collected/Abadon/Abadon"
+          },
+          {
+            "name": "Behemoth - Behemoth",
+            "ref": "Card Sanity/Card Collected/Behemoth/Behemoth"
+          },
+          {
+            "name": "Iron Man - Iron Man",
+            "ref": "Card Sanity/Card Collected/Iron Man/Iron Man"
+          },
+          {
+            "name": "Nova Dragon - Nova Dragon",
+            "ref": "Card Sanity/Card Collected/Nova Dragon/Nova Dragon"
+          },
+          {
+            "name": "Ozma - Ozma",
+            "ref": "Card Sanity/Card Collected/Ozma/Ozma"
+          },
+          {
+            "name": "Hades - Hades",
+            "ref": "Card Sanity/Card Collected/Hades/Hades"
+          },
+          {
+            "name": "Holy - Holy",
+            "ref": "Card Sanity/Card Collected/Holy/Holy"
+          },
+          {
+            "name": "Meteor - Meteor",
+            "ref": "Card Sanity/Card Collected/Meteor/Meteor"
+          },
+          {
+            "name": "Flare - Flare",
+            "ref": "Card Sanity/Card Collected/Flare/Flare"
+          },
+          {
+            "name": "Shiva - Shiva",
+            "ref": "Card Sanity/Card Collected/Shiva/Shiva"
+          },
+          {
+            "name": "Ifrit - Ifrit",
+            "ref": "Card Sanity/Card Collected/Ifrit/Ifrit"
+          },
+          {
+            "name": "Ramuh - Ramuh",
+            "ref": "Card Sanity/Card Collected/Ramuh/Ramuh"
+          },
+          {
+            "name": "Atomos - Atomos",
+            "ref": "Card Sanity/Card Collected/Atomos/Atomos"
+          },
+          {
+            "name": "Odin - Odin",
+            "ref": "Card Sanity/Card Collected/Odin/Odin"
+          },
+          {
+            "name": "Leviathan - Leviathan",
+            "ref": "Card Sanity/Card Collected/Leviathan/Leviathan"
+          },
+          {
+            "name": "Bahamut - Bahamut",
+            "ref": "Card Sanity/Card Collected/Bahamut/Bahamut"
+          },
+          {
+            "name": "Ark - Ark",
+            "ref": "Card Sanity/Card Collected/Ark/Ark"
+          },
+          {
+            "name": "Fenrir - Fenrir",
+            "ref": "Card Sanity/Card Collected/Fenrir/Fenrir"
+          },
+          {
+            "name": "Madeen - Madeen",
+            "ref": "Card Sanity/Card Collected/Madeen/Madeen"
+          },
+          {
+            "name": "Alexander - Alexander",
+            "ref": "Card Sanity/Card Collected/Alexander/Alexander"
+          },
+          {
+            "name": "Excalibur II - Excalibur II",
+            "ref": "Card Sanity/Card Collected/Excalibur II/Excalibur II"
+          },
+          {
+            "name": "Ultima Weapon - Ultima Weapon",
+            "ref": "Card Sanity/Card Collected/Ultima Weapon/Ultima Weapon"
+          },
+          {
+            "name": "Masamune - Masamune",
+            "ref": "Card Sanity/Card Collected/Masamune/Masamune"
+          },
+          {
+            "name": "Elixir - Elixir",
+            "ref": "Card Sanity/Card Collected/Elixir/Elixir"
+          },
+          {
+            "name": "Dark Matter - Dark Matter",
+            "ref": "Card Sanity/Card Collected/Dark Matter/Dark Matter"
+          },
+          {
+            "name": "Ribbon - Ribbon",
+            "ref": "Card Sanity/Card Collected/Ribbon/Ribbon"
+          },
+          {
+            "name": "Tiger Racket - Tiger Racket",
+            "ref": "Card Sanity/Card Collected/Tiger Racket/Tiger Racket"
+          },
+          {
+            "name": "Save the Queen - Save the Queen",
+            "ref": "Card Sanity/Card Collected/Save the Queen/Save the Queen"
+          },
+          {
+            "name": "Genji - Genji",
+            "ref": "Card Sanity/Card Collected/Genji/Genji"
+          },
+          {
+            "name": "Mythril Sword - Mythril Sword",
+            "ref": "Card Sanity/Card Collected/Mythril Sword/Mythril Sword"
+          },
+          {
+            "name": "Blue Narciss - Blue Narciss",
+            "ref": "Card Sanity/Card Collected/Blue Narciss/Blue Narciss"
+          },
+          {
+            "name": "Hilda Garde 3 - Hilda Garde 3",
+            "ref": "Card Sanity/Card Collected/Hilda Garde 3/Hilda Garde 3"
+          },
+          {
+            "name": "Invincible - Invincible",
+            "ref": "Card Sanity/Card Collected/Invincible/Invincible"
+          },
+          {
+            "name": "Cargo Ship - Cargo Ship",
+            "ref": "Card Sanity/Card Collected/Cargo Ship/Cargo Ship"
+          },
+          {
+            "name": "Hilda Garde 1 - Hilda Garde 1",
+            "ref": "Card Sanity/Card Collected/Hilda Garde 1/Hilda Garde 1"
+          },
+          {
+            "name": "Red Rose - Red Rose",
+            "ref": "Card Sanity/Card Collected/Red Rose/Red Rose"
+          },
+          {
+            "name": "Theater Ship - Theater Ship",
+            "ref": "Card Sanity/Card Collected/Theater Ship/Theater Ship"
+          },
+          {
+            "name": "Viltgance - Viltgance",
+            "ref": "Card Sanity/Card Collected/Viltgance/Viltgance"
+          },
+          {
+            "name": "Chocobo - Chocobo",
+            "ref": "Card Sanity/Card Collected/Chocobo/Chocobo"
+          },
+          {
+            "name": "Fat Chocobo - Fat Chocobo",
+            "ref": "Card Sanity/Card Collected/Fat Chocobo/Fat Chocobo"
+          },
+          {
+            "name": "Mog - Mog",
+            "ref": "Card Sanity/Card Collected/Mog/Mog"
+          },
+          {
+            "name": "Frog - Frog",
+            "ref": "Card Sanity/Card Collected/Frog/Frog"
+          },
+          {
+            "name": "Oglop - Oglop",
+            "ref": "Card Sanity/Card Collected/Oglop/Oglop"
+          },
+          {
+            "name": "Alexandria - Alexandria",
+            "ref": "Card Sanity/Card Collected/Alexandria/Alexandria"
+          },
+          {
+            "name": "Lindblum - Lindblum",
+            "ref": "Card Sanity/Card Collected/Lindblum/Lindblum"
+          },
+          {
+            "name": "Two Moons - Two Moons",
+            "ref": "Card Sanity/Card Collected/Two Moons/Two Moons"
+          },
+          {
+            "name": "Gargant - Gargant",
+            "ref": "Card Sanity/Card Collected/Gargant/Gargant"
+          },
+          {
+            "name": "Namingway - Namingway",
+            "ref": "Card Sanity/Card Collected/Namingway/Namingway"
+          },
+          {
+            "name": "Boco - Boco",
+            "ref": "Card Sanity/Card Collected/Boco/Boco"
+          },
+          {
+            "name": "Airship - Airship",
+            "ref": "Card Sanity/Card Collected/Airship/Airship"
+          }
+        ]
+      },
+      {
+        "name": "Chocobo",
+        "visibility_rules": [
+          "chocobo_side_quest"
+        ],
+        "children": [
+          {
+            "name": "Chocograph #1",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 859,
+                "y": 835,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|1, $has_chocobo"
+            ],
+            "sections": [
+              {
+                "name": "Streamside [field]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #2",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 691,
+                "y": 892,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|2, $has_chocobo"
+            ],
+            "sections": [
+              {
+                "name": "Between Mountains [field]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #3",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 1070,
+                "y": 686,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|3, $has_chocobo"
+            ],
+            "sections": [
+              {
+                "name": "Uncultivated Land [field]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #4",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 708,
+                "y": 603,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|4, $has_chocobo"
+            ],
+            "sections": [
+              {
+                "name": "Healing Shore [field]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #5",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 880,
+                "y": 295,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|5, $has_chocobo"
+            ],
+            "sections": [
+              {
+                "name": "Abandoned Beach [field]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #6",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 401,
+                "y": 199,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|6, $has_chocobo"
+            ],
+            "sections": [
+              {
+                "name": "Cold Field [field]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #7",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 389,
+                "y": 358,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|7, $has_chocobo|2"
+            ],
+            "sections": [
+              {
+                "name": "Forgotten Lagoon [reef]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #8",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 233,
+                "y": 492,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|8, $has_chocobo|2"
+            ],
+            "sections": [
+              {
+                "name": "Faraway Lagoon [reef]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #9",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 696,
+                "y": 369,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|9, $has_chocobo|2"
+            ],
+            "sections": [
+              {
+                "name": "Abandoned Lagoon [reef]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #10",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 637,
+                "y": 802,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|10, $has_chocobo|2"
+            ],
+            "sections": [
+              {
+                "name": "Birds-Eye Lagoon [reef]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #11",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 918,
+                "y": 880,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|11, $has_chocobo|2"
+            ],
+            "sections": [
+              {
+                "name": "Small Beach [reef]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #12",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 1109,
+                "y": 891,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|12, $has_chocobo|2"
+            ],
+            "sections": [
+              {
+                "name": "Dawn Lagoon [reef]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #13",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 885,
+                "y": 689,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|13, $has_chocobo|3"
+            ],
+            "sections": [
+              {
+                "name": "Forbidden Forest [mountain]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #14",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 968,
+                "y": 567,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|14, $has_chocobo|3"
+            ],
+            "sections": [
+              {
+                "name": "Green Plains [mountain]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #15",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 305,
+                "y": 706,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|15, $has_chocobo|3"
+            ],
+            "sections": [
+              {
+                "name": "Dusk Plains [mountain]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #16",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 138,
+                "y": 450,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|16, $has_chocobo|3"
+            ],
+            "sections": [
+              {
+                "name": "Forgotten Plains [mountain]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #17",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 465,
+                "y": 635,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|17, $has_chocobo|4"
+            ],
+            "sections": [
+              {
+                "name": "Sea at Dusk [sea]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #18",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 148,
+                "y": 695,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|18, $has_chocobo|4"
+            ],
+            "sections": [
+              {
+                "name": "Ocean [sea]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #19",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 380,
+                "y": 97,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|19, $has_chocobo|4"
+            ],
+            "sections": [
+              {
+                "name": "Cold Lagoon [sea]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #20",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 1119,
+                "y": 475,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|20, $has_chocobo|4"
+            ],
+            "sections": [
+              {
+                "name": "Mist Ocean [sea]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #21",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 1093,
+                "y": 185,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|21, $has_chocobo|5"
+            ],
+            "sections": [
+              {
+                "name": "Outer Island [sky]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #22",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 948,
+                "y": 179,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|22, $has_chocobo|5"
+            ],
+            "sections": [
+              {
+                "name": "Outer Island 2 [sky]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #23",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 572,
+                "y": 332,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|23, $has_chocobo|5"
+            ],
+            "sections": [
+              {
+                "name": "Fairy Island [sky]"
+              }
+            ]
+          },
+          {
+            "name": "Chocograph #24",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 361,
+                "y": 400,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has|progressive_chocograph|24, $has_chocobo|5"
+            ],
+            "sections": [
+              {
+                "name": "Forgotten Island [sky]"
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Crack #1",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 358,
+                "y": 528,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Forgotten Continent NE [mountain]",
+                "access_rules": [
+                  "$has_chocobo|3"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Crack #2",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 299,
+                "y": 576,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Forgotten Continent NW [mountain]",
+                "access_rules": [
+                  "$has_chocobo|3"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Crack #3",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 496,
+                "y": 64,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Lost Continent North [mountain]",
+                "access_rules": [
+                  "$has_chocobo|3"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Dive #1",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 372,
+                "y": 291,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Shimmering Island [sea]",
+                "access_rules": [
+                  "$has_chocobo|4"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Dive #2",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 459,
+                "y": 775,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Southern Ocean [sea]",
+                "access_rules": [
+                  "$has_chocobo|4"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Dive #3",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 1190,
+                "y": 740,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Quans Dwelling [sea]",
+                "access_rules": [
+                  "$has_chocobo|4"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Dive #4",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 1061,
+                "y": 393,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Eastern Ocean [sea]",
+                "access_rules": [
+                  "$has_chocobo|4"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dead Pepper Dive #5",
+            "map_locations": [
+              {
+                "map": "overworld",
+                "x": 746,
+                "y": 55,
+                "size": 16,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "sections": [
+              {
+                "name": "Northern Ocean [sea]",
+                "access_rules": [
+                  "$has_chocobo|4"
+                ]
+              }
+            ]
           }
         ]
       }

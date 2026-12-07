@@ -42,7 +42,6 @@
         },
         {
           "type": "group",
-          "header": "Maps",
           "v_alignment": "top",
           "content": {
             "type": "layout",

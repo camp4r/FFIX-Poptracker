@@ -1,6 +1,6 @@
 [
     {
-        "name": "shimmering_pearl",
+        "name": "Shimmering Pearl",
         "type": "toggle",
         "img": "images/items/permits/shimmering_pearl.png",
         "initial_active_state": false,
@@ -16,6 +16,14 @@
         "codes": "superslick"
     },
     {
+        "name": "hammer",
+        "type": "toggle",
+        "img": "images/items/hammer.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "hammer"
+    },
+    {
         "name": "Amarant",
         "type": "toggle",
         "img": "images/items/party_members/unlock_amarant.png",
@@ -24,7 +32,7 @@
         "codes": "unlock_amarant"
     },
     {
-        "name": "daguerreo_token",
+        "name": "Daguerreo Token",
         "type": "toggle",
         "img": "images/items/permits/daguerreo_token.png",
         "initial_active_state": false,
@@ -32,7 +40,7 @@
         "codes": "daguerreo_token"
     },
     {
-        "name": "protection_bell",
+        "name": "Protection Bell",
         "type": "toggle",
         "img": "images/items/permits/protection_bell.png",
         "initial_active_state": false,
@@ -40,7 +48,7 @@
         "codes": "protection_bell"
     },
     {
-        "name": "desert_palace_key",
+        "name": "Desert Palace Key",
         "type": "toggle",
         "img": "images/items/permits/desert_palace_key.png",
         "initial_active_state": false,
@@ -48,7 +56,7 @@
         "codes": "desert_palace_key"
     },
     {
-        "name": "progressive_airship",
+        "name": "Progressive Airship",
         "type": "consumable",
         "img": "images/items/key_items/progressive_airship.png",
         "min_quantity": 0,
@@ -60,7 +68,7 @@
         "codes": "progressive_airship"
     },
     {
-        "name": "fire_mirror",
+        "name": "Fire Mirror",
         "type": "toggle",
         "img": "images/items/permits/fire_mirror.png",
         "initial_active_state": false,
@@ -68,7 +76,7 @@
         "codes": "fire_mirror"
     },
     {
-        "name": "wind_mirror",
+        "name": "Wind Mirror",
         "type": "toggle",
         "img": "images/items/permits/wind_mirror.png",
         "initial_active_state": false,
@@ -84,7 +92,7 @@
         "codes": "mayors_key"
     },
     {
-        "name": "progressive_black_mage_pass",
+        "name": "Progressive Black Mage Pass",
         "type": "consumable",
         "img": "images/items/permits/progressive_black_mage_pass.png",
         "min_quantity": 0,
@@ -96,16 +104,37 @@
         "codes": "progressive_black_mage_pass"
     },
     {
-        "name": "progressive_chocobo",
-        "type": "consumable",
-        "img": "images/items/key_items/progressive_chocobo.png",
-        "min_quantity": 0,
-        "max_quantity": 5,
-        "initial_quantity": 0,
-        "overlay_align": "right",
-        "overlay_font_size": 14,
-        "overlay_background": "#000000",
-        "codes": "progressive_chocobo"
+        "name": "Progressive Chocobo",
+        "type": "progressive",
+        "allow_disabled": true,
+        "codes": "progressive_chocobo",
+        "stages": [
+            {
+                "name": "Field",
+                "img": "images/items/key_items/field.png",
+                "codes": "field"
+            },
+            {
+                "name": "Reef",
+                "img": "images/items/key_items/reef.png",
+                "codes": "reef"
+            },
+            {
+                "name": "Mountain",
+                "img": "images/items/key_items/mountain.png",
+                "codes": "mountain"
+            },
+            {
+                "name": "Sea",
+                "img": "images/items/key_items/sea.png",
+                "codes": "sea"
+            },
+            {
+                "name": "Sky",
+                "img": "images/items/key_items/sky.png",
+                "codes": "sky"
+            }
+        ]
     },
     {
         "name": "Beatrix",
@@ -124,7 +153,7 @@
         "codes": "unlock_eiko"
     },
     {
-        "name": "conde_petie_pass",
+        "name": "Conde Petie Pass",
         "type": "toggle",
         "img": "images/items/permits/conde_petie_pass.png",
         "initial_active_state": false,
@@ -148,6 +177,18 @@
         "codes": "unlock_garnet"
     },
     {
+        "name": "Progressive Chocograph",
+        "type": "consumable",
+        "img": "images/items/key_items/progressive_chocograph.png",
+        "min_quantity": 0,
+        "max_quantity": 24,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressive_chocograph"
+    },
+    {
         "name": "kuponut",
         "type": "consumable",
         "img": "images/items/kuponut.png",
@@ -160,7 +201,7 @@
         "codes": "kuponut"
     },
     {
-        "name": "progressive_lindblum_pass",
+        "name": "Progressive Lindblum Pass",
         "type": "consumable",
         "img": "images/items/permits/progressive_lindblum_pass.png",
         "min_quantity": 0,
@@ -180,7 +221,7 @@
         "codes": "unlock_quina"
     },
     {
-        "name": "iifa_tree_spores",
+        "name": "Iifa Tree Spores",
         "type": "toggle",
         "img": "images/items/permits/iifa_tree_spores.png",
         "initial_active_state": false,
@@ -188,7 +229,7 @@
         "codes": "iifa_tree_spores"
     },
     {
-        "name": "progressive_treno_crest",
+        "name": "Progressive Treno Crest",
         "type": "consumable",
         "img": "images/items/permits/progressive_treno_crest.png",
         "min_quantity": 0,
@@ -200,7 +241,7 @@
         "codes": "progressive_treno_crest"
     },
     {
-        "name": "ipsen_mirror",
+        "name": "Ipsen Mirror",
         "type": "toggle",
         "img": "images/items/permits/ipsen_mirror.png",
         "initial_active_state": false,
@@ -208,7 +249,7 @@
         "codes": "ipsen_mirror"
     },
     {
-        "name": "gulug_stone",
+        "name": "Gulug Stone",
         "type": "toggle",
         "img": "images/items/permits/gulug_stone.png",
         "initial_active_state": false,
@@ -216,7 +257,7 @@
         "codes": "gulug_stone"
     },
     {
-        "name": "earth_mirror",
+        "name": "Earth Mirror",
         "type": "toggle",
         "img": "images/items/permits/earth_mirror.png",
         "initial_active_state": false,
@@ -224,7 +265,7 @@
         "codes": "earth_mirror"
     },
     {
-        "name": "progressive_alexandria_pass",
+        "name": "Progressive Alexandria Pass",
         "type": "consumable",
         "img": "images/items/permits/progressive_alexandria_pass.png",
         "min_quantity": 0,
@@ -244,7 +285,7 @@
         "codes": "unlock_cinna"
     },
     {
-        "name": "blue_narciss",
+        "name": "Blue Narciss",
         "type": "toggle",
         "img": "images/items/key_items/blue_narciss.png",
         "initial_active_state": false,
@@ -268,7 +309,7 @@
         "codes": "unlock_vivi"
     },
     {
-        "name": "progressive_dali_pass",
+        "name": "Progressive Dali Pass",
         "type": "consumable",
         "img": "images/items/permits/progressive_dali_pass.png",
         "min_quantity": 0,
@@ -280,7 +321,7 @@
         "codes": "progressive_dali_pass"
     },
     {
-        "name": "esto_gaza_pass",
+        "name": "Esto Gaza Pass",
         "type": "toggle",
         "img": "images/items/permits/esto_gaza_pass.png",
         "initial_active_state": false,
@@ -288,7 +329,7 @@
         "codes": "esto_gaza_pass"
     },
     {
-        "name": "memoria_shard",
+        "name": "Memoria Shard",
         "type": "toggle",
         "img": "images/items/permits/memoria_shard.png",
         "initial_active_state": false,
@@ -296,7 +337,7 @@
         "codes": "memoria_shard"
     },
     {
-        "name": "gizamaluke_bell",
+        "name": "Gizamaluke Bell",
         "type": "toggle",
         "img": "images/items/permits/gizamaluke_bell.png",
         "initial_active_state": false,
@@ -304,16 +345,28 @@
         "codes": "gizamaluke_bell"
     },
     {
-        "name": "stellazzio",
+        "name": "Progressive Stellazzio",
         "type": "consumable",
-        "img": "images/items/key_items/stellazzio.png",
+        "img": "images/items/key_items/progressive_stellazzio.png",
         "min_quantity": 0,
         "max_quantity": 13,
         "initial_quantity": 0,
         "overlay_align": "right",
         "overlay_font_size": 14,
         "overlay_background": "#000000",
-        "codes": "stellazzio"
+        "codes": "progressive_stellazzio"
+    },
+    {
+        "name": "Progressive Rare Coffee",
+        "type": "consumable",
+        "img": "images/items/key_items/progressive_rare_coffee.png",
+        "min_quantity": 0,
+        "max_quantity": 3,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressive_rare_coffee"
     },
     {
         "name": "Blank",
@@ -324,7 +377,7 @@
         "codes": "unlock_blank"
     },
     {
-        "name": "madain_sari_pass",
+        "name": "Madain Sari Pass",
         "type": "toggle",
         "img": "images/items/permits/madain_sari_pass.png",
         "initial_active_state": false,
@@ -332,7 +385,7 @@
         "codes": "madain_sari_pass"
     },
     {
-        "name": "continental_gate_key",
+        "name": "Continental Gate Key",
         "type": "toggle",
         "img": "images/items/permits/continental_gate_key.png",
         "initial_active_state": false,
@@ -356,7 +409,7 @@
         "codes": "unlock_freya"
     },
     {
-        "name": "water_mirror",
+        "name": "Water Mirror",
         "type": "toggle",
         "img": "images/items/permits/water_mirror.png",
         "initial_active_state": false,
@@ -364,7 +417,7 @@
         "codes": "water_mirror"
     },
     {
-        "name": "evil_forest_pass",
+        "name": "Evil Forest Pass",
         "type": "toggle",
         "img": "images/items/permits/evil_forest_pass.png",
         "initial_active_state": false,

@@ -1,5 +1,6 @@
 require("scripts.autotracking.item_mapping")
 require("scripts.autotracking.location_mapping")
+require("scripts.autotracking.card_handler")
 require("scripts.autotracking.auto_tabbing")
 require("scripts.autotracking.settings")
 
@@ -54,23 +55,35 @@ local function update_hints(hints)
     if type(hints) ~= "table" then return end
 
     for _, hint in ipairs(hints) do
-        -- Only highlight locations that belong to YOUR world
         if hint.finding_player == Archipelago.PlayerNumber and hint.location then
+            -- 1. Handle Card Sanity progressive item stages
+            if CARD_LOCATION_MAPPING and CARD_LOCATION_MAPPING[hint.location] then
+                local obj = Tracker:FindObjectForCode(CARD_LOCATION_MAPPING[hint.location])
+                if obj then
+                    if hint.found then
+                        obj.CurrentStage = 3 -- Collected
+                    elseif obj.CurrentStage < 3 then
+                        if hint.item_flags and (hint.item_flags & 1) ~= 0 then
+                            obj.CurrentStage = 2 -- Progression hint (Gold)
+                        else
+                            obj.CurrentStage = 1 -- Useful / Filler hint (Blue)
+                        end
+                    end
+                end
+            end
+            -- 2. Handle standard map location highlights
             local paths = unwrap_locations(LOCATION_MAPPING[hint.location])
             for _, path in ipairs(paths) do
                 if path and path ~= "" then
                     local obj = Tracker:FindObjectForCode(path)
-                    if obj then
+                    if obj and obj.Highlight ~= nil then
                         if hint.found then
                             obj.Highlight = Highlight.None
                         elseif hint.item_flags and (hint.item_flags & 4) ~= 0 then
-                            -- Optional: mark trap hints differently (or use Highlight.Avoid)
                             obj.Highlight = Highlight.Avoid
                         elseif hint.item_flags and (hint.item_flags & 1) ~= 0 then
-                            -- Progression item hint
                             obj.Highlight = Highlight.Priority
                         else
-                            -- Useful / filler item hint
                             obj.Highlight = Highlight.Unspecified
                         end
                     end
@@ -103,7 +116,7 @@ function onClear(slot_data)
         for _, path in ipairs(unwrap_locations(raw)) do
             if path and path ~= "" then
                 local obj = Tracker:FindObjectForCode(path)
-                if obj then
+                if obj and obj.ChestCount ~= nil then
                     obj.AvailableChestCount = obj.ChestCount
                 end
             end
@@ -132,6 +145,7 @@ function onClear(slot_data)
     Archipelago:Get({ CURRENT_MAP_KEY })
 
     set_settings(slot_data)
+    reset_cards()
 end
 
 
@@ -160,11 +174,13 @@ function onLocation(location_id, location_name)
     for _, path in ipairs(unwrap_locations(LOCATION_MAPPING[location_id])) do
         if path and path ~= "" then
             local obj = Tracker:FindObjectForCode(path)
-            if obj and obj.AvailableChestCount > 0 then
+            if obj and obj.AvailableChestCount ~= nil and obj.AvailableChestCount > 0 then
                 obj.AvailableChestCount = obj.AvailableChestCount - 1
             end
         end
     end
+
+    card_collected(location_id)
 end
 
 

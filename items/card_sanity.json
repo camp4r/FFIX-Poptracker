@@ -1,0 +1,2802 @@
+[
+  {
+    "name": "Card: Goblin",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_goblin",
+    "stages": [
+      {
+        "name": "Card: Goblin (Uncollected)",
+        "img": "images/cards/goblin.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Goblin (Hinted)",
+        "img": "images/cards/goblin.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Goblin (Progression Hint)",
+        "img": "images/cards/goblin.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Goblin (Collected)",
+        "img": "images/cards/goblin.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Fang",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_fang",
+    "stages": [
+      {
+        "name": "Card: Fang (Uncollected)",
+        "img": "images/cards/fang.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Fang (Hinted)",
+        "img": "images/cards/fang.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Fang (Progression Hint)",
+        "img": "images/cards/fang.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Fang (Collected)",
+        "img": "images/cards/fang.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Skeleton",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_skeleton",
+    "stages": [
+      {
+        "name": "Card: Skeleton (Uncollected)",
+        "img": "images/cards/skeleton.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Skeleton (Hinted)",
+        "img": "images/cards/skeleton.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Skeleton (Progression Hint)",
+        "img": "images/cards/skeleton.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Skeleton (Collected)",
+        "img": "images/cards/skeleton.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Flan",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_flan",
+    "stages": [
+      {
+        "name": "Card: Flan (Uncollected)",
+        "img": "images/cards/flan.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Flan (Hinted)",
+        "img": "images/cards/flan.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Flan (Progression Hint)",
+        "img": "images/cards/flan.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Flan (Collected)",
+        "img": "images/cards/flan.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Zaghnol",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_zaghnol",
+    "stages": [
+      {
+        "name": "Card: Zaghnol (Uncollected)",
+        "img": "images/cards/zaghnol.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Zaghnol (Hinted)",
+        "img": "images/cards/zaghnol.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Zaghnol (Progression Hint)",
+        "img": "images/cards/zaghnol.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Zaghnol (Collected)",
+        "img": "images/cards/zaghnol.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Lizard Man",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_lizard_man",
+    "stages": [
+      {
+        "name": "Card: Lizard Man (Uncollected)",
+        "img": "images/cards/lizard_man.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Lizard Man (Hinted)",
+        "img": "images/cards/lizard_man.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Lizard Man (Progression Hint)",
+        "img": "images/cards/lizard_man.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Lizard Man (Collected)",
+        "img": "images/cards/lizard_man.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Zombie",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_zombie",
+    "stages": [
+      {
+        "name": "Card: Zombie (Uncollected)",
+        "img": "images/cards/zombie.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Zombie (Hinted)",
+        "img": "images/cards/zombie.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Zombie (Progression Hint)",
+        "img": "images/cards/zombie.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Zombie (Collected)",
+        "img": "images/cards/zombie.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Bomb",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_bomb",
+    "stages": [
+      {
+        "name": "Card: Bomb (Uncollected)",
+        "img": "images/cards/bomb.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Bomb (Hinted)",
+        "img": "images/cards/bomb.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Bomb (Progression Hint)",
+        "img": "images/cards/bomb.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Bomb (Collected)",
+        "img": "images/cards/bomb.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Ironite",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_ironite",
+    "stages": [
+      {
+        "name": "Card: Ironite (Uncollected)",
+        "img": "images/cards/ironite.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Ironite (Hinted)",
+        "img": "images/cards/ironite.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Ironite (Progression Hint)",
+        "img": "images/cards/ironite.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Ironite (Collected)",
+        "img": "images/cards/ironite.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Sahagin",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_sahagin",
+    "stages": [
+      {
+        "name": "Card: Sahagin (Uncollected)",
+        "img": "images/cards/sahagin.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Sahagin (Hinted)",
+        "img": "images/cards/sahagin.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Sahagin (Progression Hint)",
+        "img": "images/cards/sahagin.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Sahagin (Collected)",
+        "img": "images/cards/sahagin.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Yeti",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_yeti",
+    "stages": [
+      {
+        "name": "Card: Yeti (Uncollected)",
+        "img": "images/cards/yeti.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Yeti (Hinted)",
+        "img": "images/cards/yeti.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Yeti (Progression Hint)",
+        "img": "images/cards/yeti.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Yeti (Collected)",
+        "img": "images/cards/yeti.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Mimic",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_mimic",
+    "stages": [
+      {
+        "name": "Card: Mimic (Uncollected)",
+        "img": "images/cards/mimic.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Mimic (Hinted)",
+        "img": "images/cards/mimic.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Mimic (Progression Hint)",
+        "img": "images/cards/mimic.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Mimic (Collected)",
+        "img": "images/cards/mimic.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Wyerd",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_wyerd",
+    "stages": [
+      {
+        "name": "Card: Wyerd (Uncollected)",
+        "img": "images/cards/wyerd.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Wyerd (Hinted)",
+        "img": "images/cards/wyerd.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Wyerd (Progression Hint)",
+        "img": "images/cards/wyerd.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Wyerd (Collected)",
+        "img": "images/cards/wyerd.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Mandragora",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_mandragora",
+    "stages": [
+      {
+        "name": "Card: Mandragora (Uncollected)",
+        "img": "images/cards/mandragora.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Mandragora (Hinted)",
+        "img": "images/cards/mandragora.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Mandragora (Progression Hint)",
+        "img": "images/cards/mandragora.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Mandragora (Collected)",
+        "img": "images/cards/mandragora.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Crawler",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_crawler",
+    "stages": [
+      {
+        "name": "Card: Crawler (Uncollected)",
+        "img": "images/cards/crawler.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Crawler (Hinted)",
+        "img": "images/cards/crawler.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Crawler (Progression Hint)",
+        "img": "images/cards/crawler.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Crawler (Collected)",
+        "img": "images/cards/crawler.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Sand Scorpion",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_sand_scorpion",
+    "stages": [
+      {
+        "name": "Card: Sand Scorpion (Uncollected)",
+        "img": "images/cards/sand_scorpion.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Sand Scorpion (Hinted)",
+        "img": "images/cards/sand_scorpion.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Sand Scorpion (Progression Hint)",
+        "img": "images/cards/sand_scorpion.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Sand Scorpion (Collected)",
+        "img": "images/cards/sand_scorpion.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Nymph",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_nymph",
+    "stages": [
+      {
+        "name": "Card: Nymph (Uncollected)",
+        "img": "images/cards/nymph.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Nymph (Hinted)",
+        "img": "images/cards/nymph.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Nymph (Progression Hint)",
+        "img": "images/cards/nymph.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Nymph (Collected)",
+        "img": "images/cards/nymph.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Sand Golem",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_sand_golem",
+    "stages": [
+      {
+        "name": "Card: Sand Golem (Uncollected)",
+        "img": "images/cards/sand_golem.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Sand Golem (Hinted)",
+        "img": "images/cards/sand_golem.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Sand Golem (Progression Hint)",
+        "img": "images/cards/sand_golem.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Sand Golem (Collected)",
+        "img": "images/cards/sand_golem.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Zuu",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_zuu",
+    "stages": [
+      {
+        "name": "Card: Zuu (Uncollected)",
+        "img": "images/cards/zuu.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Zuu (Hinted)",
+        "img": "images/cards/zuu.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Zuu (Progression Hint)",
+        "img": "images/cards/zuu.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Zuu (Collected)",
+        "img": "images/cards/zuu.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Dragonfly",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_dragonfly",
+    "stages": [
+      {
+        "name": "Card: Dragonfly (Uncollected)",
+        "img": "images/cards/dragonfly.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Dragonfly (Hinted)",
+        "img": "images/cards/dragonfly.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Dragonfly (Progression Hint)",
+        "img": "images/cards/dragonfly.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Dragonfly (Collected)",
+        "img": "images/cards/dragonfly.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Carrion Worm",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_carrion_worm",
+    "stages": [
+      {
+        "name": "Card: Carrion Worm (Uncollected)",
+        "img": "images/cards/carrion_worm.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Carrion Worm (Hinted)",
+        "img": "images/cards/carrion_worm.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Carrion Worm (Progression Hint)",
+        "img": "images/cards/carrion_worm.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Carrion Worm (Collected)",
+        "img": "images/cards/carrion_worm.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Cerberus",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_cerberus",
+    "stages": [
+      {
+        "name": "Card: Cerberus (Uncollected)",
+        "img": "images/cards/cerberus.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Cerberus (Hinted)",
+        "img": "images/cards/cerberus.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Cerberus (Progression Hint)",
+        "img": "images/cards/cerberus.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Cerberus (Collected)",
+        "img": "images/cards/cerberus.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Antlion",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_antlion",
+    "stages": [
+      {
+        "name": "Card: Antlion (Uncollected)",
+        "img": "images/cards/antlion.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Antlion (Hinted)",
+        "img": "images/cards/antlion.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Antlion (Progression Hint)",
+        "img": "images/cards/antlion.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Antlion (Collected)",
+        "img": "images/cards/antlion.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Cactuar",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_cactuar",
+    "stages": [
+      {
+        "name": "Card: Cactuar (Uncollected)",
+        "img": "images/cards/cactuar.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Cactuar (Hinted)",
+        "img": "images/cards/cactuar.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Cactuar (Progression Hint)",
+        "img": "images/cards/cactuar.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Cactuar (Collected)",
+        "img": "images/cards/cactuar.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Gimme Cat",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_gimme_cat",
+    "stages": [
+      {
+        "name": "Card: Gimme Cat (Uncollected)",
+        "img": "images/cards/gimme_cat.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Gimme Cat (Hinted)",
+        "img": "images/cards/gimme_cat.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Gimme Cat (Progression Hint)",
+        "img": "images/cards/gimme_cat.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Gimme Cat (Collected)",
+        "img": "images/cards/gimme_cat.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Ragtimer",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_ragtimer",
+    "stages": [
+      {
+        "name": "Card: Ragtimer (Uncollected)",
+        "img": "images/cards/ragtimer.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Ragtimer (Hinted)",
+        "img": "images/cards/ragtimer.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Ragtimer (Progression Hint)",
+        "img": "images/cards/ragtimer.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Ragtimer (Collected)",
+        "img": "images/cards/ragtimer.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Hedgehog Pie",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_hedgehog_pie",
+    "stages": [
+      {
+        "name": "Card: Hedgehog Pie (Uncollected)",
+        "img": "images/cards/hedgehog_pie.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Hedgehog Pie (Hinted)",
+        "img": "images/cards/hedgehog_pie.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Hedgehog Pie (Progression Hint)",
+        "img": "images/cards/hedgehog_pie.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Hedgehog Pie (Collected)",
+        "img": "images/cards/hedgehog_pie.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Ralvuimago",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_ralvuimago",
+    "stages": [
+      {
+        "name": "Card: Ralvuimago (Uncollected)",
+        "img": "images/cards/ralvuimago.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Ralvuimago (Hinted)",
+        "img": "images/cards/ralvuimago.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Ralvuimago (Progression Hint)",
+        "img": "images/cards/ralvuimago.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Ralvuimago (Collected)",
+        "img": "images/cards/ralvuimago.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Ochu",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_ochu",
+    "stages": [
+      {
+        "name": "Card: Ochu (Uncollected)",
+        "img": "images/cards/ochu.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Ochu (Hinted)",
+        "img": "images/cards/ochu.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Ochu (Progression Hint)",
+        "img": "images/cards/ochu.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Ochu (Collected)",
+        "img": "images/cards/ochu.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Troll",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_troll",
+    "stages": [
+      {
+        "name": "Card: Troll (Uncollected)",
+        "img": "images/cards/troll.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Troll (Hinted)",
+        "img": "images/cards/troll.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Troll (Progression Hint)",
+        "img": "images/cards/troll.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Troll (Collected)",
+        "img": "images/cards/troll.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Blazer Beetle",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_blazer_beetle",
+    "stages": [
+      {
+        "name": "Card: Blazer Beetle (Uncollected)",
+        "img": "images/cards/blazer_beetle.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Blazer Beetle (Hinted)",
+        "img": "images/cards/blazer_beetle.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Blazer Beetle (Progression Hint)",
+        "img": "images/cards/blazer_beetle.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Blazer Beetle (Collected)",
+        "img": "images/cards/blazer_beetle.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Abomination",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_abomination",
+    "stages": [
+      {
+        "name": "Card: Abomination (Uncollected)",
+        "img": "images/cards/abomination.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Abomination (Hinted)",
+        "img": "images/cards/abomination.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Abomination (Progression Hint)",
+        "img": "images/cards/abomination.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Abomination (Collected)",
+        "img": "images/cards/abomination.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Zemzelett",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_zemzelett",
+    "stages": [
+      {
+        "name": "Card: Zemzelett (Uncollected)",
+        "img": "images/cards/zemzelett.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Zemzelett (Hinted)",
+        "img": "images/cards/zemzelett.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Zemzelett (Progression Hint)",
+        "img": "images/cards/zemzelett.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Zemzelett (Collected)",
+        "img": "images/cards/zemzelett.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Stroper",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_stroper",
+    "stages": [
+      {
+        "name": "Card: Stroper (Uncollected)",
+        "img": "images/cards/stroper.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Stroper (Hinted)",
+        "img": "images/cards/stroper.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Stroper (Progression Hint)",
+        "img": "images/cards/stroper.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Stroper (Collected)",
+        "img": "images/cards/stroper.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Tantarian",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_tantarian",
+    "stages": [
+      {
+        "name": "Card: Tantarian (Uncollected)",
+        "img": "images/cards/tantarian.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Tantarian (Hinted)",
+        "img": "images/cards/tantarian.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Tantarian (Progression Hint)",
+        "img": "images/cards/tantarian.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Tantarian (Collected)",
+        "img": "images/cards/tantarian.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Grand Dragon",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_grand_dragon",
+    "stages": [
+      {
+        "name": "Card: Grand Dragon (Uncollected)",
+        "img": "images/cards/grand_dragon.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Grand Dragon (Hinted)",
+        "img": "images/cards/grand_dragon.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Grand Dragon (Progression Hint)",
+        "img": "images/cards/grand_dragon.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Grand Dragon (Collected)",
+        "img": "images/cards/grand_dragon.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Feather Circle",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_feather_circle",
+    "stages": [
+      {
+        "name": "Card: Feather Circle (Uncollected)",
+        "img": "images/cards/feather_circle.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Feather Circle (Hinted)",
+        "img": "images/cards/feather_circle.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Feather Circle (Progression Hint)",
+        "img": "images/cards/feather_circle.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Feather Circle (Collected)",
+        "img": "images/cards/feather_circle.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Hecteyes",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_hecteyes",
+    "stages": [
+      {
+        "name": "Card: Hecteyes (Uncollected)",
+        "img": "images/cards/hecteyes.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Hecteyes (Hinted)",
+        "img": "images/cards/hecteyes.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Hecteyes (Progression Hint)",
+        "img": "images/cards/hecteyes.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Hecteyes (Collected)",
+        "img": "images/cards/hecteyes.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Ogre",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_ogre",
+    "stages": [
+      {
+        "name": "Card: Ogre (Uncollected)",
+        "img": "images/cards/ogre.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Ogre (Hinted)",
+        "img": "images/cards/ogre.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Ogre (Progression Hint)",
+        "img": "images/cards/ogre.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Ogre (Collected)",
+        "img": "images/cards/ogre.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Armstrong",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_armstrong",
+    "stages": [
+      {
+        "name": "Card: Armstrong (Uncollected)",
+        "img": "images/cards/armstrong.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Armstrong (Hinted)",
+        "img": "images/cards/armstrong.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Armstrong (Progression Hint)",
+        "img": "images/cards/armstrong.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Armstrong (Collected)",
+        "img": "images/cards/armstrong.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Ash",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_ash",
+    "stages": [
+      {
+        "name": "Card: Ash (Uncollected)",
+        "img": "images/cards/ash.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Ash (Hinted)",
+        "img": "images/cards/ash.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Ash (Progression Hint)",
+        "img": "images/cards/ash.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Ash (Collected)",
+        "img": "images/cards/ash.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Wraith",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_wraith",
+    "stages": [
+      {
+        "name": "Card: Wraith (Uncollected)",
+        "img": "images/cards/wraith.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Wraith (Hinted)",
+        "img": "images/cards/wraith.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Wraith (Progression Hint)",
+        "img": "images/cards/wraith.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Wraith (Collected)",
+        "img": "images/cards/wraith.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Gargoyle",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_gargoyle",
+    "stages": [
+      {
+        "name": "Card: Gargoyle (Uncollected)",
+        "img": "images/cards/gargoyle.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Gargoyle (Hinted)",
+        "img": "images/cards/gargoyle.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Gargoyle (Progression Hint)",
+        "img": "images/cards/gargoyle.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Gargoyle (Collected)",
+        "img": "images/cards/gargoyle.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Vepal",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_vepal",
+    "stages": [
+      {
+        "name": "Card: Vepal (Uncollected)",
+        "img": "images/cards/vepal.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Vepal (Hinted)",
+        "img": "images/cards/vepal.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Vepal (Progression Hint)",
+        "img": "images/cards/vepal.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Vepal (Collected)",
+        "img": "images/cards/vepal.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Grimlock",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_grimlock",
+    "stages": [
+      {
+        "name": "Card: Grimlock (Uncollected)",
+        "img": "images/cards/grimlock.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Grimlock (Hinted)",
+        "img": "images/cards/grimlock.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Grimlock (Progression Hint)",
+        "img": "images/cards/grimlock.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Grimlock (Collected)",
+        "img": "images/cards/grimlock.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Tonberry",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_tonberry",
+    "stages": [
+      {
+        "name": "Card: Tonberry (Uncollected)",
+        "img": "images/cards/tonberry.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Tonberry (Hinted)",
+        "img": "images/cards/tonberry.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Tonberry (Progression Hint)",
+        "img": "images/cards/tonberry.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Tonberry (Collected)",
+        "img": "images/cards/tonberry.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Veteran",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_veteran",
+    "stages": [
+      {
+        "name": "Card: Veteran (Uncollected)",
+        "img": "images/cards/veteran.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Veteran (Hinted)",
+        "img": "images/cards/veteran.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Veteran (Progression Hint)",
+        "img": "images/cards/veteran.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Veteran (Collected)",
+        "img": "images/cards/veteran.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Garuda",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_garuda",
+    "stages": [
+      {
+        "name": "Card: Garuda (Uncollected)",
+        "img": "images/cards/garuda.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Garuda (Hinted)",
+        "img": "images/cards/garuda.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Garuda (Progression Hint)",
+        "img": "images/cards/garuda.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Garuda (Collected)",
+        "img": "images/cards/garuda.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Malboro",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_malboro",
+    "stages": [
+      {
+        "name": "Card: Malboro (Uncollected)",
+        "img": "images/cards/malboro.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Malboro (Hinted)",
+        "img": "images/cards/malboro.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Malboro (Progression Hint)",
+        "img": "images/cards/malboro.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Malboro (Collected)",
+        "img": "images/cards/malboro.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Mover",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_mover",
+    "stages": [
+      {
+        "name": "Card: Mover (Uncollected)",
+        "img": "images/cards/mover.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Mover (Hinted)",
+        "img": "images/cards/mover.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Mover (Progression Hint)",
+        "img": "images/cards/mover.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Mover (Collected)",
+        "img": "images/cards/mover.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Abadon",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_abadon",
+    "stages": [
+      {
+        "name": "Card: Abadon (Uncollected)",
+        "img": "images/cards/abadon.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Abadon (Hinted)",
+        "img": "images/cards/abadon.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Abadon (Progression Hint)",
+        "img": "images/cards/abadon.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Abadon (Collected)",
+        "img": "images/cards/abadon.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Behemoth",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_behemoth",
+    "stages": [
+      {
+        "name": "Card: Behemoth (Uncollected)",
+        "img": "images/cards/behemoth.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Behemoth (Hinted)",
+        "img": "images/cards/behemoth.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Behemoth (Progression Hint)",
+        "img": "images/cards/behemoth.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Behemoth (Collected)",
+        "img": "images/cards/behemoth.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Iron Man",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_iron_man",
+    "stages": [
+      {
+        "name": "Card: Iron Man (Uncollected)",
+        "img": "images/cards/iron_man.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Iron Man (Hinted)",
+        "img": "images/cards/iron_man.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Iron Man (Progression Hint)",
+        "img": "images/cards/iron_man.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Iron Man (Collected)",
+        "img": "images/cards/iron_man.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Nova Dragon",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_nova_dragon",
+    "stages": [
+      {
+        "name": "Card: Nova Dragon (Uncollected)",
+        "img": "images/cards/nova_dragon.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Nova Dragon (Hinted)",
+        "img": "images/cards/nova_dragon.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Nova Dragon (Progression Hint)",
+        "img": "images/cards/nova_dragon.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Nova Dragon (Collected)",
+        "img": "images/cards/nova_dragon.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Ozma",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_ozma",
+    "stages": [
+      {
+        "name": "Card: Ozma (Uncollected)",
+        "img": "images/cards/ozma.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Ozma (Hinted)",
+        "img": "images/cards/ozma.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Ozma (Progression Hint)",
+        "img": "images/cards/ozma.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Ozma (Collected)",
+        "img": "images/cards/ozma.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Hades",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_hades",
+    "stages": [
+      {
+        "name": "Card: Hades (Uncollected)",
+        "img": "images/cards/hades.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Hades (Hinted)",
+        "img": "images/cards/hades.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Hades (Progression Hint)",
+        "img": "images/cards/hades.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Hades (Collected)",
+        "img": "images/cards/hades.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Holy",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_holy",
+    "stages": [
+      {
+        "name": "Card: Holy (Uncollected)",
+        "img": "images/cards/holy.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Holy (Hinted)",
+        "img": "images/cards/holy.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Holy (Progression Hint)",
+        "img": "images/cards/holy.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Holy (Collected)",
+        "img": "images/cards/holy.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Meteor",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_meteor",
+    "stages": [
+      {
+        "name": "Card: Meteor (Uncollected)",
+        "img": "images/cards/meteor.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Meteor (Hinted)",
+        "img": "images/cards/meteor.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Meteor (Progression Hint)",
+        "img": "images/cards/meteor.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Meteor (Collected)",
+        "img": "images/cards/meteor.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Flare",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_flare",
+    "stages": [
+      {
+        "name": "Card: Flare (Uncollected)",
+        "img": "images/cards/flare.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Flare (Hinted)",
+        "img": "images/cards/flare.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Flare (Progression Hint)",
+        "img": "images/cards/flare.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Flare (Collected)",
+        "img": "images/cards/flare.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Shiva",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_shiva",
+    "stages": [
+      {
+        "name": "Card: Shiva (Uncollected)",
+        "img": "images/cards/shiva.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Shiva (Hinted)",
+        "img": "images/cards/shiva.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Shiva (Progression Hint)",
+        "img": "images/cards/shiva.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Shiva (Collected)",
+        "img": "images/cards/shiva.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Ifrit",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_ifrit",
+    "stages": [
+      {
+        "name": "Card: Ifrit (Uncollected)",
+        "img": "images/cards/ifrit.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Ifrit (Hinted)",
+        "img": "images/cards/ifrit.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Ifrit (Progression Hint)",
+        "img": "images/cards/ifrit.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Ifrit (Collected)",
+        "img": "images/cards/ifrit.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Ramuh",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_ramuh",
+    "stages": [
+      {
+        "name": "Card: Ramuh (Uncollected)",
+        "img": "images/cards/ramuh.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Ramuh (Hinted)",
+        "img": "images/cards/ramuh.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Ramuh (Progression Hint)",
+        "img": "images/cards/ramuh.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Ramuh (Collected)",
+        "img": "images/cards/ramuh.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Atomos",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_atomos",
+    "stages": [
+      {
+        "name": "Card: Atomos (Uncollected)",
+        "img": "images/cards/atomos.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Atomos (Hinted)",
+        "img": "images/cards/atomos.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Atomos (Progression Hint)",
+        "img": "images/cards/atomos.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Atomos (Collected)",
+        "img": "images/cards/atomos.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Odin",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_odin",
+    "stages": [
+      {
+        "name": "Card: Odin (Uncollected)",
+        "img": "images/cards/odin.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Odin (Hinted)",
+        "img": "images/cards/odin.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Odin (Progression Hint)",
+        "img": "images/cards/odin.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Odin (Collected)",
+        "img": "images/cards/odin.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Leviathan",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_leviathan",
+    "stages": [
+      {
+        "name": "Card: Leviathan (Uncollected)",
+        "img": "images/cards/leviathan.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Leviathan (Hinted)",
+        "img": "images/cards/leviathan.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Leviathan (Progression Hint)",
+        "img": "images/cards/leviathan.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Leviathan (Collected)",
+        "img": "images/cards/leviathan.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Bahamut",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_bahamut",
+    "stages": [
+      {
+        "name": "Card: Bahamut (Uncollected)",
+        "img": "images/cards/bahamut.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Bahamut (Hinted)",
+        "img": "images/cards/bahamut.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Bahamut (Progression Hint)",
+        "img": "images/cards/bahamut.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Bahamut (Collected)",
+        "img": "images/cards/bahamut.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Ark",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_ark",
+    "stages": [
+      {
+        "name": "Card: Ark (Uncollected)",
+        "img": "images/cards/ark.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Ark (Hinted)",
+        "img": "images/cards/ark.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Ark (Progression Hint)",
+        "img": "images/cards/ark.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Ark (Collected)",
+        "img": "images/cards/ark.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Fenrir",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_fenrir",
+    "stages": [
+      {
+        "name": "Card: Fenrir (Uncollected)",
+        "img": "images/cards/fenrir.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Fenrir (Hinted)",
+        "img": "images/cards/fenrir.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Fenrir (Progression Hint)",
+        "img": "images/cards/fenrir.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Fenrir (Collected)",
+        "img": "images/cards/fenrir.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Madeen",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_madeen",
+    "stages": [
+      {
+        "name": "Card: Madeen (Uncollected)",
+        "img": "images/cards/madeen.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Madeen (Hinted)",
+        "img": "images/cards/madeen.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Madeen (Progression Hint)",
+        "img": "images/cards/madeen.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Madeen (Collected)",
+        "img": "images/cards/madeen.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Alexander",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_alexander",
+    "stages": [
+      {
+        "name": "Card: Alexander (Uncollected)",
+        "img": "images/cards/alexander.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Alexander (Hinted)",
+        "img": "images/cards/alexander.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Alexander (Progression Hint)",
+        "img": "images/cards/alexander.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Alexander (Collected)",
+        "img": "images/cards/alexander.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Excalibur II",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_excalibur_ii",
+    "stages": [
+      {
+        "name": "Card: Excalibur II (Uncollected)",
+        "img": "images/cards/excalibur_ii.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Excalibur II (Hinted)",
+        "img": "images/cards/excalibur_ii.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Excalibur II (Progression Hint)",
+        "img": "images/cards/excalibur_ii.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Excalibur II (Collected)",
+        "img": "images/cards/excalibur_ii.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Ultima Weapon",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_ultima_weapon",
+    "stages": [
+      {
+        "name": "Card: Ultima Weapon (Uncollected)",
+        "img": "images/cards/ultima_weapon.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Ultima Weapon (Hinted)",
+        "img": "images/cards/ultima_weapon.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Ultima Weapon (Progression Hint)",
+        "img": "images/cards/ultima_weapon.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Ultima Weapon (Collected)",
+        "img": "images/cards/ultima_weapon.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Masamune",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_masamune",
+    "stages": [
+      {
+        "name": "Card: Masamune (Uncollected)",
+        "img": "images/cards/masamune.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Masamune (Hinted)",
+        "img": "images/cards/masamune.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Masamune (Progression Hint)",
+        "img": "images/cards/masamune.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Masamune (Collected)",
+        "img": "images/cards/masamune.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Elixir",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_elixir",
+    "stages": [
+      {
+        "name": "Card: Elixir (Uncollected)",
+        "img": "images/cards/elixir.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Elixir (Hinted)",
+        "img": "images/cards/elixir.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Elixir (Progression Hint)",
+        "img": "images/cards/elixir.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Elixir (Collected)",
+        "img": "images/cards/elixir.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Dark Matter",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_dark_matter",
+    "stages": [
+      {
+        "name": "Card: Dark Matter (Uncollected)",
+        "img": "images/cards/dark_matter.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Dark Matter (Hinted)",
+        "img": "images/cards/dark_matter.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Dark Matter (Progression Hint)",
+        "img": "images/cards/dark_matter.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Dark Matter (Collected)",
+        "img": "images/cards/dark_matter.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Ribbon",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_ribbon",
+    "stages": [
+      {
+        "name": "Card: Ribbon (Uncollected)",
+        "img": "images/cards/ribbon.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Ribbon (Hinted)",
+        "img": "images/cards/ribbon.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Ribbon (Progression Hint)",
+        "img": "images/cards/ribbon.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Ribbon (Collected)",
+        "img": "images/cards/ribbon.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Tiger Racket",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_tiger_racket",
+    "stages": [
+      {
+        "name": "Card: Tiger Racket (Uncollected)",
+        "img": "images/cards/tiger_racket.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Tiger Racket (Hinted)",
+        "img": "images/cards/tiger_racket.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Tiger Racket (Progression Hint)",
+        "img": "images/cards/tiger_racket.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Tiger Racket (Collected)",
+        "img": "images/cards/tiger_racket.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Save the Queen",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_save_the_queen",
+    "stages": [
+      {
+        "name": "Card: Save the Queen (Uncollected)",
+        "img": "images/cards/save_the_queen.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Save the Queen (Hinted)",
+        "img": "images/cards/save_the_queen.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Save the Queen (Progression Hint)",
+        "img": "images/cards/save_the_queen.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Save the Queen (Collected)",
+        "img": "images/cards/save_the_queen.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Genji",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_genji",
+    "stages": [
+      {
+        "name": "Card: Genji (Uncollected)",
+        "img": "images/cards/genji.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Genji (Hinted)",
+        "img": "images/cards/genji.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Genji (Progression Hint)",
+        "img": "images/cards/genji.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Genji (Collected)",
+        "img": "images/cards/genji.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Mythril Sword",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_mythril_sword",
+    "stages": [
+      {
+        "name": "Card: Mythril Sword (Uncollected)",
+        "img": "images/cards/mythril_sword.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Mythril Sword (Hinted)",
+        "img": "images/cards/mythril_sword.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Mythril Sword (Progression Hint)",
+        "img": "images/cards/mythril_sword.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Mythril Sword (Collected)",
+        "img": "images/cards/mythril_sword.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Blue Narciss",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_blue_narciss",
+    "stages": [
+      {
+        "name": "Card: Blue Narciss (Uncollected)",
+        "img": "images/cards/blue_narciss.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Blue Narciss (Hinted)",
+        "img": "images/cards/blue_narciss.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Blue Narciss (Progression Hint)",
+        "img": "images/cards/blue_narciss.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Blue Narciss (Collected)",
+        "img": "images/cards/blue_narciss.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Hilda Garde 3",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_hilda_garde_3",
+    "stages": [
+      {
+        "name": "Card: Hilda Garde 3 (Uncollected)",
+        "img": "images/cards/hilda_garde_3.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Hilda Garde 3 (Hinted)",
+        "img": "images/cards/hilda_garde_3.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Hilda Garde 3 (Progression Hint)",
+        "img": "images/cards/hilda_garde_3.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Hilda Garde 3 (Collected)",
+        "img": "images/cards/hilda_garde_3.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Invincible",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_invincible",
+    "stages": [
+      {
+        "name": "Card: Invincible (Uncollected)",
+        "img": "images/cards/invincible.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Invincible (Hinted)",
+        "img": "images/cards/invincible.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Invincible (Progression Hint)",
+        "img": "images/cards/invincible.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Invincible (Collected)",
+        "img": "images/cards/invincible.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Cargo Ship",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_cargo_ship",
+    "stages": [
+      {
+        "name": "Card: Cargo Ship (Uncollected)",
+        "img": "images/cards/cargo_ship.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Cargo Ship (Hinted)",
+        "img": "images/cards/cargo_ship.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Cargo Ship (Progression Hint)",
+        "img": "images/cards/cargo_ship.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Cargo Ship (Collected)",
+        "img": "images/cards/cargo_ship.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Hilda Garde 1",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_hilda_garde_1",
+    "stages": [
+      {
+        "name": "Card: Hilda Garde 1 (Uncollected)",
+        "img": "images/cards/hilda_garde_1.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Hilda Garde 1 (Hinted)",
+        "img": "images/cards/hilda_garde_1.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Hilda Garde 1 (Progression Hint)",
+        "img": "images/cards/hilda_garde_1.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Hilda Garde 1 (Collected)",
+        "img": "images/cards/hilda_garde_1.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Red Rose",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_red_rose",
+    "stages": [
+      {
+        "name": "Card: Red Rose (Uncollected)",
+        "img": "images/cards/red_rose.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Red Rose (Hinted)",
+        "img": "images/cards/red_rose.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Red Rose (Progression Hint)",
+        "img": "images/cards/red_rose.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Red Rose (Collected)",
+        "img": "images/cards/red_rose.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Theater Ship",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_theater_ship",
+    "stages": [
+      {
+        "name": "Card: Theater Ship (Uncollected)",
+        "img": "images/cards/theater_ship.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Theater Ship (Hinted)",
+        "img": "images/cards/theater_ship.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Theater Ship (Progression Hint)",
+        "img": "images/cards/theater_ship.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Theater Ship (Collected)",
+        "img": "images/cards/theater_ship.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Viltgance",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_viltgance",
+    "stages": [
+      {
+        "name": "Card: Viltgance (Uncollected)",
+        "img": "images/cards/viltgance.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Viltgance (Hinted)",
+        "img": "images/cards/viltgance.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Viltgance (Progression Hint)",
+        "img": "images/cards/viltgance.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Viltgance (Collected)",
+        "img": "images/cards/viltgance.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Chocobo",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_chocobo",
+    "stages": [
+      {
+        "name": "Card: Chocobo (Uncollected)",
+        "img": "images/cards/chocobo.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Chocobo (Hinted)",
+        "img": "images/cards/chocobo.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Chocobo (Progression Hint)",
+        "img": "images/cards/chocobo.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Chocobo (Collected)",
+        "img": "images/cards/chocobo.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Fat Chocobo",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_fat_chocobo",
+    "stages": [
+      {
+        "name": "Card: Fat Chocobo (Uncollected)",
+        "img": "images/cards/fat_chocobo.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Fat Chocobo (Hinted)",
+        "img": "images/cards/fat_chocobo.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Fat Chocobo (Progression Hint)",
+        "img": "images/cards/fat_chocobo.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Fat Chocobo (Collected)",
+        "img": "images/cards/fat_chocobo.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Mog",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_mog",
+    "stages": [
+      {
+        "name": "Card: Mog (Uncollected)",
+        "img": "images/cards/mog.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Mog (Hinted)",
+        "img": "images/cards/mog.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Mog (Progression Hint)",
+        "img": "images/cards/mog.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Mog (Collected)",
+        "img": "images/cards/mog.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Frog",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_frog",
+    "stages": [
+      {
+        "name": "Card: Frog (Uncollected)",
+        "img": "images/cards/frog.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Frog (Hinted)",
+        "img": "images/cards/frog.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Frog (Progression Hint)",
+        "img": "images/cards/frog.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Frog (Collected)",
+        "img": "images/cards/frog.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Oglop",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_oglop",
+    "stages": [
+      {
+        "name": "Card: Oglop (Uncollected)",
+        "img": "images/cards/oglop.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Oglop (Hinted)",
+        "img": "images/cards/oglop.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Oglop (Progression Hint)",
+        "img": "images/cards/oglop.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Oglop (Collected)",
+        "img": "images/cards/oglop.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Alexandria",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_alexandria",
+    "stages": [
+      {
+        "name": "Card: Alexandria (Uncollected)",
+        "img": "images/cards/alexandria.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Alexandria (Hinted)",
+        "img": "images/cards/alexandria.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Alexandria (Progression Hint)",
+        "img": "images/cards/alexandria.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Alexandria (Collected)",
+        "img": "images/cards/alexandria.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Lindblum",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_lindblum",
+    "stages": [
+      {
+        "name": "Card: Lindblum (Uncollected)",
+        "img": "images/cards/lindblum.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Lindblum (Hinted)",
+        "img": "images/cards/lindblum.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Lindblum (Progression Hint)",
+        "img": "images/cards/lindblum.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Lindblum (Collected)",
+        "img": "images/cards/lindblum.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Two Moons",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_two_moons",
+    "stages": [
+      {
+        "name": "Card: Two Moons (Uncollected)",
+        "img": "images/cards/two_moons.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Two Moons (Hinted)",
+        "img": "images/cards/two_moons.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Two Moons (Progression Hint)",
+        "img": "images/cards/two_moons.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Two Moons (Collected)",
+        "img": "images/cards/two_moons.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Gargant",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_gargant",
+    "stages": [
+      {
+        "name": "Card: Gargant (Uncollected)",
+        "img": "images/cards/gargant.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Gargant (Hinted)",
+        "img": "images/cards/gargant.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Gargant (Progression Hint)",
+        "img": "images/cards/gargant.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Gargant (Collected)",
+        "img": "images/cards/gargant.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Namingway",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_namingway",
+    "stages": [
+      {
+        "name": "Card: Namingway (Uncollected)",
+        "img": "images/cards/namingway.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Namingway (Hinted)",
+        "img": "images/cards/namingway.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Namingway (Progression Hint)",
+        "img": "images/cards/namingway.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Namingway (Collected)",
+        "img": "images/cards/namingway.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Boco",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_boco",
+    "stages": [
+      {
+        "name": "Card: Boco (Uncollected)",
+        "img": "images/cards/boco.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Boco (Hinted)",
+        "img": "images/cards/boco.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Boco (Progression Hint)",
+        "img": "images/cards/boco.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Boco (Collected)",
+        "img": "images/cards/boco.png"
+      }
+    ]
+  },
+  {
+    "name": "Card: Airship",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": false,
+    "codes": "card_airship",
+    "stages": [
+      {
+        "name": "Card: Airship (Uncollected)",
+        "img": "images/cards/airship.png",
+        "img_mods": "@disabled"
+      },
+      {
+        "name": "Card: Airship (Hinted)",
+        "img": "images/cards/airship.png",
+        "img_mods": "overlay|images/cards/card_hint_normal.png"
+      },
+      {
+        "name": "Card: Airship (Progression Hint)",
+        "img": "images/cards/airship.png",
+        "img_mods": "overlay|images/cards/card_hint_progression.png"
+      },
+      {
+        "name": "Card: Airship (Collected)",
+        "img": "images/cards/airship.png"
+      }
+    ]
+  }
+]

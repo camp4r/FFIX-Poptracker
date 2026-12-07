@@ -1,13 +1,13 @@
 SLOT_DATA_SETTINGS = {
     ["goal"]                        = "goal",
     ["starting_zone"]               = "starting_zone",
-    ["awaken_chocobo"]              = "awaken_chocobo",
     ["randomize_chests"]            = "randomize_chests",
     ["randomize_hidden_chests"]     = "randomize_hidden_chests",
     ["randomize_items"]             = "randomize_items",
     ["randomize_gil_rewards"]       = "randomize_gil_rewards",
     ["randomize_card_pickups"]      = "randomize_card_pickups",
     ["shop_sanity"]                 = "shop_sanity",
+    ["card_sanity"]                 = "card_sanity",
     ["boss_sanity"]                 = "boss_sanity",
     ["superboss_checks"]            = "superboss_checks",
     ["excalibur_ii_side_quest"]     = "excalibur_ii_side_quest",
@@ -21,7 +21,8 @@ SLOT_DATA_SETTINGS = {
     ["frog_catching_side_quest"]    = "frog_catching_side_quest",
     ["stellazzio_side_quest"]       = "stellazzio_side_quest",
     ["card_tournament_side_quest"]  = "card_tournament_side_quest",
-    ["rank_s_side_quest"]           = "rank_s_side_quest"
+    ["rank_s_side_quest"]           = "rank_s_side_quest",
+    ["coffee_side_quest"]           = "coffee_side_quest"
     }
 
     function set_settings(slot_data)

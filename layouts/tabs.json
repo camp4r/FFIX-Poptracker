@@ -40,6 +40,18 @@
             "key": "other"
           }
         }
+      },
+      {
+        "title": "Card Sanity",
+        "content": {
+          "type": "dock",
+          "content": [
+            {
+              "type": "layout",
+              "key": "card_sanity"
+            }
+          ]
+        }
       }
     ]
   }

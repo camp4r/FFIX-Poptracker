@@ -2,7 +2,7 @@
     {
         "name": "Randomize Chests",
         "type": "toggle",
-        "img": "images/chest_closed.png",
+        "img": "images/settings/chests.png",
         "initial_active_state": false,
         "codes": "randomize_chests"
     },
@@ -40,6 +40,13 @@
         "img": "images/settings/shop_sanity.png",
         "initial_active_state": false,
         "codes": "shop_sanity"
+    },
+    {
+        "name": "Card Sanity",
+        "type": "toggle",
+        "img": "images/settings/card_sanity.png",
+        "initial_active_state": false,
+        "codes": "card_sanity"
     },
     {
         "name": "Boss Sanity",
@@ -140,13 +147,6 @@
         "codes": "rank_s_side_quest"
     },
     {
-        "name": "Awaken Chocobo",
-        "type": "toggle",
-        "img": "images/settings/awaken.png",
-        "initial_active_state": false,
-        "codes": "awaken_chocobo"
-    },
-    {
         "name": "Starting Zone",
         "type": "progressive",
         "allow_disabled": false,
@@ -189,6 +189,11 @@
                 "name": "Necron",
                 "img": "images/settings/necron.png",
                 "codes": "goal_necron"
+            },
+            {
+                "name": "Ozma and Necron",
+                "img": "images/settings/super_boss.png",
+                "codes": "defeat_ozma_and_necron"
             }
         ]
     }

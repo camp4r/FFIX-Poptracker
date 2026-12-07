@@ -21,8 +21,11 @@
                             [
                                 "progressive_chocobo",
                                 "blue_narciss",
-                                "progressive_airship",
-                                "stellazzio"
+                                "progressive_airship"
+                            ],
+                            [
+                                "progressive_chocograph",
+                                "progressive_stellazzio"
                             ]
                         ]
                     }
@@ -52,8 +55,11 @@
                             [
                                 "progressive_chocobo",
                                 "blue_narciss",
-                                "progressive_airship",
-                                "stellazzio"
+                                "progressive_airship"
+                            ],
+                            [
+                                "progressive_chocograph",
+                                "progressive_stellazzio"
                             ]
                         ]
                     }
