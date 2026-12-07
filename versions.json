@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "package_version": "1.0.7",
+      "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.7/ffix_poptracker_v1.0.7.zip",
+      "sha256": "fd93b998b97cfc7bcacb9416ade86d5e8e766a3c53549b3ae7a4994d39bc721f",
+      "changelog": [
+        "Fixed chocograph/dead pepper pins on overworld",
+        "Added revised elemental mirror logic"
+      ]
+    },
+    {
       "package_version": "1.0.6",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.6/ffix_poptracker_v1.0.6.zip",
       "sha256": "11ec41c533d6320dd6df09808665f05187c9b693834a1d8505788100d95ab631",

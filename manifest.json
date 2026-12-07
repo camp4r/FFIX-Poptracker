@@ -1,7 +1,7 @@
 {
     "name": "Final Fantasy IX Archipelago Tracker",
     "game_name": "Final Fantasy IX",
-    "package_version": "1.0.6",
+    "package_version": "1.0.7",
     "package_uid": "ffix_poptracker",
     "author": "camp4r",
     "versions_url": "https://raw.githubusercontent.com/camp4r/FFIX-Poptracker/refs/heads/main/versions.json",
