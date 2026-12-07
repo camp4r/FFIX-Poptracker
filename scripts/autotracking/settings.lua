@@ -21,7 +21,8 @@ SLOT_DATA_SETTINGS = {
     ["frog_catching_side_quest"]    = "frog_catching_side_quest",
     ["stellazzio_side_quest"]       = "stellazzio_side_quest",
     ["card_tournament_side_quest"]  = "card_tournament_side_quest",
-    ["rank_s_side_quest"]           = "rank_s_side_quest"
+    ["rank_s_side_quest"]           = "rank_s_side_quest",
+    ["coffee_side_quest"]           = "coffee_side_quest"
     }
 
     function set_settings(slot_data)

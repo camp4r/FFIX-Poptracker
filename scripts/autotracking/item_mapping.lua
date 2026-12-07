@@ -13,6 +13,7 @@ ITEM_MAPPING = {
 	[191020] = {{"progressive_chocobo", "progressive"}},
 	[191021] = {{"progressive_chocograph", "consumable"}},
 	[191022] = {{"progressive_stellazzio", "consumable"}},
+	[191023] = {{"progressive_rare_coffee", "consumable"}},
 	[190256] = {{"progressive_airship", "consumable"}},
 	[190257] = {{"blue_narciss", "toggle"}},
 	[190259] = {{"protection_bell", "toggle"}},

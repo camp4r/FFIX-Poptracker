@@ -357,6 +357,18 @@
         "codes": "progressive_stellazzio"
     },
     {
+        "name": "Progressive Rare Coffee",
+        "type": "consumable",
+        "img": "images/items/key_items/progressive_rare_coffee.png",
+        "min_quantity": 0,
+        "max_quantity": 3,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressive_rare_coffee"
+    },
+    {
         "name": "Blank",
         "type": "toggle",
         "img": "images/items/party_members/unlock_blank.png",
