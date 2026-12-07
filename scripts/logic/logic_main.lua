@@ -2,8 +2,6 @@ require("scripts.logic.logic_helper")
 require("scripts.logic.logic_key_items")
 require("scripts.logic.logic_party_members")
 
-local IS_AWAKEN_CHOCOBO = false
-
 -- Checks progressive chocobo count
 function has_chocobo(tier)
     if tier == nil then tier = 1 end

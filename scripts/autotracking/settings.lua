@@ -1,7 +1,6 @@
 SLOT_DATA_SETTINGS = {
     ["goal"]                        = "goal",
     ["starting_zone"]               = "starting_zone",
-    ["awaken_chocobo"]              = "awaken_chocobo",
     ["randomize_chests"]            = "randomize_chests",
     ["randomize_hidden_chests"]     = "randomize_hidden_chests",
     ["randomize_items"]             = "randomize_items",
