@@ -16,6 +16,14 @@
         "codes": "superslick"
     },
     {
+        "name": "hammer",
+        "type": "toggle",
+        "img": "images/items/hammer.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "hammer"
+    },
+    {
         "name": "Amarant",
         "type": "toggle",
         "img": "images/items/party_members/unlock_amarant.png",
@@ -145,7 +153,7 @@
         "codes": "unlock_eiko"
     },
     {
-        "name": "conde_petie_pass",
+        "name": "Conde Petie Pass",
         "type": "toggle",
         "img": "images/items/permits/conde_petie_pass.png",
         "initial_active_state": false,
