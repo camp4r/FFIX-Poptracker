@@ -77,64 +77,8 @@
         ],
         "sections": [
           {
-            "name": "Fat Chocobo - (Item_595)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_595)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_598)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_598)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_564)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_564)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_584)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_584)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_581)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_581)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_593)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_593)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_586)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_586)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_578)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_578)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_596)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_596)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_575)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_575)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_611)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_611)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_594)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_594)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_592)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_592)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_597)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_597)"
-          },
-          {
-            "name": "Fat Chocobo - (Item_601)",
-            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Item_601)"
+            "name": "Fat Chocobo - (Fat Chocobo)",
+            "ref": "Other/Chocobo's Paradise/Fat Chocobo/Card Pickups/(Fat Chocobo)"
           },
           {
             "name": "Chocobo Gold - (Dead Pepper)",
