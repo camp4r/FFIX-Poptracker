@@ -5601,7 +5601,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|1, $has_chocobo"
+              "$has|progressive_chocograph|1, $has_chocobo, $has_access|Eunorus Plains"
             ],
             "sections": [
               {
@@ -5623,7 +5623,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|2, $has_chocobo"
+              "$has|progressive_chocograph|2, $has_chocobo, $has_access|Eunorus Plains"
             ],
             "sections": [
               {
@@ -5645,7 +5645,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|3, $has_chocobo"
+              "$has|progressive_chocograph|3, $has_chocobo, $has_access|Zamo Basin"
             ],
             "sections": [
               {
@@ -5667,7 +5667,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|4, $has_chocobo"
+              "$has|progressive_chocograph|4, $has_chocobo, $has_access|Eesistern Coast"
             ],
             "sections": [
               {
@@ -5689,7 +5689,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|5, $has_chocobo"
+              "$has|progressive_chocograph|5, $has_chocobo, $has_access|Gegalrich Shores"
             ],
             "sections": [
               {
@@ -5711,7 +5711,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|6, $has_chocobo"
+              "$has|progressive_chocograph|6, $has_chocobo, $has_access|Ryuki Shores"
             ],
             "sections": [
               {
@@ -5733,7 +5733,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|7, $has_chocobo|2"
+              "$has|progressive_chocograph|7, $has_chocobo|2, $has_access|Quelmiera Shores"
             ],
             "sections": [
               {
@@ -5755,7 +5755,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|8, $has_chocobo|2"
+              "$has|progressive_chocograph|8, $has_chocobo|2, $has_access|Everlang Island"
             ],
             "sections": [
               {
@@ -5777,7 +5777,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|9, $has_chocobo|2"
+              "$has|progressive_chocograph|9, $has_chocobo|2, $has_access|Kognish Shores"
             ],
             "sections": [
               {
@@ -5799,7 +5799,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|10, $has_chocobo|2"
+              "$has|progressive_chocograph|10, $has_chocobo|2, $has_access|Tuhanda Shores"
             ],
             "sections": [
               {
@@ -5821,7 +5821,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|11, $has_chocobo|2"
+              "$has|progressive_chocograph|11, $has_chocobo|2, $has_access|Lanshake Island"
             ],
             "sections": [
               {
@@ -5843,7 +5843,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|12, $has_chocobo|2"
+              "$has|progressive_chocograph|12, $has_chocobo|2, $has_access|Derek Beach"
             ],
             "sections": [
               {
@@ -5865,7 +5865,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|13, $has_chocobo|3"
+              "$has|progressive_chocograph|13, $has_chocobo|3, $has_access|Nolrich Heights"
             ],
             "sections": [
               {
@@ -5887,7 +5887,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|14, $has_chocobo|3"
+              "$has|progressive_chocograph|14, $has_chocobo|3, $has_access|Alexandria Plateau"
             ],
             "sections": [
               {
@@ -5909,7 +5909,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|15, $has_chocobo|3"
+              "$has|progressive_chocograph|15, $has_chocobo|3, $has_access|Seaways Canyon"
             ],
             "sections": [
               {
@@ -5931,7 +5931,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|16, $has_chocobo|3"
+              "$has|progressive_chocograph|16, $has_chocobo|3, $has_access|Seaways Canyon"
             ],
             "sections": [
               {
@@ -5957,7 +5957,7 @@
             ],
             "sections": [
               {
-                "name": "Sea at Dusk [sea]"
+                "name": "Sea at Dusk [sea], $has_access|Open Ocean"
               }
             ]
           },
@@ -5979,7 +5979,7 @@
             ],
             "sections": [
               {
-                "name": "Ocean [sea]"
+                "name": "Ocean [sea], $has_access|Open Ocean"
               }
             ]
           },
@@ -6001,7 +6001,7 @@
             ],
             "sections": [
               {
-                "name": "Cold Lagoon [sea]"
+                "name": "Cold Lagoon, $has_access|Open Ocean"
               }
             ]
           },
@@ -6023,7 +6023,7 @@
             ],
             "sections": [
               {
-                "name": "Mist Ocean [sea]"
+                "name": "Mist Ocean [sea], $has_access|Open Ocean"
               }
             ]
           },
@@ -6132,7 +6132,7 @@
               {
                 "name": "Forgotten Continent NE [mountain]",
                 "access_rules": [
-                  "$has_chocobo|3"
+                  "$has_chocobo|3, $has_access|Seaways Canyon"
                 ]
               }
             ]
@@ -6154,7 +6154,7 @@
               {
                 "name": "Forgotten Continent NW [mountain]",
                 "access_rules": [
-                  "$has_chocobo|3"
+                  "$has_chocobo|3, $has_access|Seaways Canyon"
                 ]
               }
             ]
@@ -6176,7 +6176,7 @@
               {
                 "name": "Lost Continent North [mountain]",
                 "access_rules": [
-                  "$has_chocobo|3"
+                  "$has_chocobo|3, $has_access|Seatence Ice Field"
                 ]
               }
             ]
@@ -6198,7 +6198,7 @@
               {
                 "name": "Shimmering Island [sea]",
                 "access_rules": [
-                  "$has_chocobo|4"
+                  "$has_chocobo|4, $has_access|Open Ocean"
                 ]
               }
             ]
@@ -6220,7 +6220,7 @@
               {
                 "name": "Southern Ocean [sea]",
                 "access_rules": [
-                  "$has_chocobo|4"
+                  "$has_chocobo|4, $has_access|Open Ocean"
                 ]
               }
             ]
@@ -6242,7 +6242,7 @@
               {
                 "name": "Quans Dwelling [sea]",
                 "access_rules": [
-                  "$has_chocobo|4"
+                  "$has_chocobo|4, $has_access|quans_dwelling"
                 ]
               }
             ]
@@ -6264,7 +6264,7 @@
               {
                 "name": "Eastern Ocean [sea]",
                 "access_rules": [
-                  "$has_chocobo|4"
+                  "$has_chocobo|4, $has_access|Open Ocean"
                 ]
               }
             ]
@@ -6286,7 +6286,7 @@
               {
                 "name": "Northern Ocean [sea]",
                 "access_rules": [
-                  "$has_chocobo|4"
+                  "$has_chocobo|4, $has_access|Open Ocean"
                 ]
               }
             ]

@@ -30,8 +30,8 @@ end
 
 
 local COASTAL_SUBCONTINENTS = {
-    "Tuhanda Shores", "Eesistern Coast",
-    "Gegalrich Shores", "Dyshnose Shores", "Banyano Shores",
+    "Tuhanda Shores", "Eesistern Coast", "Lanshake Island",
+    "Gegalrich Shores", "Dyshnose Shores", "Banyano Shores", "Kognish Shores",
     "Shengalasta Shores", "Falstead Coast", "Commure Shores",
     "Quelmiera Shores", "Ryuki Shores",
     "Palmnell Island", "Lanar Island", "Everlang Island"
@@ -44,14 +44,15 @@ local AIRSHIP_LANDING_ZONES = {
     "Donna Plains", "Pualei Plains", "Lucid Plains", "Kiera Desert",
     "Triquai Plains", "Cazedil Plains",
     "Blairsurpass Plains", "Seaways Canyon", "Hadris Basin", "Gusty Valley",
-    "Gulug Mountains", "Fire Shrine Area", "Shimmering Island",
-    "Palmnell Island", "Lanar Island", "Sacrobless Island"
+    "Gulug Mountains", "Seatence Ice Field", "Shimmering Island",
+    "Palmnell Island", "Lanar Island", "Sacrobless Island", "Lanshake Island",
+    "Everlang Island"
 }
 
 -- Every region inside a cluster is freely reachable from any other region in the same cluster
 local FREE_WALK_CLUSTERS = {
     -- Mist Continent Clusters
-    { "Eunorus Plains", "Tuhanda Shores", "Lachenta Wetlands", "King Ed Plains" },
+    { "Eunorus Plains", "Tuhanda Shores", "Lachenta Wetlands", "King Ed Plains", "Nomarania Beach", "Derek Beach" },
     { "Vube Desert", "Eesistern Coast", "Daines-Horse Basin" },
     { "Gunitas Basin", "Melda Plains" },
 
@@ -81,6 +82,7 @@ local BARRIER_EDGES = {
     { "Eunorus Plains", "Gunitas Basin", has_mountain_or_air },
     { "Eunorus Plains", "Zamo Basin", has_mountain_or_air },
     { "Eunorus Plains", "Alexandria Plateau", has_mountain_or_air },
+    { "Eunorus Plains", "Lanshake Island", has_reef_or_ocean },
 
     -- Fossil Roo Tunnel (Mist <-> Outer)
     { "Eunorus Plains", "Fossil Roo", function() return has("continental_gate_key") end },
@@ -90,6 +92,7 @@ local BARRIER_EDGES = {
     { "Donna Plains", "Pualei Plains", function() return has("conde_petie_pass") or has_mountain_or_air() end },
     { "Donna Plains", "Lucid Plains", function() return has("conde_petie_pass") or has_airship() end },
     { "Donna Plains", "Kiera Desert", has_mountain_or_air },
+    { "Donna Plains", "Kognish Shores", has_mountain_or_air },
     { "Shengalasta Shores", "Commure Shores", has_reef_or_ocean },
 
     -- Forgotten Continent Barriers
@@ -97,7 +100,7 @@ local BARRIER_EDGES = {
     { "Seaways Canyon", "Gusty Valley", has_mountain_or_air },
 
     -- Lost Continent Barriers
-    { "Ryuki Shores", "Fire Shrine Area", has_mountain_or_air }
+    { "Ryuki Shores", "Seatence Ice Field", has_mountain_or_air }
 }
 
 
