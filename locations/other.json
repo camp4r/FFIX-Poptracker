@@ -827,7 +827,7 @@
                   {
                     "name": "(Kupo Nut)",
                     "access_rules": [
-                      "$has|kuponut"
+                    "$mognet_progression|3"
                     ],
                     "visibility_rules": [
                       "mognet_side_quest"

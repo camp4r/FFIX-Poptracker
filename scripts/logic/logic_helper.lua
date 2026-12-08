@@ -25,3 +25,42 @@ function is_not_enabled(code)
         return obj.CurrentStage == 0
     end
 end
+
+-- Checks if location is cleared by id or path
+function is_cleared(...)
+    local value = { ... }
+    if #value == 0 then return true end
+
+    for _, target in ipairs(value) do
+        local loc_id = tonumber(target)
+        local paths = {}
+
+        if loc_id and LOCATION_MAPPING and LOCATION_MAPPING[loc_id] then
+            local mapped = LOCATION_MAPPING[loc_id]
+            if type(mapped) == "table" then
+                paths = mapped
+            elseif type(mapped) == "string" then
+                paths = { mapped }
+            end
+        else
+            -- Fallback if a raw "@Path/To/Section" string was passed
+            local full_path = tostring(target):sub(1, 1) == "@" and tostring(target) or ("@" .. tostring(target))
+            paths = { full_path }
+        end
+
+        if #paths == 0 then
+            return false
+        end
+
+        for _, path in ipairs(paths) do
+            if path and path ~= "" then
+                local section = Tracker:FindObjectForCode(path)
+                if not section or section.AvailableChestCount == nil or section.AvailableChestCount > 0 then
+                    return false
+                end
+            end
+        end
+    end
+
+    return true
+end

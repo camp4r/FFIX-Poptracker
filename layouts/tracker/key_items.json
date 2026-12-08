@@ -26,7 +26,12 @@
                             [
                                 "progressive_chocograph",
                                 "progressive_stellazzio",
-                                "progressive_rare_coffee",
+                                "progressive_rare_coffee"
+                                                        
+                            ],
+                            [
+                                "kupo_nut",  
+                                "superslick",
                                 "mayors_key"
                             ]
                         ]
@@ -62,7 +67,11 @@
                             [
                                 "progressive_chocograph",
                                 "progressive_stellazzio",
-                                "progressive_rare_coffee",
+                                "progressive_rare_coffee"                       
+                            ],
+                            [
+                                "kupo_nut",  
+                                "superslick",
                                 "mayors_key"
                             ]
                         ]

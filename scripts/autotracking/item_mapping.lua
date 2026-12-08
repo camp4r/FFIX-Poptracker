@@ -40,7 +40,7 @@ ITEM_MAPPING = {
 	[190283] = {{"progressive_treno_crest", "consumable"}},
 	[190284] = {{"mayors_key", "toggle"}},
 	[190288] = {{"shimmering_pearl", "toggle"}},
-	[190294] = {{"kuponut", "consumable"}},
+	[190294] = {{"kupo_nut", "consumable"}},
 	[190324] = {{"superslick", "toggle"}},
 	[190000] = {{"hammer", "toggle"}}
 }

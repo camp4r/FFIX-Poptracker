@@ -2418,8 +2418,8 @@
                 "map_locations": [
                   {
                     "map": "706",
-                    "x": 1198,
-                    "y": 893,
+                    "x": 328,
+                    "y": 933,
                     "size": 40,
                     "shape": "rect"
                   }
@@ -2433,7 +2433,7 @@
                 ]
               },
               {
-                "name": "Items 1",
+                "name": "Items",
                 "map_locations": [
                   {
                     "map": "706",
@@ -2445,104 +2445,45 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Elixir)"
-                  }
-                ]
-              },
-              {
-                "name": "Items 2",
-                "map_locations": [
-                  {
-                    "map": "706",
-                    "x": 1198,
-                    "y": 893,
-                    "size": 40,
-                    "shape": "rect"
-                  }
+                "visibility_rules": [
+                  "randomize_items"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
-                    "name": "(Extension)"
-                  }
-                ]
-              },
-              {
-                "name": "Items 3",
-                "map_locations": [
+                    "name": "(Elixir)",
+                    "access_rules": [
+                      "$has|kupo_nut|1"
+                    ]
+                  },
                   {
-                    "map": "706",
-                    "x": 1198,
-                    "y": 893,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
+                    "name": "(Extension)",
+                    "access_rules": [
+                      "$has|kupo_nut|2"
+                    ]
+                  },
                   {
-                    "name": "(Aloha T-shirt)"
-                  }
-                ]
-              },
-              {
-                "name": "Items 4",
-                "map_locations": [
+                    "name": "(Aloha T-shirt)",
+                    "access_rules": [
+                      "$has|kupo_nut|3"
+                    ]
+                  },
                   {
-                    "map": "706",
-                    "x": 1198,
-                    "y": 893,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
+                    "name": "(Phoenix Pinion)",
+                    "access_rules": [
+                      "$has|kupo_nut|4"
+                    ]
+                  },
                   {
-                    "name": "(Phoenix Pinion)"
-                  }
-                ]
-              },
-              {
-                "name": "Items 5",
-                "map_locations": [
+                    "name": "(Tent)",
+                    "access_rules": [
+                      "$has|kupo_nut|5"
+                    ]
+                  },
                   {
-                    "map": "706",
-                    "x": 1198,
-                    "y": 893,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Tent)"
-                  }
-                ]
-              },
-              {
-                "name": "Items 6",
-                "map_locations": [
-                  {
-                    "map": "706",
-                    "x": 1198,
-                    "y": 893,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Ether)"
+                    "name": "(Ether)",
+                    "access_rules": [
+                      "$has|kupo_nut|6"
+                    ]
                   }
                 ]
               }
@@ -3218,6 +3159,9 @@
             "sections": [
               {
                 "name": "(Kupo Nut)",
+                "access_rules": [
+                  "$mognet_progression|2"
+                ],
                 "visibility_rules": [
                   "mognet_side_quest"
                 ]
@@ -3597,7 +3541,6 @@
           },
           {
             "name": "Boss 1",
-            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "visibility_rules": [
@@ -3699,9 +3642,6 @@
           },
           {
             "name": "Boss 6",
-            "access_rules": [
-              "$has_all_mirrors"
-            ],
             "map_locations": [
               {
                 "map": "2926",
@@ -3713,6 +3653,9 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has_all_mirrors"
+            ],
             "visibility_rules": [
               "boss_sanity"
             ],

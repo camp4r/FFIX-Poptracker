@@ -3,6 +3,7 @@ require("scripts.autotracking.location_mapping")
 require("scripts.autotracking.card_handler")
 require("scripts.autotracking.auto_tabbing")
 require("scripts.autotracking.settings")
+require("scripts.autotracking.shop_handler")
 
 CUR_INDEX = -1
 --SLOT_DATA = nil
@@ -195,6 +196,7 @@ end
 
 function onNotifyLaunch(key, value)
     print(string.format("[Retrieved] Key: %s | Value: %s", tostring(key), dump_table(value)))
+    if value == nil then return end
     if key == HINT_KEY then
         update_hints(value)
     elseif key == CURRENT_MAP_KEY then
