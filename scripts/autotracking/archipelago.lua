@@ -195,6 +195,7 @@ end
 
 function onNotifyLaunch(key, value)
     print(string.format("[Retrieved] Key: %s | Value: %s", tostring(key), dump_table(value)))
+    if value == nil then return end
     if key == HINT_KEY then
         update_hints(value)
     elseif key == CURRENT_MAP_KEY then
