@@ -2418,8 +2418,8 @@
                 "map_locations": [
                   {
                     "map": "706",
-                    "x": 1198,
-                    "y": 893,
+                    "x": 328,
+                    "y": 933,
                     "size": 40,
                     "shape": "rect"
                   }
@@ -2445,6 +2445,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "access_rules": [
+                  "$has|kupo_nut|1"
+                ],
                 "sections": [
                   {
                     "name": "(Elixir)"
@@ -2464,6 +2467,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "access_rules": [
+                  "$has|kupo_nut|2"
+                ],
                 "sections": [
                   {
                     "name": "(Extension)"
@@ -2483,6 +2489,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "access_rules": [
+                  "$has|kupo_nut|3"
+                ],
                 "sections": [
                   {
                     "name": "(Aloha T-shirt)"
@@ -2502,6 +2511,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "access_rules": [
+                  "$has|kupo_nut|4"
+                ],
                 "sections": [
                   {
                     "name": "(Phoenix Pinion)"
@@ -2521,6 +2533,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "access_rules": [
+                  "$has|kupo_nut|5"
+                ],
                 "sections": [
                   {
                     "name": "(Tent)"
@@ -2540,6 +2555,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "access_rules": [
+                  "$has|kupo_nut|6"
+                ],
                 "sections": [
                   {
                     "name": "(Ether)"
@@ -3218,6 +3236,9 @@
             "sections": [
               {
                 "name": "(Kupo Nut)",
+                "access_rules": [
+                  "$mognet_progression|2"
+                ],
                 "visibility_rules": [
                   "mognet_side_quest"
                 ]
@@ -3597,7 +3618,6 @@
           },
           {
             "name": "Boss 1",
-            "map_locations": [],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "visibility_rules": [
@@ -3699,9 +3719,6 @@
           },
           {
             "name": "Boss 6",
-            "access_rules": [
-              "$has_all_mirrors"
-            ],
             "map_locations": [
               {
                 "map": "2926",
@@ -3713,6 +3730,9 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has_all_mirrors"
+            ],
             "visibility_rules": [
               "boss_sanity"
             ],

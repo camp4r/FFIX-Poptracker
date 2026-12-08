@@ -1117,7 +1117,7 @@
                   {
                     "name": "(Ribbon) [A4]",
                     "access_rules": [
-                      "$has_access|alexandria|4"
+                      "$stiltzkin_progression, $has_access|alexandria|4"
                     ]
                   },
                   {
@@ -1164,7 +1164,7 @@
                   {
                     "name": "(Kupo Nut) [A4]",
                     "access_rules": [
-                      "$has|kuponut"
+                      "$mognet_progression|5, $has_access|alexandria|4"
                     ],
                     "visibility_rules": [
                       "mognet_side_quest"
@@ -1850,7 +1850,7 @@
                   {
                     "name": "(Superslick) [A4]",
                     "access_rules": [
-                      "$has_access|alexandria|4"
+                      "$mognet_progression|6, $has_access|alexandria|4"
                     ]
                   }
                 ]
@@ -2644,9 +2644,9 @@
                 "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
-                    "name": "(Kupo Nut) [BV1]",
+                    "name": "(Kupo Nut) [BV2]",
                     "access_rules": [
-                      "$has|kuponut"
+                      "$mognet_progression|1, $has_access|bmv|2"
                     ],
                     "visibility_rules": [
                       "mognet_side_quest"
@@ -4146,6 +4146,9 @@
                 "sections": [
                   {
                     "name": "(Kupo Nut)",
+                    "access_rules": [
+                    "$mognet_progression|4"
+                    ],
                     "visibility_rules": [
                       "mognet_side_quest"
                     ]
@@ -4629,7 +4632,7 @@
           {
             "name": "Windmill",
             "access_rules": [
-              "$has|mayors_key"
+              "$has_access|dali|1, $has|mayors_key"
             ],
             "children": [
               {
@@ -4650,7 +4653,7 @@
                 ],
                 "sections": [
                   {
-                    "name": "(30000 Gil) [DI2]"
+                    "name": "(30000 Gil) [DI1]"
                   }
                 ]
               },
@@ -4669,7 +4672,7 @@
                 "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
-                    "name": "(Burman Coffee) [DI2]"
+                    "name": "(Burman Coffee) [DI1]"
                   }
                 ]
               }
