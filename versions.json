@@ -3,7 +3,7 @@
     {
       "package_version": "1.0.9",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.9/ffix_poptracker_v1.0.9.zip",
-      "sha256": "811ee2d9aeeeda7837dd55a8f53826327bba8bf8e3c21be8261aec3ac3a07683",
+      "sha256": "47e10f87eda0415e935909bbfadccd9909bddc68e103e2376710718694739ed9",
       "changelog": [
         "Accessibility updates for chocograph/dead pepper checks",
         "Superslick and Stilzkin logic added",
