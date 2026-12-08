@@ -431,5 +431,26 @@
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "update"
+    },
+    {
+      "name": "Clear Accessible Shops",
+      "type": "progressive",
+      "allow_disabled": false,
+      "loop": false,
+      "codes": "clear_shops",
+      "stages": [
+        {
+          "name": "",
+          "img": "images/blank.png"
+        },
+        {
+          "name": "Clear Accessible Shops",
+          "img": "images/settings/hidden_gil.png"
+        },
+        {
+          "name": "Clear Accessible Shops",
+          "img": "images/settings/hidden_gil.png"
+        }
+      ]
     }
 ]

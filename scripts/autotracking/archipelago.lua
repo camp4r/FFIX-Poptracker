@@ -3,6 +3,7 @@ require("scripts.autotracking.location_mapping")
 require("scripts.autotracking.card_handler")
 require("scripts.autotracking.auto_tabbing")
 require("scripts.autotracking.settings")
+require("scripts.autotracking.shop_handler")
 
 CUR_INDEX = -1
 --SLOT_DATA = nil
