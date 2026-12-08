@@ -743,10 +743,6 @@
             "ref": "Cities/Black Mage Village/Item Shop/Items 2/(Ether) [BV1]"
           },
           {
-            "name": "Water Mil 3 - (Kupo Nut) [BV1]",
-            "ref": "Cities/Black Mage Village/Water Mil 3/Key Items/(Kupo Nut) [BV1]"
-          },
-          {
             "name": "Armory (Disc 2) (Shop 9) - Slot 1 [BV1]",
             "ref": "Cities/Black Mage Village/Armory (Disc 2) (Shop 9)/Slot 1 [BV1]"
           },
@@ -1665,6 +1661,14 @@
             "ref": "Cities/Dali/Entrance/Gil Rewards/(156 Gil) [DI1]"
           },
           {
+            "name": "Windmill - (30000 Gil) [DI1]",
+            "ref": "Cities/Dali/Windmill/Gil Rewards/(30000 Gil) [DI1]"
+          },
+          {
+            "name": "Windmill - (Burman Coffee) [DI1]",
+            "ref": "Cities/Dali/Windmill/Key Items/(Burman Coffee) [DI1]"
+          },
+          {
             "name": "Underground 1 - (Phoenix Pinion) [DI1]",
             "ref": "Cities/Dali/Underground 1/Chests 1/(Phoenix Pinion) [DI1]"
           },
@@ -1803,14 +1807,6 @@
           {
             "name": "Windmill 2F - (Elixir) [DI2]",
             "ref": "Cities/Dali/Windmill 2F/Chests 2/(Elixir) [DI2]"
-          },
-          {
-            "name": "Windmill - (30000 Gil) [DI2]",
-            "ref": "Cities/Dali/Windmill/Gil Rewards/(30000 Gil) [DI2]"
-          },
-          {
-            "name": "Windmill - (Burman Coffee) [DI2]",
-            "ref": "Cities/Dali/Windmill/Key Items/(Burman Coffee) [DI2]"
           },
           {
             "name": "Field - (Elixir) [DI2]",
@@ -5148,6 +5144,10 @@
           {
             "name": "Equipment Shop (Disc 4) (Shop 20) - Slot 6 [BV2]",
             "ref": "Cities/Black Mage Village/Equipment Shop (Disc 4) (Shop 20)/Slot 6 [BV2]"
+          },
+          {
+            "name": "Water Mil 3 - (Kupo Nut) [BV2]",
+            "ref": "Cities/Black Mage Village/Water Mil 3/Key Items/(Kupo Nut) [BV2]"
           }
         ]
       },
