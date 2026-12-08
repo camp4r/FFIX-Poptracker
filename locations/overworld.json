@@ -873,6 +873,50 @@
         ]
       },
       {
+        "name": "Black Mage Village 2",
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 817,
+            "y": 326,
+            "size": 16,
+            "shape": "rect"
+          }
+        ],
+        "chest_unopened_img": "images/chest_closed.png",
+        "chest_opened_img": "images/chest_open.png",
+        "sections": [
+          {
+            "name": "Water Mil 3 - (Kupo Nut) [BV2]",
+            "ref": "Cities/Black Mage Village/Water Mil 3/Key Items/(Kupo Nut) [BV2]"
+          },
+          {
+            "name": "Equipment Shop (Disc 4) (Shop 20) - Slot 1 [BV2]",
+            "ref": "Cities/Black Mage Village/Equipment Shop (Disc 4) (Shop 20)/Slot 1 [BV2]"
+          },
+          {
+            "name": "Equipment Shop (Disc 4) (Shop 20) - Slot 2 [BV2]",
+            "ref": "Cities/Black Mage Village/Equipment Shop (Disc 4) (Shop 20)/Slot 2 [BV2]"
+          },
+          {
+            "name": "Equipment Shop (Disc 4) (Shop 20) - Slot 3 [BV2]",
+            "ref": "Cities/Black Mage Village/Equipment Shop (Disc 4) (Shop 20)/Slot 3 [BV2]"
+          },
+          {
+            "name": "Equipment Shop (Disc 4) (Shop 20) - Slot 4 [BV2]",
+            "ref": "Cities/Black Mage Village/Equipment Shop (Disc 4) (Shop 20)/Slot 4 [BV2]"
+          },
+          {
+            "name": "Equipment Shop (Disc 4) (Shop 20) - Slot 5 [BV2]",
+            "ref": "Cities/Black Mage Village/Equipment Shop (Disc 4) (Shop 20)/Slot 5 [BV2]"
+          },
+          {
+            "name": "Equipment Shop (Disc 4) (Shop 20) - Slot 6 [BV2]",
+            "ref": "Cities/Black Mage Village/Equipment Shop (Disc 4) (Shop 20)/Slot 6 [BV2]"
+          }
+        ]
+      },
+      {
         "name": "Burmecia",
         "map_locations": [
           {
@@ -1653,20 +1697,20 @@
             "ref": "Cities/Dali/Windmill 1F/Key Items/(Aries) [DI1]"
           },
           {
-            "name": "Production Area - (95 Gil) [DI1]",
-            "ref": "Cities/Dali/Production Area/Gil Rewards/(95 Gil) [DI1]"
-          },
-          {
-            "name": "Entrance - (156 Gil) [DI1]",
-            "ref": "Cities/Dali/Entrance/Gil Rewards/(156 Gil) [DI1]"
-          },
-          {
             "name": "Windmill - (30000 Gil) [DI1]",
             "ref": "Cities/Dali/Windmill/Gil Rewards/(30000 Gil) [DI1]"
           },
           {
             "name": "Windmill - (Burman Coffee) [DI1]",
             "ref": "Cities/Dali/Windmill/Key Items/(Burman Coffee) [DI1]"
+          },
+          {
+            "name": "Production Area - (95 Gil) [DI1]",
+            "ref": "Cities/Dali/Production Area/Gil Rewards/(95 Gil) [DI1]"
+          },
+          {
+            "name": "Entrance - (156 Gil) [DI1]",
+            "ref": "Cities/Dali/Entrance/Gil Rewards/(156 Gil) [DI1]"
           },
           {
             "name": "Underground 1 - (Phoenix Pinion) [DI1]",
@@ -2417,27 +2461,27 @@
           },
           {
             "name": "Cavern 3 - (Elixir)",
-            "ref": "Dungeons/Gizamaluke's Grotto/Cavern 3/Items 1/(Elixir)"
+            "ref": "Dungeons/Gizamaluke's Grotto/Cavern 3/Items/(Elixir)"
           },
           {
             "name": "Cavern 3 - (Extension)",
-            "ref": "Dungeons/Gizamaluke's Grotto/Cavern 3/Items 2/(Extension)"
+            "ref": "Dungeons/Gizamaluke's Grotto/Cavern 3/Items/(Extension)"
           },
           {
             "name": "Cavern 3 - (Aloha T-shirt)",
-            "ref": "Dungeons/Gizamaluke's Grotto/Cavern 3/Items 3/(Aloha T-shirt)"
+            "ref": "Dungeons/Gizamaluke's Grotto/Cavern 3/Items/(Aloha T-shirt)"
           },
           {
             "name": "Cavern 3 - (Phoenix Pinion)",
-            "ref": "Dungeons/Gizamaluke's Grotto/Cavern 3/Items 4/(Phoenix Pinion)"
+            "ref": "Dungeons/Gizamaluke's Grotto/Cavern 3/Items/(Phoenix Pinion)"
           },
           {
             "name": "Cavern 3 - (Tent)",
-            "ref": "Dungeons/Gizamaluke's Grotto/Cavern 3/Items 5/(Tent)"
+            "ref": "Dungeons/Gizamaluke's Grotto/Cavern 3/Items/(Tent)"
           },
           {
             "name": "Cavern 3 - (Ether)",
-            "ref": "Dungeons/Gizamaluke's Grotto/Cavern 3/Items 6/(Ether)"
+            "ref": "Dungeons/Gizamaluke's Grotto/Cavern 3/Items/(Ether)"
           },
           {
             "name": "Boss - Gizamaluke",
@@ -5108,50 +5152,6 @@
         ]
       },
       {
-        "name": "Black Mage Village 2",
-        "map_locations": [
-          {
-            "map": "overworld",
-            "x": 817,
-            "y": 326,
-            "size": 16,
-            "shape": "rect"
-          }
-        ],
-        "chest_unopened_img": "images/chest_closed.png",
-        "chest_opened_img": "images/chest_open.png",
-        "sections": [
-          {
-            "name": "Equipment Shop (Disc 4) (Shop 20) - Slot 1 [BV2]",
-            "ref": "Cities/Black Mage Village/Equipment Shop (Disc 4) (Shop 20)/Slot 1 [BV2]"
-          },
-          {
-            "name": "Equipment Shop (Disc 4) (Shop 20) - Slot 2 [BV2]",
-            "ref": "Cities/Black Mage Village/Equipment Shop (Disc 4) (Shop 20)/Slot 2 [BV2]"
-          },
-          {
-            "name": "Equipment Shop (Disc 4) (Shop 20) - Slot 3 [BV2]",
-            "ref": "Cities/Black Mage Village/Equipment Shop (Disc 4) (Shop 20)/Slot 3 [BV2]"
-          },
-          {
-            "name": "Equipment Shop (Disc 4) (Shop 20) - Slot 4 [BV2]",
-            "ref": "Cities/Black Mage Village/Equipment Shop (Disc 4) (Shop 20)/Slot 4 [BV2]"
-          },
-          {
-            "name": "Equipment Shop (Disc 4) (Shop 20) - Slot 5 [BV2]",
-            "ref": "Cities/Black Mage Village/Equipment Shop (Disc 4) (Shop 20)/Slot 5 [BV2]"
-          },
-          {
-            "name": "Equipment Shop (Disc 4) (Shop 20) - Slot 6 [BV2]",
-            "ref": "Cities/Black Mage Village/Equipment Shop (Disc 4) (Shop 20)/Slot 6 [BV2]"
-          },
-          {
-            "name": "Water Mil 3 - (Kupo Nut) [BV2]",
-            "ref": "Cities/Black Mage Village/Water Mil 3/Key Items/(Kupo Nut) [BV2]"
-          }
-        ]
-      },
-      {
         "name": "Earth Shrine",
         "map_locations": [
           {
@@ -5176,6 +5176,7 @@
       },
       {
         "name": "Card Collected",
+        "map_locations": [],
         "chest_unopened_img": "images/chest_closed.png",
         "chest_opened_img": "images/chest_open.png",
         "sections": [

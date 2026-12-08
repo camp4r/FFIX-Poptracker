@@ -2433,7 +2433,7 @@
                 ]
               },
               {
-                "name": "Items 1",
+                "name": "Items",
                 "map_locations": [
                   {
                     "map": "706",
@@ -2445,122 +2445,45 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
-                "access_rules": [
-                  "$has|kupo_nut|1"
+                "visibility_rules": [
+                  "randomize_items"
                 ],
                 "sections": [
                   {
-                    "name": "(Elixir)"
-                  }
-                ]
-              },
-              {
-                "name": "Items 2",
-                "map_locations": [
+                    "name": "(Elixir)",
+                    "access_rules": [
+                      "$has|kupo_nut|1"
+                    ]
+                  },
                   {
-                    "map": "706",
-                    "x": 1198,
-                    "y": 893,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "access_rules": [
-                  "$has|kupo_nut|2"
-                ],
-                "sections": [
+                    "name": "(Extension)",
+                    "access_rules": [
+                      "$has|kupo_nut|2"
+                    ]
+                  },
                   {
-                    "name": "(Extension)"
-                  }
-                ]
-              },
-              {
-                "name": "Items 3",
-                "map_locations": [
+                    "name": "(Aloha T-shirt)",
+                    "access_rules": [
+                      "$has|kupo_nut|3"
+                    ]
+                  },
                   {
-                    "map": "706",
-                    "x": 1198,
-                    "y": 893,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "access_rules": [
-                  "$has|kupo_nut|3"
-                ],
-                "sections": [
+                    "name": "(Phoenix Pinion)",
+                    "access_rules": [
+                      "$has|kupo_nut|4"
+                    ]
+                  },
                   {
-                    "name": "(Aloha T-shirt)"
-                  }
-                ]
-              },
-              {
-                "name": "Items 4",
-                "map_locations": [
+                    "name": "(Tent)",
+                    "access_rules": [
+                      "$has|kupo_nut|5"
+                    ]
+                  },
                   {
-                    "map": "706",
-                    "x": 1198,
-                    "y": 893,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "access_rules": [
-                  "$has|kupo_nut|4"
-                ],
-                "sections": [
-                  {
-                    "name": "(Phoenix Pinion)"
-                  }
-                ]
-              },
-              {
-                "name": "Items 5",
-                "map_locations": [
-                  {
-                    "map": "706",
-                    "x": 1198,
-                    "y": 893,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "access_rules": [
-                  "$has|kupo_nut|5"
-                ],
-                "sections": [
-                  {
-                    "name": "(Tent)"
-                  }
-                ]
-              },
-              {
-                "name": "Items 6",
-                "map_locations": [
-                  {
-                    "map": "706",
-                    "x": 1198,
-                    "y": 893,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "access_rules": [
-                  "$has|kupo_nut|6"
-                ],
-                "sections": [
-                  {
-                    "name": "(Ether)"
+                    "name": "(Ether)",
+                    "access_rules": [
+                      "$has|kupo_nut|6"
+                    ]
                   }
                 ]
               }
