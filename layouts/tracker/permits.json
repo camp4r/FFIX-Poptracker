@@ -38,7 +38,9 @@
                             ],
                             [
                                 "shimmering_pearl",
-                                "daguerreo_token"
+                                "daguerreo_token",
+                                "",
+                                "clear_shops"
                             ],
                             [
                                 "evil_forest_pass",
@@ -56,9 +58,6 @@
                                 "gulug_stone",
                                 "ipsen_mirror",
                                 "memoria_shard"
-                            ],
-                            [
-                                "", "", "", "clear_shops"
                             ]
                         ]
                     }
@@ -105,7 +104,9 @@
                             ],
                             [
                                 "shimmering_pearl",
-                                "daguerreo_token"
+                                "daguerreo_token",
+                                "",
+                                "clear_shops"
                             ],
                             [
                                 "evil_forest_pass",
@@ -123,9 +124,6 @@
                                 "gulug_stone",
                                 "ipsen_mirror",
                                 "memoria_shard"
-                            ],
-                            [
-                                "", "", "", "clear_shops"
                             ]
                         ]
                     }
