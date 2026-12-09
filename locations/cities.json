@@ -8462,43 +8462,43 @@
                   {
                     "name": "(Phoenix Pinion) [T1]",
                     "access_rules": [
-                      "$has_access|treno|1"
+                      "$has_access|treno|1, $has|progressive_stellazzio|2"
                     ]
                   },
                   {
                     "name": "(Blood Sword) [T1]",
                     "access_rules": [
-                      "$has_access|treno|1"
+                      "$has_access|treno|1, $has|progressive_stellazzio|4"
                     ]
                   },
                   {
                     "name": "(Elixir) [T1]",
                     "access_rules": [
-                      "$has_access|treno|1"
+                      "$has_access|treno|1, $has|progressive_stellazzio|6"
                     ]
                   },
                   {
                     "name": "(Black Belt) [T1]",
                     "access_rules": [
-                      "$has_access|treno|1"
+                      "$has_access|treno|1, $has|progressive_stellazzio|8"
                     ]
                   },
                   {
                     "name": "(Rosetta Ring) [T1]",
                     "access_rules": [
-                      "$has_access|treno|1"
+                      "$has_access|treno|1, $has|progressive_stellazzio|10"
                     ]
                   },
                   {
                     "name": "(Robe of Lords) [T1]",
                     "access_rules": [
-                      "$has_access|treno|1"
+                      "$has_access|treno|1, $has|progressive_stellazzio|12"
                     ]
                   },
                   {
                     "name": "(Hammer) [T1]",
                     "access_rules": [
-                      "$has_access|treno|1"
+                      "$has_access|treno|1, $has|progressive_stellazzio|13"
                     ]
                   }
                 ]
