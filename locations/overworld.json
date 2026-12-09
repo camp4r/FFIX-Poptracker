@@ -3616,6 +3616,10 @@
             "ref": "Dungeons/Memoria/Boss 6/Trance Kuja"
           },
           {
+            "name": "Goal - Necron",
+            "ref": "Dungeons/Memoria/Goal/Necron"
+          },
+          {
             "name": "Superboss - Hades",
             "ref": "Dungeons/Memoria/Superboss/Hades"
           }
