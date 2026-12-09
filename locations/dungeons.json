@@ -412,6 +412,9 @@
             "sections": [
               {
                 "name": "(Kupo Nut)",
+                "access_rules":[
+                  "$has_access|alexandria|4"
+                ],
                 "visibility_rules": [
                   "mognet_side_quest"
                 ]
@@ -2446,7 +2449,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_items"
+                  "mognet_side_quest"
                 ],
                 "sections": [
                   {

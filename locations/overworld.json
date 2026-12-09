@@ -5954,11 +5954,11 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|17, $has_chocobo|4"
+              "$has|progressive_chocograph|17, $has_chocobo|4, $has_access|Open Ocean"
             ],
             "sections": [
               {
-                "name": "Sea at Dusk [sea], $has_access|Open Ocean"
+                "name": "Sea at Dusk [sea]"
               }
             ]
           },
@@ -5976,11 +5976,11 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|18, $has_chocobo|4"
+              "$has|progressive_chocograph|18, $has_chocobo|4, $has_access|Open Ocean"
             ],
             "sections": [
               {
-                "name": "Ocean [sea], $has_access|Open Ocean"
+                "name": "Ocean [sea]"
               }
             ]
           },
@@ -5998,11 +5998,11 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|19, $has_chocobo|4"
+              "$has|progressive_chocograph|19, $has_chocobo|4, $has_access|Open Ocean"
             ],
             "sections": [
               {
-                "name": "Cold Lagoon, $has_access|Open Ocean"
+                "name": "Cold Lagoon"
               }
             ]
           },
@@ -6020,11 +6020,11 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has|progressive_chocograph|20, $has_chocobo|4"
+              "$has|progressive_chocograph|20, $has_chocobo|4, $has_access|Open Ocean"
             ],
             "sections": [
               {
-                "name": "Mist Ocean [sea], $has_access|Open Ocean"
+                "name": "Mist Ocean [sea]"
               }
             ]
           },
