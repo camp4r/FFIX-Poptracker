@@ -289,9 +289,6 @@
                     ],
                     "chest_unopened_img": "images/chest_closed.png",
                     "chest_opened_img": "images/chest_open.png",
-                    "visibility_rules": [
-                      "randomize_gil_rewards"
-                    ],
                     "sections": [
                       {
                         "name": "(10 Gil) [A1]",
@@ -1851,6 +1848,9 @@
                     "name": "(Superslick) [A4]",
                     "access_rules": [
                       "$mognet_progression|6, $has_access|alexandria|4"
+                    ],
+                    "visibility_rules": [
+                      "mognet_side_quest"
                     ]
                   }
                 ]
@@ -4195,9 +4195,6 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
-                "visibility_rules": [
-                  "randomize_items"
-                ],
                 "sections": [
                   {
                     "name": "(Excalibur)",
@@ -5927,9 +5924,6 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
-                "visibility_rules": [
-                  "randomize_chests"
-                ],
                 "sections": [
                   {
                     "name": "(Protect Ring) [L3]",
@@ -8455,9 +8449,6 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
-                "visibility_rules": [
-                  "randomize_items"
-                ],
                 "sections": [
                   {
                     "name": "(Phoenix Pinion) [T1]",
@@ -8655,9 +8646,6 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
-                "visibility_rules": [
-                  "randomize_items"
-                ],
                 "sections": [
                   {
                     "name": "(Rebirth Ring) [T2]",
