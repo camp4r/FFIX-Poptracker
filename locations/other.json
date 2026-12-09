@@ -203,9 +203,6 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "randomize_items"
-            ],
             "sections": [
               {
                 "name": "(Protect Ring)"

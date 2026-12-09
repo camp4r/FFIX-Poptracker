@@ -3532,7 +3532,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_hidden_chests"
+                  "excalibur_ii_side_quest"
                 ],
                 "sections": [
                   {
@@ -3668,6 +3668,28 @@
               },
               {
                 "name": "Trance Kuja"
+              }
+            ]
+          },
+          {
+            "name": "Goal",
+            "map_locations": [
+              {
+                "map": "2926",
+                "x": 679,
+                "y": 947,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "access_rules": [
+              "$has_all_mirrors"
+            ],
+            "sections": [
+              {
+                "name": "Necron"
               }
             ]
           },
