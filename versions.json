@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "package_version": "1.1.0",
+      "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.1.0/ffix_poptracker_v1.1.0.zip",
+      "sha256": "7657944e5cf9251345eb6321c78c3c1522b2a14e1755bcecc5500eaf64b52baa",
+      "changelog": [
+        "Fixed visibility rules for side quests",
+        "Added Stellazzio reward logic",
+        "Added Necron goal pin",
+        "Added Mene shop locations to Lagoon/Air Garden",
+        "Fixed Chocograph/Mognet acccess rules"
+      ]
+    },
+    {
       "package_version": "1.0.9",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.0.9/ffix_poptracker_v1.0.9.zip",
       "sha256": "47e10f87eda0415e935909bbfadccd9909bddc68e103e2376710718694739ed9",

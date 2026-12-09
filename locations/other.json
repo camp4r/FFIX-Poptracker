@@ -54,8 +54,8 @@
                 "map_locations": [
                   {
                     "map": "2952",
-                    "x": 933,
-                    "y": 1312,
+                    "x": 607,
+                    "y": 436,
                     "size": 40,
                     "shape": "rect"
                   }
@@ -76,8 +76,8 @@
                 "map_locations": [
                   {
                     "map": "2952",
-                    "x": 933,
-                    "y": 1312,
+                    "x": 569,
+                    "y": 487,
                     "size": 40,
                     "shape": "rect"
                   }
@@ -203,9 +203,6 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "randomize_items"
-            ],
             "sections": [
               {
                 "name": "(Protect Ring)"
@@ -637,6 +634,20 @@
                     "y": 1585,
                     "size": 40,
                     "shape": "rect"
+                  },
+                  {
+                    "map": "2951",
+                    "x": 1775,
+                    "y": 595,
+                    "size": 40,
+                    "shape": "rect"
+                  },
+                  {
+                    "map": "2952",
+                    "x": 991,
+                    "y": 1377,
+                    "size": 40,
+                    "shape": "rect"
                   }
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
@@ -827,7 +838,7 @@
                   {
                     "name": "(Kupo Nut)",
                     "access_rules": [
-                    "$mognet_progression|3"
+                      "$mognet_progression|3"
                     ],
                     "visibility_rules": [
                       "mognet_side_quest"
