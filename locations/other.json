@@ -42,9 +42,6 @@
         "access_rules": [
           "$has_chocobo|5"
         ],
-        "visibility_rules": [
-          "chocobo_side_quest"
-        ],
         "children": [
           {
             "name": "Moogle Male",
