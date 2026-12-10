@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "package_version": "1.1.1",
+      "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.1.1/ffix_poptracker_v1.1.1.zip",
+      "sha256": "a4a9208e28c2721d17e5503246119600e1620e439c97cbcda7002e39f4e789c8",
+      "changelog": [
+        "Added logic for Chocobo Paradise checks",
+        "Fixed Chocograph #19 mapping"
+      ]
+    },
+    {
       "package_version": "1.1.0",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.1.0/ffix_poptracker_v1.1.0.zip",
       "sha256": "7657944e5cf9251345eb6321c78c3c1522b2a14e1755bcecc5500eaf64b52baa",
