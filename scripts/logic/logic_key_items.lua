@@ -20,6 +20,21 @@ function has_all_mirrors()
     return has("earth_mirror") and has("fire_mirror") and has("water_mirror") and has("wind_mirror")
 end
 
+function moguta_rewards()
+    local reward_ids = {
+        "119706008", "219706008", "319706008",
+        "419706008", "519706008", "619706008",
+    }
+    local cleared = 0
+
+    for _, id in ipairs(reward_ids) do
+        if is_cleared(id) then
+            cleared = cleared + 1
+        end
+    end
+    return cleared < get_count("kupo_nut")
+end
+
 function mognet_progression(tier)
 
     local mognet_ids = {
