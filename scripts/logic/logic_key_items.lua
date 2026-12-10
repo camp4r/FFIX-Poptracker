@@ -23,7 +23,8 @@ end
 function mognet_progression(tier)
 
     local mognet_ids = {
-        "19764004", "22057004", "21504015", "19662006", "21801019", "21456007"
+        "19764004", "22057004", "21504015",
+        "19662006", "21801019", "21456007"
     }
 
     tier = tonumber(tier)
@@ -48,6 +49,36 @@ function stiltzkin_progression()
     }
 
     for _, id in ipairs(stiltzkin_ids) do
+        if not is_cleared(id) then return false end
+    end
+    return true
+end
+
+function chocograph_progression()
+
+    local chocograph_ids = {
+        "99000001", "99000002", "99000003", "99000004",
+        "99000005", "99000006", "99000007", "99000008",
+        "99000009", "99000010", "99000011", "99000012",
+        "99000013", "99000014", "99000015", "99000016",
+        "99000017", "99000018", "99000019", "99000020",
+        "99000021", "99000022", "99000023", "99000024"
+    }
+
+    for _, id in ipairs(chocograph_ids) do
+        if not is_cleared(id) then return false end
+    end
+    return true
+end
+
+function dead_pepper_progression()
+    
+    local dead_pepper_ids = {
+        "99000101", "99000102", "99000103", "99000104",
+        "99000105", "99000106", "99000107", "99000108"
+    }
+
+    for _, id in ipairs(dead_pepper_ids) do
         if not is_cleared(id) then return false end
     end
     return true
