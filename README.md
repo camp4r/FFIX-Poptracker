@@ -7,8 +7,10 @@ Poptracker to be used with [Final Fantasy IX — Archipelago Multiworld](https:/
 * Location Tracking
 * Auto-Tabbing
 * Progressive Accessibility
+* Card Sanity Tab
+* Chocograph/Dead Pepper Tracking
+* Options Popout
+* Shop Sanity Helper Button
 
 ## WIP
-* Card Tab for Tetra-Master
-* Chocograph Tracking
 * Bug Fixes/Layout Adjustments
