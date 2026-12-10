@@ -64,3 +64,9 @@ function is_cleared(...)
 
     return true
 end
+
+function check_goal()
+   local goal = Tracker:FindObjectForCode("goal").CurrentStage
+   if goal == 0 then return has_all_mirrors()
+   else return is_cleared(79000211) and has_all_mirrors() end
+end

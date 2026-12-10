@@ -3,9 +3,10 @@
     {
       "package_version": "1.1.2",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.1.2/ffix_poptracker_v1.1.2.zip",
-      "sha256": "29418fe88076cd80a2165a20f215016836d11615b0c4656016145c685b525fdf",
+      "sha256": "f141d1fae19d6cc27c8dc2f9a209151e4a74dc7c4ac0fa3dd393e9e92d870804",
       "changelog": [
-        "Revised Moguta Kupo Nut reward logic"
+        "Revised Moguta Kupo Nut reward logic",
+        "Added Ozma + Necron goal logic"
       ]
     },
     {

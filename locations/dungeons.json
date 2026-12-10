@@ -3657,7 +3657,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has_all_mirrors"
+              "$check_goal"
             ],
             "visibility_rules": [
               "boss_sanity"
@@ -3685,7 +3685,7 @@
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
-              "$has_all_mirrors"
+              "$check_goal"
             ],
             "sections": [
               {
