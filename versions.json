@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "package_version": "1.1.2",
+      "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.1.2/ffix_poptracker_v1.1.2.zip",
+      "sha256": "29418fe88076cd80a2165a20f215016836d11615b0c4656016145c685b525fdf",
+      "changelog": [
+        "Revised Moguta Kupo Nut reward logic"
+      ]
+    },
+    {
       "package_version": "1.1.1",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.1.1/ffix_poptracker_v1.1.1.zip",
       "sha256": "a4a9208e28c2721d17e5503246119600e1620e439c97cbcda7002e39f4e789c8",
