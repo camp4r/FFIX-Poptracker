@@ -112,13 +112,6 @@
         "codes": "chocobo_side_quest"
     },
     {
-        "name": "Protect Ring Side Quest",
-        "type": "toggle",
-        "img": "images/settings/protect_ring.png",
-        "initial_active_state": false,
-        "codes": "protect_ring_side_quest"
-    },
-    {
         "name": "Frog Catching Side Quest",
         "type": "toggle",
         "img": "images/settings/frog.png",
