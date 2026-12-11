@@ -13,7 +13,7 @@ function has_blue_narciss()
 end
 
 function has_stellazzio(amount)
-    return has("stellazzio", amount)
+    return has("progressive_stellazzio", amount)
 end
 
 function has_all_mirrors()
