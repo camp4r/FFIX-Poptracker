@@ -17,7 +17,6 @@ SLOT_DATA_SETTINGS = {
     ["hippaul_racing_side_quest"]   = "hippaul_racing_side_quest",
     ["excalibur_side_quest"]        = "excalibur_side_quest",
     ["chocobo_side_quest"]          = "chocobo_side_quest",
-    ["protect_ring_side_quest"]     = "protect_ring_side_quest",
     ["frog_catching_side_quest"]    = "frog_catching_side_quest",
     ["stellazzio_side_quest"]       = "stellazzio_side_quest",
     ["card_tournament_side_quest"]  = "card_tournament_side_quest",
