@@ -8361,7 +8361,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "$is_not_enabled|card_sanity, randomize_card_pickups"
+                  "superboss_checks, $is_not_enabled|card_sanity, randomize_card_pickups"
                 ],
                 "sections": [
                   {
@@ -8386,7 +8386,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_gil_rewards"
+                  "superboss_checks, randomize_gil_rewards"
                 ],
                 "sections": [
                   {
@@ -8411,7 +8411,7 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
-                  "randomize_items"
+                  "superboss_checks, randomize_items"
                 ],
                 "sections": [
                   {
