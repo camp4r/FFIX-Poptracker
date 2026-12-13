@@ -934,11 +934,14 @@
       {
         "name": "Mountain Path",
         "access_rules": [
-          "$has_access|conde_petie"
+          "$has_access|Lucid Plains"
         ],
         "children": [
           {
             "name": "Trail",
+            "access_rules": [
+              "$has_access|conde_petie"
+            ],
             "children": [
               {
                 "name": "Chests 1",
@@ -3677,7 +3680,7 @@
               {
                 "map": "2926",
                 "x": 679,
-                "y": 947,
+                "y": 827,
                 "size": 40,
                 "shape": "rect"
               }
