@@ -1372,7 +1372,10 @@
             "name": "Garnet's Roo",
             "children": [
               {
-                "name": "Items 1",
+                "name": "Items",
+                "access_rules": [
+                  "$has_access|alexandria|3"
+                ],
                 "map_locations": [
                   {
                     "map": "1802",
@@ -1384,59 +1387,21 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Opal) [A3]",
-                    "access_rules": [
-                      "$has_access|alexandria|3"
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Items 2",
-                "map_locations": [
-                  {
-                    "map": "1802",
-                    "x": 557,
-                    "y": 323,
-                    "size": 40,
-                    "shape": "rect"
-                  }
+                "visibility_rules": [
+                  "randomize_items"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
-                    "name": "(Topaz) [A3]",
-                    "access_rules": [
-                      "$has_access|alexandria|3"
-                    ]
+                    "name": "(Opal) [A3]"                   
+                  },
+                  {
+                    "name": "(Topaz) [A3]"
+                  },
+                  {
+                    "name": "(Amethyst) [A3]"
                   }
                 ]
-              },
-              {
-                "name": "Items 3",
-                "map_locations": [
-                  {
-                    "map": "1802",
-                    "x": 557,
-                    "y": 323,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Amethyst) [A3]",
-                    "access_rules": [
-                      "$has_access|alexandria|3"
-                    ]
-                  }
-                ]
-              }
+              }             
             ]
           },
           {
@@ -1640,6 +1605,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Leo) [A3]",
@@ -1685,7 +1653,7 @@
             "name": "Hallway 2",
             "children": [
               {
-                "name": "Key Items 1",
+                "name": "Key Items",
                 "map_locations": [
                   {
                     "map": "1823",
@@ -1697,78 +1665,22 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Silver Pendant) [A3]",
-                    "access_rules": [
+                "access_rules": [
                       "$has_access|alexandria|3"
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Key Items 2",
-                "map_locations": [
-                  {
-                    "map": "1823",
-                    "x": 612,
-                    "y": 366,
-                    "size": 40,
-                    "shape": "rect"
-                  }
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
-                    "name": "(Memory Earring) [A3]",
-                    "access_rules": [
-                      "$has_access|alexandria|3"
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Key Items 3",
-                "map_locations": [
+                    "name": "(Silver Pendant) [A3]"
+                    
+                  },
                   {
-                    "map": "1823",
-                    "x": 612,
-                    "y": 366,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
+                    "name": "(Memory Earring) [A3]"
+                  },
                   {
-                    "name": "(Falcon Claw) [A3]",
-                    "access_rules": [
-                      "$has_access|alexandria|3"
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Key Items 4",
-                "map_locations": [
+                    "name": "(Falcon Claw) [A3]"
+                  },
                   {
-                    "map": "1823",
-                    "x": 612,
-                    "y": 366,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Desert Star) [A3]",
-                    "access_rules": [
-                      "$has_access|alexandria|3"
-                    ]
+                    "name": "(Desert Star) [A3]"
                   }
                 ]
               }
@@ -2448,6 +2360,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Virgo) [BV1]",
@@ -2565,6 +2480,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Black Belt) [BV1]",
@@ -2587,6 +2505,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Ether) [BV1]",
@@ -3365,6 +3286,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Ether)"
@@ -3384,6 +3308,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Phoenix Pinion)"
@@ -3403,6 +3330,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Remedy)"
@@ -3422,6 +3352,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Phoenix Down)"
@@ -3441,6 +3374,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Elixir)"
@@ -4053,6 +3989,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Elixir)"
@@ -4072,6 +4011,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Elixir)"
@@ -4091,6 +4033,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Capricorn)"
@@ -4532,6 +4477,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Aries) [DI1]",
@@ -4639,6 +4587,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "coffee_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Burman Coffee) [DI1]"
@@ -6260,6 +6211,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Sagittarius) [L3]",
@@ -7377,6 +7331,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Libra)"
@@ -7502,6 +7459,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "coffee_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Kirman Coffee)"
@@ -8305,6 +8265,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Gemini) [T1]",
@@ -8477,6 +8440,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Taurus) [T1]",

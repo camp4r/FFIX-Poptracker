@@ -21,14 +21,14 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Pisces)",
                     "access_rules": [
                       "$has_invincible"
-                    ],
-                    "visibility_rules": [
-                      "stellazzio_side_quest"
                     ]
                   }
                 ]
@@ -872,6 +872,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Scorpio)"
@@ -1074,6 +1077,9 @@
             ],
             "chest_unopened_img": "images/chest_closed.png",
             "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "coffee_side_quest"
+            ],
             "sections": [
               {
                 "name": "(Kirman Coffee)"
