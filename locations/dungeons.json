@@ -939,9 +939,6 @@
         "children": [
           {
             "name": "Trail",
-            "access_rules": [
-              "$has_access|conde_petie"
-            ],
             "children": [
               {
                 "name": "Chests 1",
