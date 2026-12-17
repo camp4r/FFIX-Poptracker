@@ -1,41 +1,22 @@
 require("scripts.logic.logic_helper")
 
 function has_party(amount)
+    amount = tonumber(amount)
+
+    local party_members = {
+        has_vivi(), has_garnet(), has_steiner(), has_freya(),
+        has_quina(), has_eiko(), has_amarant(), has_cinna(),
+        has_marcus(), has_blank(), has_beatrix()
+    }
+
     local current_members = 1
-    if has_vivi() then
-        current_members = current_members + 1
+
+    for _, member in pairs(party_members) do
+        if member then current_members = current_members + 1 end
+        if current_members >= amount then return true end
     end
-    if has_garnet() then
-        current_members = current_members + 1
-    end
-    if has_steiner() then
-        current_members = current_members + 1
-    end
-    if has_freya() then
-        current_members = current_members + 1
-    end
-    if has_quina() then
-        current_members = current_members + 1
-    end
-    if has_eiko() then
-        current_members = current_members + 1
-    end
-    if has_amarant() then
-        current_members = current_members + 1
-    end
-    if has_cinna() then
-        current_members = current_members + 1
-    end
-    if has_marcus() then
-        current_members = current_members + 1
-    end
-    if has_blank() then
-        current_members = current_members + 1
-    end
-    if has_beatrix() then
-        current_members = current_members + 1
-    end
-    return tonumber(amount) <= current_members
+
+    return amount <= current_members
 end
 
 function has_desert_palace_member()
