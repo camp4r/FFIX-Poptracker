@@ -152,27 +152,27 @@
           },
           {
             "name": "Square - (10 Gil) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Gil Rewards/(10 Gil) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/(10 Gil) [A1]"
           },
           {
             "name": "Square - (Cactuar) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Cactuar) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/(Cactuar) [A1]"
           },
           {
             "name": "Square - (Genji) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Genji) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/(Genji) [A1]"
           },
           {
             "name": "Square - (Alexandria) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Alexandria) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/(Alexandria) [A1]"
           },
           {
             "name": "Square - (Tiger Racket) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Tiger Racket) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/(Tiger Racket) [A1]"
           },
           {
             "name": "Square - (King of Jump Rope) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Key Items/(King of Jump Rope) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/(King of Jump Rope) [A1]"
           },
           {
             "name": "Square - (Phoenix Pinion) [A1]",
@@ -420,35 +420,35 @@
           },
           {
             "name": "Main Street 1 - (Wyerd) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Wyerd) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Wyerd) [A3]"
           },
           {
             "name": "Main Street 1 - (Carrion Worm) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Carrion Worm) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Carrion Worm) [A3]"
           },
           {
             "name": "Main Street 1 - (Tantarian) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Tantarian) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Tantarian) [A3]"
           },
           {
             "name": "Main Street 1 - (Armstrong) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Armstrong) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Armstrong) [A3]"
           },
           {
             "name": "Main Street 1 - (Ribbon) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Ribbon) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Ribbon) [A3]"
           },
           {
             "name": "Main Street 1 - (Nova Dragon) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Nova Dragon) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Nova Dragon) [A3]"
           },
           {
             "name": "Main Street 1 - (Genji) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Genji) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Genji) [A3]"
           },
           {
             "name": "Main Street 1 - (Athlete Queen) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Key Items/(Athlete Queen) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Athlete Queen) [A3]"
           },
           {
             "name": "Mini-Theate - (2680 Gil) [A3]",
@@ -4805,10 +4805,14 @@
           {
             "name": "Gate - (Gemini) [T1]",
             "ref": "Cities/Treno/Gate/Key Items/(Gemini) [T1]"
+          },         
+          {
+            "name": "Superboss - Griffin [T1]",
+            "ref": "Cities/Treno/Knight's House/Griffin [T1]"
           },
           {
             "name": "Knight's House - (Tonberry) [T1]",
-            "ref": "Cities/Treno/Knight's House/Card Pickups/(Tonberry) [T1]"
+            "ref": "Cities/Treno/Knight's House/(Tonberry) [T1]"
           },
           {
             "name": "Queen's House 2 - (Phoenix Pinion) [T1]",
@@ -4953,10 +4957,6 @@
           {
             "name": "Armory (Disc 2) (Shop 4) - Slot 25 [T1]",
             "ref": "Cities/Treno/Armory (Disc 2) (Shop 4)/Slot 25 [T1]"
-          },
-          {
-            "name": "Superboss - Griffin [T1]",
-            "ref": "Cities/Treno/Superboss/Griffin [T1]"
           }
         ]
       },
@@ -5014,16 +5014,28 @@
             "ref": "Cities/Treno/Card Stadium/Items/(Rebirth Ring) [T2]"
           },
           {
+            "name": "Superboss - Catoblepas [T2]",
+            "ref": "Cities/Treno/Knight's House/Catoblepas [T2]"
+          },
+          {
             "name": "Knight's House - (15000 Gil) [T2]",
-            "ref": "Cities/Treno/Knight's House/Gil Rewards/(15000 Gil) [T2]"
+            "ref": "Cities/Treno/Knight's House/(15000 Gil) [T2]"
+          },
+          {
+            "name": "Superboss - Amdusias [T2]",
+            "ref": "Cities/Treno/Knight's House/Amdusias [T2]"
           },
           {
             "name": "Knight's House - (Running Shoes) [T2]",
-            "ref": "Cities/Treno/Knight's House/Items/(Running Shoes) [T2]"
+            "ref": "Cities/Treno/Knight's House/(Running Shoes) [T2]"
+          },
+          {
+            "name": "Superboss - Behemoth [T2]",
+            "ref": "Cities/Treno/Knight's House/Behemoth [T2]"
           },
           {
             "name": "Knight's House - (Circlet) [T2]",
-            "ref": "Cities/Treno/Knight's House/Items/(Circlet) [T2]"
+            "ref": "Cities/Treno/Knight's House/(Circlet) [T2]"
           },
           {
             "name": "Armory (Disc 3) (Shop 12) - Slot 1 [T2]",
@@ -5140,18 +5152,6 @@
           {
             "name": "Armory (Disc 3) (Shop 12) - Slot 29 [T2]",
             "ref": "Cities/Treno/Armory (Disc 3) (Shop 12)/Slot 29 [T2]"
-          },
-          {
-            "name": "Superboss - Catoblepas [T2]",
-            "ref": "Cities/Treno/Superboss/Catoblepas [T2]"
-          },
-          {
-            "name": "Superboss - Amdusias [T2]",
-            "ref": "Cities/Treno/Superboss/Amdusias [T2]"
-          },
-          {
-            "name": "Superboss - Behemoth [T2]",
-            "ref": "Cities/Treno/Superboss/Behemoth [T2]"
           }
         ]
       },
