@@ -120,96 +120,93 @@
                 ]
               },
               {
-                "name": "Race Hippaul",
+                "name": "Hippaul Racing",
+                "map_locations": [
+                  {
+                    "map": "100",
+                    "x": 408,
+                    "y": 1476,
+                    "size": 40,
+                    "shape": "rect"
+                  }
+                ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "hippaul_racing_side_quest"
                 ],
-                "children": [
+                "sections": [
                   {
-                    "name": "Card Pickups",
-                    "map_locations": [
-                      {
-                        "map": "100",
-                        "x": 408,
-                        "y": 1476,
-                        "size": 40,
-                        "shape": "rect"
-                      }
+                    "name": "(Wyerd) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
                     "visibility_rules": [
                       "$is_not_enabled|card_sanity, randomize_card_pickups"
-                    ],
-                    "sections": [
-                      {
-                        "name": "(Wyerd) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      },
-                      {
-                        "name": "(Carrion Worm) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      },
-                      {
-                        "name": "(Tantarian) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      },
-                      {
-                        "name": "(Armstrong) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      },
-                      {
-                        "name": "(Ribbon) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      },
-                      {
-                        "name": "(Nova Dragon) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      },
-                      {
-                        "name": "(Genji) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      }
                     ]
                   },
                   {
-                    "name": "Key Items",
-                    "map_locations": [
-                      {
-                        "map": "100",
-                        "x": 407,
-                        "y": 1411,
-                        "size": 40,
-                        "shape": "rect"
-                      }
+                    "name": "(Carrion Worm) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
-                    "sections": [
-                      {
-                        "name": "(Athlete Queen) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      }
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
                     ]
-                  }
+                  },
+                  {
+                    "name": "(Tantarian) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Armstrong) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Ribbon) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Nova Dragon) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Genji) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Athlete Queen) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
+                    ]
+                  }              
                 ]
-              }
+              }             
             ]
           },
           {
@@ -272,95 +269,70 @@
             "children": [
               {
                 "name": "Jump Rope",
+                "map_locations": [
+                  {
+                    "map": "103",
+                    "x": 476,
+                    "y": 873,
+                    "size": 40,
+                    "shape": "rect"
+                  }
+                ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "jump_rope_side_quest"
                 ],
-                "children": [
+                "sections": [
                   {
-                    "name": "Gil Rewards",
-                    "map_locations": [
-                      {
-                        "map": "103",
-                        "x": 476,
-                        "y": 873,
-                        "size": 40,
-                        "shape": "rect"
-                      }
+                    "name": "(10 Gil) [A1]",
+                    "access_rules": [
+                      "$has_access|alexandria|1"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
-                    "sections": [
-                      {
-                        "name": "(10 Gil) [A1]",
-                        "access_rules": [
-                          "$has_access|alexandria|1"
-                        ]
-                      }
+                    "visibility_rules": [
+                      "randomize_gil_rewards"
                     ]
                   },
                   {
-                    "name": "Card Pickups",
-                    "map_locations": [
-                      {
-                        "map": "103",
-                        "x": 476,
-                        "y": 873,
-                        "size": 40,
-                        "shape": "rect"
-                      }
+                    "name": "(Cactuar) [A1]",
+                    "access_rules": [
+                      "$has_access|alexandria|1"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
                     "visibility_rules": [
                       "$is_not_enabled|card_sanity, randomize_card_pickups"
-                    ],
-                    "sections": [
-                      {
-                        "name": "(Cactuar) [A1]",
-                        "access_rules": [
-                          "$has_access|alexandria|1"
-                        ]
-                      },
-                      {
-                        "name": "(Genji) [A1]",
-                        "access_rules": [
-                          "$has_access|alexandria|1"
-                        ]
-                      },
-                      {
-                        "name": "(Alexandria) [A1]",
-                        "access_rules": [
-                          "$has_access|alexandria|1"
-                        ]
-                      },
-                      {
-                        "name": "(Tiger Racket) [A1]",
-                        "access_rules": [
-                          "$has_access|alexandria|1"
-                        ]
-                      }
                     ]
                   },
                   {
-                    "name": "Key Items",
-                    "map_locations": [
-                      {
-                        "map": "103",
-                        "x": 476,
-                        "y": 873,
-                        "size": 40,
-                        "shape": "rect"
-                      }
+                    "name": "(Genji) [A1]",
+                    "access_rules": [
+                      "$has_access|alexandria|1"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
-                    "sections": [
-                      {
-                        "name": "(King of Jump Rope) [A1]",
-                        "access_rules": [
-                          "$has_access|alexandria|1"
-                        ]
-                      }
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Alexandria) [A1]",
+                    "access_rules": [
+                      "$has_access|alexandria|1"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Tiger Racket) [A1]",
+                    "access_rules": [
+                      "$has_access|alexandria|1"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(King of Jump Rope) [A1]",
+                    "access_rules": [
+                      "$has_access|alexandria|1"
                     ]
                   }
                 ]
