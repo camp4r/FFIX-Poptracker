@@ -368,15 +368,15 @@
         "sections": [
           {
             "name": "Garnet's Roo - (Opal) [A3]",
-            "ref": "Cities/Alexandria/Garnet's Roo/Items 1/(Opal) [A3]"
+            "ref": "Cities/Alexandria/Garnet's Roo/Items/(Opal) [A3]"
           },
           {
             "name": "Garnet's Roo - (Topaz) [A3]",
-            "ref": "Cities/Alexandria/Garnet's Roo/Items 2/(Topaz) [A3]"
+            "ref": "Cities/Alexandria/Garnet's Roo/Items/(Topaz) [A3]"
           },
           {
             "name": "Garnet's Roo - (Amethyst) [A3]",
-            "ref": "Cities/Alexandria/Garnet's Roo/Items 3/(Amethyst) [A3]"
+            "ref": "Cities/Alexandria/Garnet's Roo/Items/(Amethyst) [A3]"
           },
           {
             "name": "Hallway 1 - (Pluto Knights Reward) [A3]",
@@ -404,19 +404,19 @@
           },
           {
             "name": "Hallway 2 - (Silver Pendant) [A3]",
-            "ref": "Cities/Alexandria/Hallway 2/Key Items 1/(Silver Pendant) [A3]"
+            "ref": "Cities/Alexandria/Hallway 2/Key Items/(Silver Pendant) [A3]"
           },
           {
             "name": "Hallway 2 - (Memory Earring) [A3]",
-            "ref": "Cities/Alexandria/Hallway 2/Key Items 2/(Memory Earring) [A3]"
+            "ref": "Cities/Alexandria/Hallway 2/Key Items/(Memory Earring) [A3]"
           },
           {
             "name": "Hallway 2 - (Falcon Claw) [A3]",
-            "ref": "Cities/Alexandria/Hallway 2/Key Items 3/(Falcon Claw) [A3]"
+            "ref": "Cities/Alexandria/Hallway 2/Key Items/(Desert Star) [A3]"
           },
           {
             "name": "Hallway 2 - (Desert Star) [A3]",
-            "ref": "Cities/Alexandria/Hallway 2/Key Items 4/(Desert Star) [A3]"
+            "ref": "Cities/Alexandria/Hallway 2/Key Items/(Desert Star) [A3]"
           },
           {
             "name": "Main Street 1 - (Wyerd) [A3]",
@@ -2247,11 +2247,11 @@
           },
           {
             "name": "Exit 2 - (Moogle's Flute)",
-            "ref": "Dungeons/Evil Forest/Exit 2/Key Items 1/(Moogle's Flute)"
+            "ref": "Dungeons/Evil Forest/Exit 2/Key Items/(Moogle's Flute)"
           },
           {
             "name": "Exit 2 - (Silver Pendant)",
-            "ref": "Dungeons/Evil Forest/Exit 2/Key Items 2/(Silver Pendant)"
+            "ref": "Dungeons/Evil Forest/Exit 2/Key Items/(Silver Pendant)"
           },
           {
             "name": "Boss 1 - Prison Cage",
