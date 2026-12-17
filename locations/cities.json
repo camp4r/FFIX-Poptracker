@@ -8318,88 +8318,81 @@
           },
           {
             "name": "Knight's House",
-            "children": [
+            "map_locations": [
               {
-                "name": "Card Pickups",
-                "map_locations": [
-                  {
-                    "map": "910",
-                    "x": 1373,
-                    "y": 428,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "visibility_rules": [
-                  "superboss_checks, $is_not_enabled|card_sanity, randomize_card_pickups"
-                ],
-                "sections": [
-                  {
-                    "name": "(Tonberry) [T1]",
-                    "access_rules": [
-                      "$has_access|treno|1"
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Gil Rewards",
-                "map_locations": [
-                  {
-                    "map": "910",
-                    "x": 1373,
-                    "y": 376,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "visibility_rules": [
-                  "superboss_checks, randomize_gil_rewards"
-                ],
-                "sections": [
-                  {
-                    "name": "(15000 Gil) [T2]",
-                    "access_rules": [
-                      "$has_access|treno|2"
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Items",
-                "map_locations": [
-                  {
-                    "map": "910",
-                    "x": 1373,
-                    "y": 330,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "visibility_rules": [
-                  "superboss_checks, randomize_items"
-                ],
-                "sections": [
-                  {
-                    "name": "(Running Shoes) [T2]",
-                    "access_rules": [
-                      "$has_access|treno|2"
-                    ]
-                  },
-                  {
-                    "name": "(Circlet) [T2]",
-                    "access_rules": [
-                      "$has_access|treno|2"
-                    ]
-                  }
-                ]
+                "map": "910",
+                "x": 1373,
+                "y": 428,
+                "size": 40,
+                "shape": "rect"
               }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "superboss_checks"
+            ],
+            "sections": [
+              {
+                "name": "Griffin [T1]",
+                "access_rules": [
+                  "$has_access|treno|1"
+                ] 
+              },
+              {                
+                "name": "(Tonberry) [T1]",
+                "access_rules": [
+                  "$has_access|treno|1"
+                ],
+                "visibility_rules": [
+                  "$is_not_enabled|card_sanity, randomize_card_pickups"
+                ]
+              },
+              {
+                "name": "Catoblepas [T2]",
+                "access_rules": [
+                  "$has_access|treno|2"
+                ]
+              },
+              {
+                "name": "(15000 Gil) [T2]",
+                "access_rules": [
+                  "$has_access|treno|2"
+                ],
+                "visibility_rules": [
+                  "randomize_gil_rewards"
+                ]
+              },
+              {
+                "name": "Amdusias [T2]",
+                "access_rules": [
+                  "$has_access|treno|2"
+                ]
+              },
+              {
+                "name": "(Running Shoes) [T2]",
+                "access_rules": [
+                  "$has_access|treno|2"
+                ],
+                "visibility_rules": [
+                  "randomize_items"
+                ]
+              },
+              {
+                "name": "Behemoth [T2]",
+                "access_rules": [
+                  "$has_access|treno|2"
+                ]
+              },
+              {
+                "name": "(Circlet) [T2]",
+                "access_rules": [
+                  "$has_access|treno|2"
+                ],
+                "visibility_rules": [
+                  "randomize_items"
+                ]
+              }                      
             ]
           },
           {
@@ -9146,49 +9139,6 @@
                 ],
                 "visibility_rules": [
                   "shop_sanity"
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Superboss",
-            "map_locations": [
-              {
-                "map": "910",
-                "x": 1060,
-                "y": 976,
-                "size": 40,
-                "shape": "rect"
-              }
-            ],
-            "chest_unopened_img": "images/chest_closed.png",
-            "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "superboss_checks"
-            ],
-            "sections": [
-              {
-                "name": "Griffin [T1]",
-                "access_rules": [
-                  "$has_access|treno|1"
-                ]
-              },
-              {
-                "name": "Catoblepas [T2]",
-                "access_rules": [
-                  "$has_access|treno|2"
-                ]
-              },
-              {
-                "name": "Amdusias [T2]",
-                "access_rules": [
-                  "$has_access|treno|2"
-                ]
-              },
-              {
-                "name": "Behemoth [T2]",
-                "access_rules": [
-                  "$has_access|treno|2"
                 ]
               }
             ]
