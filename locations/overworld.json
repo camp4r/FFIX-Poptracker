@@ -3970,39 +3970,39 @@
         "sections": [
           {
             "name": "Pond - (Ore) (2)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Ore) (2)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Ore) (2)"
           },
           {
             "name": "Pond - (Ether) (5)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Ether) (5)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Ether) (5)"
           },
           {
             "name": "Pond - (Silk Robe) (9)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Silk Robe) (9)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Silk Robe) (9)"
           },
           {
             "name": "Pond - (Elixir) (15)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Elixir) (15)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Elixir) (15)"
           },
           {
             "name": "Pond - (Silver Fork) (23)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Silver Fork) (23)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Silver Fork) (23)"
           },
           {
             "name": "Pond - (Bistro Fork) (33)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Bistro Fork) (33)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Bistro Fork) (33)"
           },
           {
             "name": "Pond - (Battle Boots) (45)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Battle Boots) (45)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Battle Boots) (45)"
           },
           {
             "name": "Pond - (Gastro Fork) (99)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Gastro Fork) (99)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Gastro Fork) (99)"
           },
           {
             "name": "Superboss - Quale",
-            "ref": "Other/Qu's Marsh/Superboss/Quale"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Quale"
           }
         ]
       },
