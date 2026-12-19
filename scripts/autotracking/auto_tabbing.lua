@@ -199,8 +199,8 @@ local IDMapping = {
     {"Pinnacle Rocks",
         {1256, 1255}
     },
-    {"Esto Gaza",
-        {2301, 2302}
+    {"Qu's Marsh",
+        {657, 656, 658, 659}
     }
 }
 
