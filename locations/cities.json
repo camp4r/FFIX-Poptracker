@@ -204,9 +204,9 @@
                     "access_rules": [
                       "$has_access|alexandria|3"
                     ]
-                  }              
+                  }
                 ]
-              }             
+              }
             ]
           },
           {
@@ -1373,9 +1373,6 @@
             "children": [
               {
                 "name": "Items",
-                "access_rules": [
-                  "$has_access|alexandria|3"
-                ],
                 "map_locations": [
                   {
                     "map": "1802",
@@ -1387,12 +1384,15 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "access_rules": [
+                  "$has_access|alexandria|3"
+                ],
                 "visibility_rules": [
                   "randomize_items"
                 ],
                 "sections": [
                   {
-                    "name": "(Opal) [A3]"                   
+                    "name": "(Opal) [A3]"
                   },
                   {
                     "name": "(Topaz) [A3]"
@@ -1401,7 +1401,7 @@
                     "name": "(Amethyst) [A3]"
                   }
                 ]
-              }             
+              }
             ]
           },
           {
@@ -1666,12 +1666,11 @@
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
                 "access_rules": [
-                      "$has_access|alexandria|3"
+                  "$has_access|alexandria|3"
                 ],
                 "sections": [
                   {
                     "name": "(Silver Pendant) [A3]"
-                    
                   },
                   {
                     "name": "(Memory Earring) [A3]"
@@ -4064,7 +4063,7 @@
                   {
                     "name": "(Kupo Nut)",
                     "access_rules": [
-                    "$mognet_progression|4"
+                      "$mognet_progression|4"
                     ],
                     "visibility_rules": [
                       "mognet_side_quest"
@@ -4561,6 +4560,13 @@
                     "y": 231,
                     "size": 40,
                     "shape": "rect"
+                  },
+                  {
+                    "map": "350",
+                    "x": 1067,
+                    "y": 315,
+                    "size": 40,
+                    "shape": "rect"
                   }
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
@@ -4581,6 +4587,13 @@
                     "map": "358",
                     "x": 1058,
                     "y": 276,
+                    "size": 40,
+                    "shape": "rect"
+                  },
+                  {
+                    "map": "350",
+                    "x": 1067,
+                    "y": 362,
                     "size": 40,
                     "shape": "rect"
                   }
@@ -8300,9 +8313,9 @@
                 "name": "Griffin [T1]",
                 "access_rules": [
                   "$has_access|treno|1"
-                ] 
+                ]
               },
-              {                
+              {
                 "name": "(Tonberry) [T1]",
                 "access_rules": [
                   "$has_access|treno|1"
@@ -8355,7 +8368,7 @@
                 "visibility_rules": [
                   "randomize_items"
                 ]
-              }                      
+              }
             ]
           },
           {
