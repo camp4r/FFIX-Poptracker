@@ -43,16 +43,16 @@
         ],
         "sections": [
           {
-            "name": "Moogle Male - (Ozma)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Card Pickups/(Ozma)"
-          },
-          {
-            "name": "Moogle Male - (Strategy Guide)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Key Items/(Strategy Guide)"
-          },
-          {
             "name": "Superboss - Ozma",
-            "ref": "Other/Chocobo's Air Garden/Superboss/Ozma"
+            "ref": "Other/Chocobo's Air Garden/Ozma/Ozma"
+          },
+          {
+            "name": "Mene - (Ozma)",
+            "ref": "Other/Chocobo's Air Garden/Ozma/(Ozma)"
+          },
+          {
+            "name": "Mene - (Strategy Guide)",
+            "ref": "Other/Chocobo's Air Garden/Ozma/(Strategy Guide)"
           }
         ]
       },
@@ -335,15 +335,15 @@
             "ref": "Cities/Alexandria/Staircase/Chests 2/(Tent) [A2]"
           },
           {
-            "name": "Boss 1 - Zorn & Thorn [A2]",
+            "name": "Boss - Zorn & Thorn [A2]",
             "ref": "Cities/Alexandria/Boss 1/Zorn & Thorn [A2]"
           },
           {
-            "name": "Boss 2 - Beatrix (Round 3) [A2]",
+            "name": "Boss - Beatrix (Round 3) [A2]",
             "ref": "Cities/Alexandria/Boss 2/Beatrix (Round 3) [A2]"
           },
           {
-            "name": "Boss 3 - Ralvuimago [A2]",
+            "name": "Boss - Ralvuimago [A2]",
             "ref": "Cities/Alexandria/Boss 3/Ralvuimago [A2]"
           },
           {
@@ -1348,11 +1348,11 @@
             "ref": "Cities/Cleyra/Soldier Dan Shop (Shop 5)/Slot 18"
           },
           {
-            "name": "Boss 1 - Antlion",
+            "name": "Boss - Antlion",
             "ref": "Cities/Cleyra/Boss 1/Antlion"
           },
           {
-            "name": "Boss 2 - Beatrix (Round 2)",
+            "name": "Boss - Beatrix (Round 2)",
             "ref": "Cities/Cleyra/Boss 2/Beatrix (Round 2)"
           }
         ]
@@ -1813,11 +1813,11 @@
             "ref": "Cities/Dali/Weapon Shop(Shop 0)/Slot 16 [DI1]"
           },
           {
-            "name": "Boss 1 - Black Waltz No. 2 [DI1]",
+            "name": "Boss - Black Waltz No. 2 [DI1]",
             "ref": "Cities/Dali/Boss 1/Black Waltz No. 2 [DI1]"
           },
           {
-            "name": "Boss 2 - Black Waltz No. 3 [DI1]",
+            "name": "Boss - Black Waltz No. 3 [DI1]",
             "ref": "Cities/Dali/Boss 2/Black Waltz No. 3 [DI1]"
           }
         ]
@@ -2254,15 +2254,15 @@
             "ref": "Dungeons/Evil Forest/Exit 2/Key Items/(Silver Pendant)"
           },
           {
-            "name": "Boss 1 - Prison Cage",
+            "name": "Boss - Prison Cage",
             "ref": "Dungeons/Evil Forest/Boss 1/Prison Cage"
           },
           {
-            "name": "Boss 2 - Baku",
+            "name": "Boss - Baku",
             "ref": "Dungeons/Evil Forest/Boss 2/Baku"
           },
           {
-            "name": "Boss 3 - Plant Brain",
+            "name": "Boss - Plant Brain",
             "ref": "Dungeons/Evil Forest/Boss 3/Plant Brain"
           }
         ]
@@ -3588,31 +3588,31 @@
             "ref": "Dungeons/Memoria/Gate to Space/Hidden Chests/(Excalibur II)"
           },
           {
-            "name": "Boss 1 - Nova Dragon",
+            "name": "Boss - Nova Dragon",
             "ref": "Dungeons/Memoria/Boss 1/Nova Dragon"
           },
           {
-            "name": "Boss 2 - Maliris",
+            "name": "Boss - Maliris",
             "ref": "Dungeons/Memoria/Boss 2/Maliris"
           },
           {
-            "name": "Boss 3 - Tiamat",
+            "name": "Boss - Tiamat",
             "ref": "Dungeons/Memoria/Boss 3/Tiamat"
           },
           {
-            "name": "Boss 4 - Kraken",
+            "name": "Boss - Kraken",
             "ref": "Dungeons/Memoria/Boss 4/Kraken"
           },
           {
-            "name": "Boss 5 - Lich",
+            "name": "Boss - Lich",
             "ref": "Dungeons/Memoria/Boss 5/Lich"
           },
           {
-            "name": "Boss 6 - Deathguise",
+            "name": "Boss - Deathguise",
             "ref": "Dungeons/Memoria/Boss 6/Deathguise"
           },
           {
-            "name": "Boss 6 - Trance Kuja",
+            "name": "Boss - Trance Kuja",
             "ref": "Dungeons/Memoria/Boss 6/Trance Kuja"
           },
           {
@@ -4287,11 +4287,11 @@
             "ref": "Dungeons/Mount Gulug/Path 3/Items/(Ribbon)"
           },
           {
-            "name": "Boss 1 - Red Dragon x2",
+            "name": "Boss - Red Dragon x2",
             "ref": "Dungeons/Mount Gulug/Boss 1/Red Dragon x2"
           },
           {
-            "name": "Boss 2 - Meltigemini",
+            "name": "Boss - Meltigemini",
             "ref": "Dungeons/Mount Gulug/Boss 2/Meltigemini"
           }
         ]
@@ -4714,7 +4714,7 @@
         "map_locations": [
           {
             "map": "overworld",
-            "x": 402,
+            "x": 401,
             "y": 266,
             "size": 16,
             "shape": "rect"
@@ -4747,28 +4747,28 @@
             "ref": "Dungeons/Pandemonium/Maze/Chests 3/(Battle Boots)"
           },
           {
-            "name": "Boss 1 - Amdusias",
+            "name": "Boss - Amdusias",
             "ref": "Dungeons/Pandemonium/Boss 1/Amdusias"
           },
           {
-            "name": "Boss 2 - Abadon",
+            "name": "Boss - Abadon",
             "ref": "Dungeons/Pandemonium/Boss 2/Abadon"
           },
           {
-            "name": "Boss 3 - Shell Dragon",
+            "name": "Boss - Shell Dragon",
             "ref": "Dungeons/Pandemonium/Boss 3/Shell Dragon"
           },
           {
-            "name": "Boss 4 - Silver Dragon",
+            "name": "Boss - Silver Dragon",
             "ref": "Dungeons/Pandemonium/Boss 4/Silver Dragon"
           },
           {
-            "name": "Boss 5 - Garland",
-            "ref": "Dungeons/Pandemonium/Boss 5/Garland"
+            "name": "Boss - Garland",
+            "ref": "Dungeons/Pandemonium/Boss 4/Garland"
           },
           {
-            "name": "Boss 6 - Kuja",
-            "ref": "Dungeons/Pandemonium/Boss 6/Kuja"
+            "name": "Boss - Kuja",
+            "ref": "Dungeons/Pandemonium/Boss 5/Kuja"
           }
         ]
       },
@@ -4805,7 +4805,7 @@
           {
             "name": "Gate - (Gemini) [T1]",
             "ref": "Cities/Treno/Gate/Key Items/(Gemini) [T1]"
-          },         
+          },
           {
             "name": "Superboss - Griffin [T1]",
             "ref": "Cities/Treno/Knight's House/Griffin [T1]"
@@ -5180,7 +5180,6 @@
       },
       {
         "name": "Card Collected",
-        "map_locations": [],
         "chest_unopened_img": "images/chest_closed.png",
         "chest_opened_img": "images/chest_open.png",
         "sections": [
@@ -6238,6 +6237,13 @@
                 "x": 1190,
                 "y": 740,
                 "size": 16,
+                "shape": "rect"
+              },
+              {
+                "map": "1953",
+                "x": 957,
+                "y": 787,
+                "size": 40,
                 "shape": "rect"
               }
             ],
