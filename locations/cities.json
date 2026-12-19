@@ -120,92 +120,89 @@
                 ]
               },
               {
-                "name": "Race Hippaul",
+                "name": "Hippaul Racing",
+                "map_locations": [
+                  {
+                    "map": "100",
+                    "x": 408,
+                    "y": 1476,
+                    "size": 40,
+                    "shape": "rect"
+                  }
+                ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "hippaul_racing_side_quest"
                 ],
-                "children": [
+                "sections": [
                   {
-                    "name": "Card Pickups",
-                    "map_locations": [
-                      {
-                        "map": "100",
-                        "x": 408,
-                        "y": 1476,
-                        "size": 40,
-                        "shape": "rect"
-                      }
+                    "name": "(Wyerd) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
                     "visibility_rules": [
                       "$is_not_enabled|card_sanity, randomize_card_pickups"
-                    ],
-                    "sections": [
-                      {
-                        "name": "(Wyerd) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      },
-                      {
-                        "name": "(Carrion Worm) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      },
-                      {
-                        "name": "(Tantarian) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      },
-                      {
-                        "name": "(Armstrong) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      },
-                      {
-                        "name": "(Ribbon) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      },
-                      {
-                        "name": "(Nova Dragon) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      },
-                      {
-                        "name": "(Genji) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      }
                     ]
                   },
                   {
-                    "name": "Key Items",
-                    "map_locations": [
-                      {
-                        "map": "100",
-                        "x": 407,
-                        "y": 1411,
-                        "size": 40,
-                        "shape": "rect"
-                      }
+                    "name": "(Carrion Worm) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
-                    "sections": [
-                      {
-                        "name": "(Athlete Queen) [A3]",
-                        "access_rules": [
-                          "$has_access|alexandria|3"
-                        ]
-                      }
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Tantarian) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Armstrong) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Ribbon) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Nova Dragon) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Genji) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Athlete Queen) [A3]",
+                    "access_rules": [
+                      "$has_access|alexandria|3"
                     ]
                   }
                 ]
@@ -272,95 +269,70 @@
             "children": [
               {
                 "name": "Jump Rope",
+                "map_locations": [
+                  {
+                    "map": "103",
+                    "x": 476,
+                    "y": 873,
+                    "size": 40,
+                    "shape": "rect"
+                  }
+                ],
+                "chest_unopened_img": "images/chest_closed.png",
+                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "jump_rope_side_quest"
                 ],
-                "children": [
+                "sections": [
                   {
-                    "name": "Gil Rewards",
-                    "map_locations": [
-                      {
-                        "map": "103",
-                        "x": 476,
-                        "y": 873,
-                        "size": 40,
-                        "shape": "rect"
-                      }
+                    "name": "(10 Gil) [A1]",
+                    "access_rules": [
+                      "$has_access|alexandria|1"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
-                    "sections": [
-                      {
-                        "name": "(10 Gil) [A1]",
-                        "access_rules": [
-                          "$has_access|alexandria|1"
-                        ]
-                      }
+                    "visibility_rules": [
+                      "randomize_gil_rewards"
                     ]
                   },
                   {
-                    "name": "Card Pickups",
-                    "map_locations": [
-                      {
-                        "map": "103",
-                        "x": 476,
-                        "y": 873,
-                        "size": 40,
-                        "shape": "rect"
-                      }
+                    "name": "(Cactuar) [A1]",
+                    "access_rules": [
+                      "$has_access|alexandria|1"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
                     "visibility_rules": [
                       "$is_not_enabled|card_sanity, randomize_card_pickups"
-                    ],
-                    "sections": [
-                      {
-                        "name": "(Cactuar) [A1]",
-                        "access_rules": [
-                          "$has_access|alexandria|1"
-                        ]
-                      },
-                      {
-                        "name": "(Genji) [A1]",
-                        "access_rules": [
-                          "$has_access|alexandria|1"
-                        ]
-                      },
-                      {
-                        "name": "(Alexandria) [A1]",
-                        "access_rules": [
-                          "$has_access|alexandria|1"
-                        ]
-                      },
-                      {
-                        "name": "(Tiger Racket) [A1]",
-                        "access_rules": [
-                          "$has_access|alexandria|1"
-                        ]
-                      }
                     ]
                   },
                   {
-                    "name": "Key Items",
-                    "map_locations": [
-                      {
-                        "map": "103",
-                        "x": 476,
-                        "y": 873,
-                        "size": 40,
-                        "shape": "rect"
-                      }
+                    "name": "(Genji) [A1]",
+                    "access_rules": [
+                      "$has_access|alexandria|1"
                     ],
-                    "chest_unopened_img": "images/chest_closed.png",
-                    "chest_opened_img": "images/chest_open.png",
-                    "sections": [
-                      {
-                        "name": "(King of Jump Rope) [A1]",
-                        "access_rules": [
-                          "$has_access|alexandria|1"
-                        ]
-                      }
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Alexandria) [A1]",
+                    "access_rules": [
+                      "$has_access|alexandria|1"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(Tiger Racket) [A1]",
+                    "access_rules": [
+                      "$has_access|alexandria|1"
+                    ],
+                    "visibility_rules": [
+                      "$is_not_enabled|card_sanity, randomize_card_pickups"
+                    ]
+                  },
+                  {
+                    "name": "(King of Jump Rope) [A1]",
+                    "access_rules": [
+                      "$has_access|alexandria|1"
                     ]
                   }
                 ]
@@ -1400,7 +1372,7 @@
             "name": "Garnet's Roo",
             "children": [
               {
-                "name": "Items 1",
+                "name": "Items",
                 "map_locations": [
                   {
                     "map": "1802",
@@ -1412,56 +1384,21 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Opal) [A3]",
-                    "access_rules": [
-                      "$has_access|alexandria|3"
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Items 2",
-                "map_locations": [
-                  {
-                    "map": "1802",
-                    "x": 557,
-                    "y": 323,
-                    "size": 40,
-                    "shape": "rect"
-                  }
+                "access_rules": [
+                  "$has_access|alexandria|3"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Topaz) [A3]",
-                    "access_rules": [
-                      "$has_access|alexandria|3"
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Items 3",
-                "map_locations": [
-                  {
-                    "map": "1802",
-                    "x": 557,
-                    "y": 323,
-                    "size": 40,
-                    "shape": "rect"
-                  }
+                "visibility_rules": [
+                  "randomize_items"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
-                    "name": "(Amethyst) [A3]",
-                    "access_rules": [
-                      "$has_access|alexandria|3"
-                    ]
+                    "name": "(Opal) [A3]"
+                  },
+                  {
+                    "name": "(Topaz) [A3]"
+                  },
+                  {
+                    "name": "(Amethyst) [A3]"
                   }
                 ]
               }
@@ -1668,6 +1605,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Leo) [A3]",
@@ -1713,7 +1653,7 @@
             "name": "Hallway 2",
             "children": [
               {
-                "name": "Key Items 1",
+                "name": "Key Items",
                 "map_locations": [
                   {
                     "map": "1823",
@@ -1725,78 +1665,21 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Silver Pendant) [A3]",
-                    "access_rules": [
-                      "$has_access|alexandria|3"
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Key Items 2",
-                "map_locations": [
-                  {
-                    "map": "1823",
-                    "x": 612,
-                    "y": 366,
-                    "size": 40,
-                    "shape": "rect"
-                  }
+                "access_rules": [
+                  "$has_access|alexandria|3"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "sections": [
                   {
-                    "name": "(Memory Earring) [A3]",
-                    "access_rules": [
-                      "$has_access|alexandria|3"
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Key Items 3",
-                "map_locations": [
+                    "name": "(Silver Pendant) [A3]"
+                  },
                   {
-                    "map": "1823",
-                    "x": 612,
-                    "y": 366,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
+                    "name": "(Memory Earring) [A3]"
+                  },
                   {
-                    "name": "(Falcon Claw) [A3]",
-                    "access_rules": [
-                      "$has_access|alexandria|3"
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Key Items 4",
-                "map_locations": [
+                    "name": "(Falcon Claw) [A3]"
+                  },
                   {
-                    "map": "1823",
-                    "x": 612,
-                    "y": 366,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
-                  {
-                    "name": "(Desert Star) [A3]",
-                    "access_rules": [
-                      "$has_access|alexandria|3"
-                    ]
+                    "name": "(Desert Star) [A3]"
                   }
                 ]
               }
@@ -2476,6 +2359,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Virgo) [BV1]",
@@ -2593,6 +2479,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Black Belt) [BV1]",
@@ -2615,6 +2504,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Ether) [BV1]",
@@ -3393,6 +3285,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Ether)"
@@ -3412,6 +3307,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Phoenix Pinion)"
@@ -3431,6 +3329,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Remedy)"
@@ -3450,6 +3351,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Phoenix Down)"
@@ -3469,6 +3373,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Elixir)"
@@ -4081,6 +3988,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Elixir)"
@@ -4100,6 +4010,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Elixir)"
@@ -4119,6 +4032,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Capricorn)"
@@ -4147,7 +4063,7 @@
                   {
                     "name": "(Kupo Nut)",
                     "access_rules": [
-                    "$mognet_progression|4"
+                      "$mognet_progression|4"
                     ],
                     "visibility_rules": [
                       "mognet_side_quest"
@@ -4560,6 +4476,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Aries) [DI1]",
@@ -4641,6 +4560,13 @@
                     "y": 231,
                     "size": 40,
                     "shape": "rect"
+                  },
+                  {
+                    "map": "350",
+                    "x": 1067,
+                    "y": 315,
+                    "size": 40,
+                    "shape": "rect"
                   }
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
@@ -4663,10 +4589,20 @@
                     "y": 276,
                     "size": 40,
                     "shape": "rect"
+                  },
+                  {
+                    "map": "350",
+                    "x": 1067,
+                    "y": 362,
+                    "size": 40,
+                    "shape": "rect"
                   }
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "coffee_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Burman Coffee) [DI1]"
@@ -6288,6 +6224,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Sagittarius) [L3]",
@@ -7405,6 +7344,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Libra)"
@@ -7530,6 +7472,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "coffee_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Kirman Coffee)"
@@ -8333,6 +8278,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Gemini) [T1]",
@@ -8346,86 +8294,79 @@
           },
           {
             "name": "Knight's House",
-            "children": [
+            "map_locations": [
               {
-                "name": "Card Pickups",
-                "map_locations": [
-                  {
-                    "map": "910",
-                    "x": 1373,
-                    "y": 428,
-                    "size": 40,
-                    "shape": "rect"
-                  }
+                "map": "910",
+                "x": 1373,
+                "y": 428,
+                "size": 40,
+                "shape": "rect"
+              }
+            ],
+            "chest_unopened_img": "images/chest_closed.png",
+            "chest_opened_img": "images/chest_open.png",
+            "visibility_rules": [
+              "superboss_checks"
+            ],
+            "sections": [
+              {
+                "name": "Griffin [T1]",
+                "access_rules": [
+                  "$has_access|treno|1"
+                ]
+              },
+              {
+                "name": "(Tonberry) [T1]",
+                "access_rules": [
+                  "$has_access|treno|1"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "$is_not_enabled|card_sanity, randomize_card_pickups"
-                ],
-                "sections": [
-                  {
-                    "name": "(Tonberry) [T1]",
-                    "access_rules": [
-                      "$has_access|treno|1"
-                    ]
-                  }
                 ]
               },
               {
-                "name": "Gil Rewards",
-                "map_locations": [
-                  {
-                    "map": "910",
-                    "x": 1373,
-                    "y": 376,
-                    "size": 40,
-                    "shape": "rect"
-                  }
+                "name": "Catoblepas [T2]",
+                "access_rules": [
+                  "$has_access|treno|2"
+                ]
+              },
+              {
+                "name": "(15000 Gil) [T2]",
+                "access_rules": [
+                  "$has_access|treno|2"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "randomize_gil_rewards"
-                ],
-                "sections": [
-                  {
-                    "name": "(15000 Gil) [T2]",
-                    "access_rules": [
-                      "$has_access|treno|2"
-                    ]
-                  }
                 ]
               },
               {
-                "name": "Items",
-                "map_locations": [
-                  {
-                    "map": "910",
-                    "x": 1373,
-                    "y": 330,
-                    "size": 40,
-                    "shape": "rect"
-                  }
+                "name": "Amdusias [T2]",
+                "access_rules": [
+                  "$has_access|treno|2"
+                ]
+              },
+              {
+                "name": "(Running Shoes) [T2]",
+                "access_rules": [
+                  "$has_access|treno|2"
                 ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
                 "visibility_rules": [
                   "randomize_items"
+                ]
+              },
+              {
+                "name": "Behemoth [T2]",
+                "access_rules": [
+                  "$has_access|treno|2"
+                ]
+              },
+              {
+                "name": "(Circlet) [T2]",
+                "access_rules": [
+                  "$has_access|treno|2"
                 ],
-                "sections": [
-                  {
-                    "name": "(Running Shoes) [T2]",
-                    "access_rules": [
-                      "$has_access|treno|2"
-                    ]
-                  },
-                  {
-                    "name": "(Circlet) [T2]",
-                    "access_rules": [
-                      "$has_access|treno|2"
-                    ]
-                  }
+                "visibility_rules": [
+                  "randomize_items"
                 ]
               }
             ]
@@ -8512,6 +8453,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Taurus) [T1]",
@@ -9174,49 +9118,6 @@
                 ],
                 "visibility_rules": [
                   "shop_sanity"
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Superboss",
-            "map_locations": [
-              {
-                "map": "910",
-                "x": 1060,
-                "y": 976,
-                "size": 40,
-                "shape": "rect"
-              }
-            ],
-            "chest_unopened_img": "images/chest_closed.png",
-            "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "superboss_checks"
-            ],
-            "sections": [
-              {
-                "name": "Griffin [T1]",
-                "access_rules": [
-                  "$has_access|treno|1"
-                ]
-              },
-              {
-                "name": "Catoblepas [T2]",
-                "access_rules": [
-                  "$has_access|treno|2"
-                ]
-              },
-              {
-                "name": "Amdusias [T2]",
-                "access_rules": [
-                  "$has_access|treno|2"
-                ]
-              },
-              {
-                "name": "Behemoth [T2]",
-                "access_rules": [
-                  "$has_access|treno|2"
                 ]
               }
             ]

@@ -1,6 +1,17 @@
 {
   "versions": [
     {
+      "package_version": "1.1.4",
+      "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.1.4/ffix_poptracker_v1.1.4.zip",
+      "sha256": "a5c79f1bdd63094ab9b31ec2d7d33cf48c17f53f1e71ea95717f0291e0c8e002",
+      "changelog": [
+        "Removed several stale maps",
+        "Merged pins for checks in: Evil Forest, Treno, Alexandria, Air Garden, Qu's Marsh, Pandemonium",
+        "Added visibility rules for Stellazzio, Coffee, Ozma, Knight's House",
+        "Updated Mountain Path accessibility to match ap v1.9.6 change"
+      ]
+    },
+    {
       "package_version": "1.1.3",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.1.3/ffix_poptracker_v1.1.3.zip",
       "sha256": "0e50ce6d982ff973a61d0268bfad0cad3d24daf1b64b79f9fa039ac1c94db93e",

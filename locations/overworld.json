@@ -43,16 +43,16 @@
         ],
         "sections": [
           {
-            "name": "Moogle Male - (Ozma)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Card Pickups/(Ozma)"
-          },
-          {
-            "name": "Moogle Male - (Strategy Guide)",
-            "ref": "Other/Chocobo's Air Garden/Moogle Male/Key Items/(Strategy Guide)"
-          },
-          {
             "name": "Superboss - Ozma",
-            "ref": "Other/Chocobo's Air Garden/Superboss/Ozma"
+            "ref": "Other/Chocobo's Air Garden/Ozma/Ozma"
+          },
+          {
+            "name": "Mene - (Ozma)",
+            "ref": "Other/Chocobo's Air Garden/Ozma/(Ozma)"
+          },
+          {
+            "name": "Mene - (Strategy Guide)",
+            "ref": "Other/Chocobo's Air Garden/Ozma/(Strategy Guide)"
           }
         ]
       },
@@ -152,27 +152,27 @@
           },
           {
             "name": "Square - (10 Gil) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Gil Rewards/(10 Gil) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/(10 Gil) [A1]"
           },
           {
             "name": "Square - (Cactuar) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Cactuar) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/(Cactuar) [A1]"
           },
           {
             "name": "Square - (Genji) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Genji) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/(Genji) [A1]"
           },
           {
             "name": "Square - (Alexandria) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Alexandria) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/(Alexandria) [A1]"
           },
           {
             "name": "Square - (Tiger Racket) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Card Pickups/(Tiger Racket) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/(Tiger Racket) [A1]"
           },
           {
             "name": "Square - (King of Jump Rope) [A1]",
-            "ref": "Cities/Alexandria/Square/Jump Rope/Key Items/(King of Jump Rope) [A1]"
+            "ref": "Cities/Alexandria/Square/Jump Rope/(King of Jump Rope) [A1]"
           },
           {
             "name": "Square - (Phoenix Pinion) [A1]",
@@ -335,15 +335,15 @@
             "ref": "Cities/Alexandria/Staircase/Chests 2/(Tent) [A2]"
           },
           {
-            "name": "Boss 1 - Zorn & Thorn [A2]",
+            "name": "Boss - Zorn & Thorn [A2]",
             "ref": "Cities/Alexandria/Boss 1/Zorn & Thorn [A2]"
           },
           {
-            "name": "Boss 2 - Beatrix (Round 3) [A2]",
+            "name": "Boss - Beatrix (Round 3) [A2]",
             "ref": "Cities/Alexandria/Boss 2/Beatrix (Round 3) [A2]"
           },
           {
-            "name": "Boss 3 - Ralvuimago [A2]",
+            "name": "Boss - Ralvuimago [A2]",
             "ref": "Cities/Alexandria/Boss 3/Ralvuimago [A2]"
           },
           {
@@ -368,15 +368,15 @@
         "sections": [
           {
             "name": "Garnet's Roo - (Opal) [A3]",
-            "ref": "Cities/Alexandria/Garnet's Roo/Items 1/(Opal) [A3]"
+            "ref": "Cities/Alexandria/Garnet's Roo/Items/(Opal) [A3]"
           },
           {
             "name": "Garnet's Roo - (Topaz) [A3]",
-            "ref": "Cities/Alexandria/Garnet's Roo/Items 2/(Topaz) [A3]"
+            "ref": "Cities/Alexandria/Garnet's Roo/Items/(Topaz) [A3]"
           },
           {
             "name": "Garnet's Roo - (Amethyst) [A3]",
-            "ref": "Cities/Alexandria/Garnet's Roo/Items 3/(Amethyst) [A3]"
+            "ref": "Cities/Alexandria/Garnet's Roo/Items/(Amethyst) [A3]"
           },
           {
             "name": "Hallway 1 - (Pluto Knights Reward) [A3]",
@@ -404,51 +404,51 @@
           },
           {
             "name": "Hallway 2 - (Silver Pendant) [A3]",
-            "ref": "Cities/Alexandria/Hallway 2/Key Items 1/(Silver Pendant) [A3]"
+            "ref": "Cities/Alexandria/Hallway 2/Key Items/(Silver Pendant) [A3]"
           },
           {
             "name": "Hallway 2 - (Memory Earring) [A3]",
-            "ref": "Cities/Alexandria/Hallway 2/Key Items 2/(Memory Earring) [A3]"
+            "ref": "Cities/Alexandria/Hallway 2/Key Items/(Memory Earring) [A3]"
           },
           {
             "name": "Hallway 2 - (Falcon Claw) [A3]",
-            "ref": "Cities/Alexandria/Hallway 2/Key Items 3/(Falcon Claw) [A3]"
+            "ref": "Cities/Alexandria/Hallway 2/Key Items/(Desert Star) [A3]"
           },
           {
             "name": "Hallway 2 - (Desert Star) [A3]",
-            "ref": "Cities/Alexandria/Hallway 2/Key Items 4/(Desert Star) [A3]"
+            "ref": "Cities/Alexandria/Hallway 2/Key Items/(Desert Star) [A3]"
           },
           {
             "name": "Main Street 1 - (Wyerd) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Wyerd) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Wyerd) [A3]"
           },
           {
             "name": "Main Street 1 - (Carrion Worm) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Carrion Worm) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Carrion Worm) [A3]"
           },
           {
             "name": "Main Street 1 - (Tantarian) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Tantarian) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Tantarian) [A3]"
           },
           {
             "name": "Main Street 1 - (Armstrong) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Armstrong) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Armstrong) [A3]"
           },
           {
             "name": "Main Street 1 - (Ribbon) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Ribbon) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Ribbon) [A3]"
           },
           {
             "name": "Main Street 1 - (Nova Dragon) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Nova Dragon) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Nova Dragon) [A3]"
           },
           {
             "name": "Main Street 1 - (Genji) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Card Pickups/(Genji) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Genji) [A3]"
           },
           {
             "name": "Main Street 1 - (Athlete Queen) [A3]",
-            "ref": "Cities/Alexandria/Main Street 1/Race Hippaul/Key Items/(Athlete Queen) [A3]"
+            "ref": "Cities/Alexandria/Main Street 1/Hippaul Racing/(Athlete Queen) [A3]"
           },
           {
             "name": "Mini-Theate - (2680 Gil) [A3]",
@@ -1348,11 +1348,11 @@
             "ref": "Cities/Cleyra/Soldier Dan Shop (Shop 5)/Slot 18"
           },
           {
-            "name": "Boss 1 - Antlion",
+            "name": "Boss - Antlion",
             "ref": "Cities/Cleyra/Boss 1/Antlion"
           },
           {
-            "name": "Boss 2 - Beatrix (Round 2)",
+            "name": "Boss - Beatrix (Round 2)",
             "ref": "Cities/Cleyra/Boss 2/Beatrix (Round 2)"
           }
         ]
@@ -1813,11 +1813,11 @@
             "ref": "Cities/Dali/Weapon Shop(Shop 0)/Slot 16 [DI1]"
           },
           {
-            "name": "Boss 1 - Black Waltz No. 2 [DI1]",
+            "name": "Boss - Black Waltz No. 2 [DI1]",
             "ref": "Cities/Dali/Boss 1/Black Waltz No. 2 [DI1]"
           },
           {
-            "name": "Boss 2 - Black Waltz No. 3 [DI1]",
+            "name": "Boss - Black Waltz No. 3 [DI1]",
             "ref": "Cities/Dali/Boss 2/Black Waltz No. 3 [DI1]"
           }
         ]
@@ -2247,22 +2247,22 @@
           },
           {
             "name": "Exit 2 - (Moogle's Flute)",
-            "ref": "Dungeons/Evil Forest/Exit 2/Key Items 1/(Moogle's Flute)"
+            "ref": "Dungeons/Evil Forest/Exit 2/Key Items/(Moogle's Flute)"
           },
           {
             "name": "Exit 2 - (Silver Pendant)",
-            "ref": "Dungeons/Evil Forest/Exit 2/Key Items 2/(Silver Pendant)"
+            "ref": "Dungeons/Evil Forest/Exit 2/Key Items/(Silver Pendant)"
           },
           {
-            "name": "Boss 1 - Prison Cage",
+            "name": "Boss - Prison Cage",
             "ref": "Dungeons/Evil Forest/Boss 1/Prison Cage"
           },
           {
-            "name": "Boss 2 - Baku",
+            "name": "Boss - Baku",
             "ref": "Dungeons/Evil Forest/Boss 2/Baku"
           },
           {
-            "name": "Boss 3 - Plant Brain",
+            "name": "Boss - Plant Brain",
             "ref": "Dungeons/Evil Forest/Boss 3/Plant Brain"
           }
         ]
@@ -3588,31 +3588,31 @@
             "ref": "Dungeons/Memoria/Gate to Space/Hidden Chests/(Excalibur II)"
           },
           {
-            "name": "Boss 1 - Nova Dragon",
+            "name": "Boss - Nova Dragon",
             "ref": "Dungeons/Memoria/Boss 1/Nova Dragon"
           },
           {
-            "name": "Boss 2 - Maliris",
+            "name": "Boss - Maliris",
             "ref": "Dungeons/Memoria/Boss 2/Maliris"
           },
           {
-            "name": "Boss 3 - Tiamat",
+            "name": "Boss - Tiamat",
             "ref": "Dungeons/Memoria/Boss 3/Tiamat"
           },
           {
-            "name": "Boss 4 - Kraken",
+            "name": "Boss - Kraken",
             "ref": "Dungeons/Memoria/Boss 4/Kraken"
           },
           {
-            "name": "Boss 5 - Lich",
+            "name": "Boss - Lich",
             "ref": "Dungeons/Memoria/Boss 5/Lich"
           },
           {
-            "name": "Boss 6 - Deathguise",
+            "name": "Boss - Deathguise",
             "ref": "Dungeons/Memoria/Boss 6/Deathguise"
           },
           {
-            "name": "Boss 6 - Trance Kuja",
+            "name": "Boss - Trance Kuja",
             "ref": "Dungeons/Memoria/Boss 6/Trance Kuja"
           },
           {
@@ -3970,39 +3970,39 @@
         "sections": [
           {
             "name": "Pond - (Ore) (2)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Ore) (2)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Ore) (2)"
           },
           {
             "name": "Pond - (Ether) (5)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Ether) (5)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Ether) (5)"
           },
           {
             "name": "Pond - (Silk Robe) (9)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Silk Robe) (9)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Silk Robe) (9)"
           },
           {
             "name": "Pond - (Elixir) (15)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Elixir) (15)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Elixir) (15)"
           },
           {
             "name": "Pond - (Silver Fork) (23)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Silver Fork) (23)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Silver Fork) (23)"
           },
           {
             "name": "Pond - (Bistro Fork) (33)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Bistro Fork) (33)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Bistro Fork) (33)"
           },
           {
             "name": "Pond - (Battle Boots) (45)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Battle Boots) (45)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Battle Boots) (45)"
           },
           {
             "name": "Pond - (Gastro Fork) (99)",
-            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Items/(Gastro Fork) (99)"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/(Gastro Fork) (99)"
           },
           {
             "name": "Superboss - Quale",
-            "ref": "Other/Qu's Marsh/Superboss/Quale"
+            "ref": "Other/Qu's Marsh/Pond/Frog Catching/Quale"
           }
         ]
       },
@@ -4287,11 +4287,11 @@
             "ref": "Dungeons/Mount Gulug/Path 3/Items/(Ribbon)"
           },
           {
-            "name": "Boss 1 - Red Dragon x2",
+            "name": "Boss - Red Dragon x2",
             "ref": "Dungeons/Mount Gulug/Boss 1/Red Dragon x2"
           },
           {
-            "name": "Boss 2 - Meltigemini",
+            "name": "Boss - Meltigemini",
             "ref": "Dungeons/Mount Gulug/Boss 2/Meltigemini"
           }
         ]
@@ -4714,7 +4714,7 @@
         "map_locations": [
           {
             "map": "overworld",
-            "x": 402,
+            "x": 401,
             "y": 266,
             "size": 16,
             "shape": "rect"
@@ -4747,28 +4747,28 @@
             "ref": "Dungeons/Pandemonium/Maze/Chests 3/(Battle Boots)"
           },
           {
-            "name": "Boss 1 - Amdusias",
+            "name": "Boss - Amdusias",
             "ref": "Dungeons/Pandemonium/Boss 1/Amdusias"
           },
           {
-            "name": "Boss 2 - Abadon",
+            "name": "Boss - Abadon",
             "ref": "Dungeons/Pandemonium/Boss 2/Abadon"
           },
           {
-            "name": "Boss 3 - Shell Dragon",
+            "name": "Boss - Shell Dragon",
             "ref": "Dungeons/Pandemonium/Boss 3/Shell Dragon"
           },
           {
-            "name": "Boss 4 - Silver Dragon",
+            "name": "Boss - Silver Dragon",
             "ref": "Dungeons/Pandemonium/Boss 4/Silver Dragon"
           },
           {
-            "name": "Boss 5 - Garland",
-            "ref": "Dungeons/Pandemonium/Boss 5/Garland"
+            "name": "Boss - Garland",
+            "ref": "Dungeons/Pandemonium/Boss 4/Garland"
           },
           {
-            "name": "Boss 6 - Kuja",
-            "ref": "Dungeons/Pandemonium/Boss 6/Kuja"
+            "name": "Boss - Kuja",
+            "ref": "Dungeons/Pandemonium/Boss 5/Kuja"
           }
         ]
       },
@@ -4807,8 +4807,12 @@
             "ref": "Cities/Treno/Gate/Key Items/(Gemini) [T1]"
           },
           {
+            "name": "Superboss - Griffin [T1]",
+            "ref": "Cities/Treno/Knight's House/Griffin [T1]"
+          },
+          {
             "name": "Knight's House - (Tonberry) [T1]",
-            "ref": "Cities/Treno/Knight's House/Card Pickups/(Tonberry) [T1]"
+            "ref": "Cities/Treno/Knight's House/(Tonberry) [T1]"
           },
           {
             "name": "Queen's House 2 - (Phoenix Pinion) [T1]",
@@ -4953,10 +4957,6 @@
           {
             "name": "Armory (Disc 2) (Shop 4) - Slot 25 [T1]",
             "ref": "Cities/Treno/Armory (Disc 2) (Shop 4)/Slot 25 [T1]"
-          },
-          {
-            "name": "Superboss - Griffin [T1]",
-            "ref": "Cities/Treno/Superboss/Griffin [T1]"
           }
         ]
       },
@@ -5014,16 +5014,28 @@
             "ref": "Cities/Treno/Card Stadium/Items/(Rebirth Ring) [T2]"
           },
           {
+            "name": "Superboss - Catoblepas [T2]",
+            "ref": "Cities/Treno/Knight's House/Catoblepas [T2]"
+          },
+          {
             "name": "Knight's House - (15000 Gil) [T2]",
-            "ref": "Cities/Treno/Knight's House/Gil Rewards/(15000 Gil) [T2]"
+            "ref": "Cities/Treno/Knight's House/(15000 Gil) [T2]"
+          },
+          {
+            "name": "Superboss - Amdusias [T2]",
+            "ref": "Cities/Treno/Knight's House/Amdusias [T2]"
           },
           {
             "name": "Knight's House - (Running Shoes) [T2]",
-            "ref": "Cities/Treno/Knight's House/Items/(Running Shoes) [T2]"
+            "ref": "Cities/Treno/Knight's House/(Running Shoes) [T2]"
+          },
+          {
+            "name": "Superboss - Behemoth [T2]",
+            "ref": "Cities/Treno/Knight's House/Behemoth [T2]"
           },
           {
             "name": "Knight's House - (Circlet) [T2]",
-            "ref": "Cities/Treno/Knight's House/Items/(Circlet) [T2]"
+            "ref": "Cities/Treno/Knight's House/(Circlet) [T2]"
           },
           {
             "name": "Armory (Disc 3) (Shop 12) - Slot 1 [T2]",
@@ -5140,18 +5152,6 @@
           {
             "name": "Armory (Disc 3) (Shop 12) - Slot 29 [T2]",
             "ref": "Cities/Treno/Armory (Disc 3) (Shop 12)/Slot 29 [T2]"
-          },
-          {
-            "name": "Superboss - Catoblepas [T2]",
-            "ref": "Cities/Treno/Superboss/Catoblepas [T2]"
-          },
-          {
-            "name": "Superboss - Amdusias [T2]",
-            "ref": "Cities/Treno/Superboss/Amdusias [T2]"
-          },
-          {
-            "name": "Superboss - Behemoth [T2]",
-            "ref": "Cities/Treno/Superboss/Behemoth [T2]"
           }
         ]
       },
@@ -5180,7 +5180,6 @@
       },
       {
         "name": "Card Collected",
-        "map_locations": [],
         "chest_unopened_img": "images/chest_closed.png",
         "chest_opened_img": "images/chest_open.png",
         "sections": [
@@ -6238,6 +6237,13 @@
                 "x": 1190,
                 "y": 740,
                 "size": 16,
+                "shape": "rect"
+              },
+              {
+                "map": "1953",
+                "x": 957,
+                "y": 787,
+                "size": 40,
                 "shape": "rect"
               }
             ],

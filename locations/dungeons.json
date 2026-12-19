@@ -26,6 +26,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Cancer)"
@@ -934,7 +937,7 @@
       {
         "name": "Mountain Path",
         "access_rules": [
-          "$has_access|conde_petie"
+          "$has_access|Lucid Plains"
         ],
         "children": [
           {
@@ -1227,6 +1230,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Venetia Shield)"
@@ -1246,6 +1252,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Black Hood)"
@@ -1797,7 +1806,7 @@
             "name": "Exit 2",
             "children": [
               {
-                "name": "Key Items 1",
+                "name": "Key Items",
                 "map_locations": [
                   {
                     "map": "262",
@@ -1812,23 +1821,7 @@
                 "sections": [
                   {
                     "name": "(Moogle's Flute)"
-                  }
-                ]
-              },
-              {
-                "name": "Key Items 2",
-                "map_locations": [
-                  {
-                    "map": "262",
-                    "x": 867,
-                    "y": 830,
-                    "size": 40,
-                    "shape": "rect"
-                  }
-                ],
-                "chest_unopened_img": "images/chest_closed.png",
-                "chest_opened_img": "images/chest_open.png",
-                "sections": [
+                  },
                   {
                     "name": "(Silver Pendant)"
                   }
@@ -2857,6 +2850,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "stellazzio_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Aquarius)"
@@ -3677,7 +3673,7 @@
               {
                 "map": "2926",
                 "x": 679,
-                "y": 947,
+                "y": 827,
                 "size": 40,
                 "shape": "rect"
               }
@@ -4152,6 +4148,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Red Hat)"
@@ -4171,6 +4170,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "randomize_items"
+                ],
                 "sections": [
                   {
                     "name": "(Gaia Gear)"
@@ -5253,33 +5255,14 @@
             "sections": [
               {
                 "name": "Silver Dragon"
-              }
-            ]
-          },
-          {
-            "name": "Boss 5",
-            "map_locations": [
-              {
-                "map": "2715",
-                "x": 530,
-                "y": 1474,
-                "size": 40,
-                "shape": "rect"
-              }
-            ],
-            "chest_unopened_img": "images/chest_closed.png",
-            "chest_opened_img": "images/chest_open.png",
-            "visibility_rules": [
-              "boss_sanity"
-            ],
-            "sections": [
+              },
               {
                 "name": "Garland"
               }
             ]
           },
           {
-            "name": "Boss 6",
+            "name": "Boss 5",
             "map_locations": [
               {
                 "map": "2716",

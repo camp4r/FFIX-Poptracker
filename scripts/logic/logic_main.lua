@@ -58,7 +58,7 @@ local FREE_WALK_CLUSTERS = {
 
     -- Outer Continent Clusters
     { "Donna Plains", "Gegalrich Shores", "Magdalene Forest", "Dyshnose Shores" },
-    { "Lucid Plains", "Banyano Shores" },
+    { "Lucid Plains", "Banyano Shores", "Pualei Plains" },
     { "Kiera Desert", "Shengalasta Shores", "Falstead Coast", "Triquai Plains" },
     { "Commure Shores", "Cazedil Plains" },
 
@@ -233,7 +233,7 @@ local ACCESS_RULES = {
     ["bmv"]                     = function(tier) return can_reach("Magdalene Forest") and has("progressive_black_mage_pass", tonumber(tier) or 1) end,
     ["madain_sari"]             = function() return can_reach("Lucid Plains") and has("madain_sari_pass") end,
     ["iifa_tree"]               = function() return can_reach("Pualei Plains") and has("iifa_tree_spores") end,
-    ["desert_palace"]           = function() return can_reach("Kiera Desert") and has("desert_palace_key") and (has_desert_palace_member) end,
+    ["desert_palace"]           = function() return can_reach("Kiera Desert") and has("desert_palace_key") and has_desert_palace_member() end,
     ["earth_shrine"]            = function() return can_reach("Triquai Plains") and has("earth_mirror") end,
 
     -- Forgotten, Lost, Salvage & Endgame
