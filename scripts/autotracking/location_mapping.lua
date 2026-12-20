@@ -1257,5 +1257,5 @@ LOCATION_MAPPING = {
 	[99000106] = {"@Overworld/Chocobo/Dead Pepper Dive #3/Quans Dwelling [sea]"},
 	[99000107] = {"@Overworld/Chocobo/Dead Pepper Dive #4/Eastern Ocean [sea]"},
 	[99000108] = {"@Overworld/Chocobo/Dead Pepper Dive #5/Northern Ocean [sea]"},
-	[""] = {"@Dungeons/Memoria/Goal/Necron"},
+	[""] = {"@Dungeons/Memoria/Boss 6/Necron"},
 }
