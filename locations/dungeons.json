@@ -2422,6 +2422,9 @@
                 ],
                 "chest_unopened_img": "images/chest_closed.png",
                 "chest_opened_img": "images/chest_open.png",
+                "visibility_rules": [
+                  "mognet_side_quest"
+                ],
                 "sections": [
                   {
                     "name": "(Holy Bell)"
@@ -3654,36 +3657,20 @@
             "chest_opened_img": "images/chest_open.png",
             "access_rules": [
               "$check_goal"
-            ],
-            "visibility_rules": [
-              "boss_sanity"
-            ],
+            ],        
             "sections": [
               {
-                "name": "Deathguise"
+                "name": "Deathguise",
+                "visibility_rules": [
+                  "boss_sanity"
+                ]
               },
               {
-                "name": "Trance Kuja"
-              }
-            ]
-          },
-          {
-            "name": "Goal",
-            "map_locations": [
-              {
-                "map": "2926",
-                "x": 679,
-                "y": 827,
-                "size": 40,
-                "shape": "rect"
-              }
-            ],
-            "chest_unopened_img": "images/chest_closed.png",
-            "chest_opened_img": "images/chest_open.png",
-            "access_rules": [
-              "$check_goal"
-            ],
-            "sections": [
+                "name": "Trance Kuja",
+                "visibility_rules": [
+                  "boss_sanity"
+                ]
+              },
               {
                 "name": "Necron"
               }

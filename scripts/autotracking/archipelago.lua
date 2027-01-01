@@ -107,6 +107,8 @@ function onClear(slot_data)
                         obj.Active = false
                     elseif item_type == "consumable" then
                         obj.AcquiredCount = 0
+                    elseif item_type == "progressive" then
+                        obj.CurrentStage = 0
                     end
                 end
             end
