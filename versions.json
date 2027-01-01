@@ -1,6 +1,17 @@
 {
   "versions": [
     {
+      "package_version": "1.1.5",
+      "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.1.5/ffix_poptracker_v1.1.5.zip",
+      "sha256": "c20d554091e946e02c9323fe5f8ccca8291a8e65205ec7bb9538bdf1ce7d0401",
+      "changelog": [
+        "Fixed Holy Bell visibility",
+        "Merged final boss pins",
+        "Removed stale Alexandria maps",
+        "Fixed progressive item initializing upon resync"
+      ]
+    },
+    {
       "package_version": "1.1.4",
       "download_url": "https://github.com/camp4r/FFIX-Poptracker/releases/download/v1.1.4/ffix_poptracker_v1.1.4.zip",
       "sha256": "a5c79f1bdd63094ab9b31ec2d7d33cf48c17f53f1e71ea95717f0291e0c8e002",
